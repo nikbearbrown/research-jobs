@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Validate research-jobs expansion outputs (new code; does not run repo code)."""
+import csv, json, pathlib, sys
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+LAB_FIELDS = ["id","kind","lab_name","pi_name","pi_title","pi_email","accepting_grad_students",
+ "lab_website","location","phone","admin_name","admin_email","research_summary","member_count",
+ "member_breakdown","members_page_url","join_page_url","join_notes","profile_url","notes"]
+errors, warnings = [], []
+lab_ids, pi_lab = {}, {}
+stats = {"labs":0,"small":0,"known_size":0,"emails":0,"join":0,"accepting":0}
+for path in sorted((ROOT/"sources").glob("*.json")):
+    try: data = json.loads(path.read_text())
+    except Exception as e: errors.append(f"{path.name}: JSON parse {e}"); continue
+    for k in ["id","institution","unit","city","checked_on","listing_urls","labs","non_lab_people"]:
+        if k not in data: errors.append(f"{path.name}: missing top-level {k}")
+    if data.get("id") != path.stem: warnings.append(f"{path.name}: id != filename")
+    for lab in data.get("labs", []):
+        stats["labs"] += 1
+        for k in LAB_FIELDS:
+            if k not in lab: errors.append(f"{path.name}:{lab.get('id')} missing field {k}")
+        lid = lab.get("id")
+        if lid in lab_ids: errors.append(f"duplicate lab id {lid} in {path.name} and {lab_ids[lid]}")
+        lab_ids[lid] = path.name
+        key = ((lab.get("pi_name") or "").lower(), (lab.get("lab_name") or "").lower())
+        if key in pi_lab and key[0]: errors.append(f"duplicate PI+lab {key} in {path.name} and {pi_lab[key]}")
+        pi_lab[key] = path.name
+        mc = lab.get("member_count")
+        if mc is not None:
+            if not isinstance(mc, int) or mc < 1: errors.append(f"{lid}: member_count {mc!r}")
+            else:
+                stats["known_size"] += 1
+                if mc <= 10: stats["small"] += 1
+        if lab.get("pi_email"): stats["emails"] += 1
+        if lab.get("join_page_url"): stats["join"] += 1
+        if lab.get("accepting_grad_students") is True: stats["accepting"] += 1
+        if lab.get("kind") not in ("research-lab","core-facility","faculty-no-lab"):
+            errors.append(f"{lid}: bad kind {lab.get('kind')!r}")
+for csvname, cols in [("regions.csv", None), ("targets-additions.csv", None)]:
+    p = ROOT/csvname
+    if not p.exists(): warnings.append(f"{csvname} missing"); continue
+    rows = list(csv.DictReader(p.open()))
+    print(f"{csvname}: {len(rows)} rows, columns={list(rows[0]) if rows else []}")
+    ids = [r.get("id") or r.get("region_id") for r in rows]
+    dup = [i for i in set(ids) if ids.count(i) > 1]
+    if dup: errors.append(f"{csvname}: duplicate ids {dup}")
+print("source stats:", json.dumps(stats))
+for w in warnings: print("WARN:", w)
+for e in errors: print("ERROR:", e)
+print("VALIDATION", "FAILED" if errors else "PASSED", f"({len(errors)} errors, {len(warnings)} warnings)")
+sys.exit(1 if errors else 0)

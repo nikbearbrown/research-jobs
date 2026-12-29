@@ -9,6 +9,10 @@ Build a directory of every small research lab in the Boston / Cambridge area, wi
 
 The target list is done (`data/targets.csv`, 638 rows). Your job is the **scraper**: visit each target, find its labs (or, for think tanks and policy centers, its research staff and careers page), and write the results in the existing schema. Run on this Mac with Playwright so pages that need JavaScript render.
 
+## National expansion (owner direction 2026-12-29)
+
+Extend the existing Boston/Cambridge directory, not replace it. See `data/regions.csv` for preliminary ranked worklist and owner/status. Claim exactly one unclaimed region with a real recorded worker receipt before searching; use official university/lab/institute pages, dates, source notes, and stable target/lab IDs. Never mark a region complete based on a partial pass. Preserve baseline and existing schema; candidate URLs are not verified sources, generic join pages are not current postings, unknown counts stay null. Review `data/expansion/` evidence receipts, regenerate outputs using `scripts/build.py`, and push reviewed changes without clobbering other agents.
+
 ## Repo layout
 
 | Path | What |

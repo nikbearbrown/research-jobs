@@ -1,0 +1,21 @@
+{
+  "archive": "research-jobs-expansion-phase1.zip",
+  "sha256": "09ae5294e5168d6a4c0d257e86251ec4d1ac5d8bb651741f00d3ab3ea942cacf",
+  "base": "858f252a7d7d34b2d424a781d81a124617bf26cf",
+  "original_target_count": 665,
+  "new_target_count": 113,
+  "source_files": [
+    "hhmi-janelia",
+    "jhu-biomedical-engineering",
+    "umd-college-park-computer-science"
+  ],
+  "new_source_labs": 68,
+  "field_verification": "partial, Muse-reported; official JHU BME and UMD CS faculty lists independently accessible, Janelia research page not verified on this pass",
+  "ranking": "29 preliminary region records; NYC not claimed without actual receipt, Washington-Baltimore in progress",
+  "source_checks": [
+    "https://www.bme.jhu.edu/people/faculty/",
+    "https://www.cs.umd.edu/people/faculty"
+  ],
+  "active_openings_verified": 0,
+  "historical_opening": "reported Janelia Aso spring-summer 2026; no active posting confirmed"
+}
