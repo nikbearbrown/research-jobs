@@ -1,0 +1,134 @@
+Geometric Computing Lab @ NYU
+Geometric Computing Lab
+@ NYU
+Github
+Geometric Computing Lab
+Courant Institute of Mathematical Sciences, New York University
+We develop algorithms and mathematical foundations for computational problems involving complex geometry, with an emphasis on robust and scalable methods. We work on core geometry processing problems, such as meshing and parametrization, and on applications in computer graphics, physical simulation and scientific computing, 3D scanning, and computational fabrication. We make the
+software
+,
+datasets
+, and
+educational materials
+resulting from our research and teaching freely available.
+The lab is led by
+Daniele Panozzo
+and
+Denis Zorin
+.
+Explore
+Publications
+Our papers, with PDFs, videos, code, and data.
+Software
+Open-source libraries we develop and maintain, including PolyFEM, the Wildmeshing Toolkit, the IPC Toolkit, and libigl, plus reference implementations of our papers.
+Datasets
+The ABC and Thingi10K datasets, and benchmarks for collision detection, 3D scanning, and more.
+Teaching
+Course materials for Computer Graphics and Geometric Modeling, and short courses on black-box analysis and geometric computing with Python.
+People
+Faculty, students, alumni, and visitors.
+GitHub
+Source code for our projects, at github.com/geometryprocessing.
+Recent Publications
+Polytopal Discretizations for Elliptic PDEs
+Junyu Liu, Tommaso Sorgente, Mario Botsch, Daniele Panozzo, Teseo Schneider
+Computer Graphics Forum, 2026
+Topology-First B-Rep Meshing
+YunFan Zhou, Daniel Zint, Nafiseh Izadyar, Michael Tao, Daniele Panozzo, Teseo Schneider
+ACM Transaction on Graphics (SIGGRAPH Asia), 2026
+A Purely Algebraic Solver for Locally Stiff Linear Systems
+Maxwell Paik, Tzu Hsiang Su, Uday Kusupati, Tzanio Kolev, Daniele Panozzo, Denis Zorin
+SIGGRAPH Asia, 2026
+Extremum Sum Proximity Potential
+Federico Sichetti, Zizhou Huang, Daniele Panozzo, Enrico Puppo, Denis Zorin
+SIGGRAPH Asia, 2026
+NeLU3D: Neural Inverse Structured Light without Modeling the Projector
+Giancarlo Pereira, David Fouhey, Claudio T. Silva, Daniele Panozzo
+ECCV, 2026
+Surface chamfering for robust tetrahedral meshing
+Lorenzo Diazzi, Jiacheng Dai, Daniele Panozzo, Marco Attene
+SIGGRAPH, 2026
+All publications
+Software and Data
+PolyFEM
+A C++ and Python finite element library, with frictional contact and differentiable simulation.
+Wildmeshing Toolkit
+Robust, parallel triangle and tetrahedral mesh generation and editing, including TetWild and TriWild.
+IPC Toolkit
+Reusable functions to add Incremental Potential Contact to an existing simulation.
+libigl
+A simple C++ geometry processing library.
+ABC Dataset
+One million CAD models for geometric deep learning.
+Thingi10K
+10,000 3D-printing models collected from an online model-sharing database.
+All software
+All datasets
+Older announcements are in the
+news archive
+.
+Menu
+Home
+People
+Publications
+Software
+Datasets
+Teaching
+Contacts
+info@geometriccomputing.org
+(212) 998-3208
+Courant Institute of Mathematical Sciences
+New York University
+60 5th Ave, 5th floor
+New York, NY 10011
+© Geometric Computing Lab, New York University. Design:
+HTML5 UP
+.
+
+--- mailto: links found on this page (match to the nearest name above) ---
+info@geometriccomputing.org  (link text: 'info@geometriccomputing.org')
+
+--- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) ---
+'Geometric Computing Lab @ NYU' -> https://cims.nyu.edu/gcl/index.html
+'Github' -> http://www.github.com/geometryprocessing/
+'software' -> https://cims.nyu.edu/gcl/software.html
+'datasets' -> https://cims.nyu.edu/gcl/datasets.html
+'educational materials' -> https://cims.nyu.edu/gcl/teaching.html
+'Daniele Panozzo' -> https://cims.nyu.edu/gcl/daniele.html
+'Denis Zorin' -> https://cims.nyu.edu/gcl/denis.html
+'Publications' -> https://cims.nyu.edu/gcl/publications.html
+'Software' -> https://cims.nyu.edu/gcl/software.html
+'Datasets' -> https://cims.nyu.edu/gcl/datasets.html
+'Teaching' -> https://cims.nyu.edu/gcl/teaching.html
+'People' -> https://cims.nyu.edu/gcl/people.html
+'GitHub' -> https://github.com/geometryprocessing
+https://cims.nyu.edu/gcl/papers/2026-polytopal.pdf
+'Polytopal Discretizations for Elliptic PDEs' -> https://cims.nyu.edu/gcl/papers/2026-polytopal.pdf
+https://cims.nyu.edu/gcl/papers/2026-brep-meshing.pdf
+'Topology-First B-Rep Meshing' -> https://cims.nyu.edu/gcl/papers/2026-brep-meshing.pdf
+https://cims.nyu.edu/gcl/papers/2026-stiff-solver.pdf
+'A Purely Algebraic Solver for Locally Stiff Linear Systems' -> https://cims.nyu.edu/gcl/papers/2026-stiff-solver.pdf
+https://cims.nyu.edu/gcl/papers/2026-esp.pdf
+'Extremum Sum Proximity Potential' -> https://cims.nyu.edu/gcl/papers/2026-esp.pdf
+https://cims.nyu.edu/gcl/papers/2026-nelu3d.pdf
+'NeLU3D: Neural Inverse Structured Light without Modeling the Projector' -> https://cims.nyu.edu/gcl/papers/2026-nelu3d.pdf
+https://cims.nyu.edu/gcl/papers/2026-chamfering.pdf
+'Surface chamfering for robust tetrahedral meshing' -> https://cims.nyu.edu/gcl/papers/2026-chamfering.pdf
+'All publications' -> https://cims.nyu.edu/gcl/publications.html
+https://polyfem.github.io
+'PolyFEM' -> https://polyfem.github.io
+https://wildmeshing.github.io/wildmeshing-toolkit/
+'Wildmeshing Toolkit' -> https://wildmeshing.github.io/wildmeshing-toolkit/
+https://ipctk.xyz
+'IPC Toolkit' -> https://ipctk.xyz
+https://github.com/libigl/libigl
+'libigl' -> https://github.com/libigl/libigl
+https://deep-geometry.github.io/abc-dataset/
+'ABC Dataset' -> https://deep-geometry.github.io/abc-dataset/
+https://ten-thousand-models.appspot.com
+'Thingi10K' -> https://ten-thousand-models.appspot.com
+'All software' -> https://cims.nyu.edu/gcl/software.html
+'All datasets' -> https://cims.nyu.edu/gcl/datasets.html
+'news archive' -> https://cims.nyu.edu/gcl/news.html
+'Home' -> https://cims.nyu.edu/gcl/index.html
+'HTML5 UP' -> https://html5up.net

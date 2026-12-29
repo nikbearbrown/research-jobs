@@ -1,0 +1,37 @@
+{
+  "id": "cornell-tech",
+  "institution": "Cornell Tech",
+  "unit": "Cornell Tech / Jacobs Technion-Cornell Institute",
+  "city": "New York, NY",
+  "checked_on": "2026-12-29",
+  "listing_urls": [
+    "https://tech.cornell.edu/research/labs/",
+    "https://tech.cornell.edu/people/faculty/",
+    "https://tech.cornell.edu/people/mor-naaman/"
+  ],
+  "labs": [
+    {
+      "id": "cornell-tech-mor-naaman",
+      "kind": "research-lab",
+      "lab_name": "Social Technologies Lab",
+      "pi_name": "Mor Naaman",
+      "pi_title": "Associate Dean for Faculty Affairs and Don and Mibs Follett Professor",
+      "pi_email": "mor.naaman@cornell.edu",
+      "accepting_grad_students": null,
+      "lab_website": "http://stech.nyc/",
+      "location": "Cornell Tech, 2 W Loop Rd, New York, NY",
+      "phone": null,
+      "admin_name": null,
+      "admin_email": null,
+      "research_summary": "Designs, builds, and studies social systems around technology, media, and democracy, using machine learning, experiments, and qualitative interviews.",
+      "member_count": 8,
+      "member_breakdown": "1 PI, 5 PhD students, 1 affiliated professor, 1 postdoc",
+      "members_page_url": "http://stech.nyc/",
+      "join_page_url": "http://stech.nyc/#contact",
+      "join_notes": "Lab contact section says people interested in working with the lab should contact Mor or any of the PhD students. No dated opening is shown.",
+      "profile_url": "https://tech.cornell.edu/people/mor-naaman/",
+      "notes": "Cornell Tech research/labs listing names shared facilities and initiatives (AI4MI, MakerLAB), not this PI lab. Lab name and roster come from the lab site, which lists Current Members then Alumni. Count includes the affiliated professor listed under Current Members; alumni are excluded. Cornell Tech profile email is mor.naaman@cornell.edu; the lab page mailto for Mor is mor@jacobs.cornell.edu. Lab site title is Professor; Cornell Tech faculty listing title is used here. No phone is shown. accepting_grad_students is null because no current-cycle statement was recorded from the pages used."
+    }
+  ],
+  "non_lab_people": []
+}

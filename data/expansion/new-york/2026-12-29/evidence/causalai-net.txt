@@ -1,0 +1,2814 @@
+Elias Bareinboim
+Elias Bareinboim
+Professor, Department of Computer Science
+Director,
+Causal Artificial Intelligence Lab
+CausalAI Laboratory
+Columbia University
+[
+summary
+–
+news
+–
+teaching
+–
+group
+–
+tutorials
+–
+publications
+]
+Contact information:
+X:
+@eliasbareinboim
+Email: eb at cs dot columbia dot edu
+530 W 120th St (Schapiro Center)
+New York, NY, 10027
+[
+summary
+–
+news
+–
+teaching
+–
+Group
+–
+tutorials
+–
+talks
+–
+publications
+]
+Summary
+Summary
+I am a professor in the Department of Computer Science and the director of the Causal Artificial Intelligence Lab at Columbia University.
+I obtained my Ph.D. under Judea Pearl at the University of California, Los Angeles.
+My research interests span artificial intelligence, machine learning, statistics, robotics, cognitive science, and the philosophy of science.
+My work focuses on the foundations of causal inference and its applications to artificial intelligence as well as to data science (including health and social sciences).
+– Causal Artificial Intelligence.
+I believe that the ability to learn, process, and leverage causal information is crucial for developing more general AI and addressing many challenges and bottlenecks in real-world, high-stakes situations.
+For instance, my research group has studied the interplay between causal knowledge and decision-making in various publications, including (
+NeurIPS-15
+,
+ICML-17
+,
+IJCAI-17
+,
+NeurIPS-18
+,
+AAAI-19
+,
+NeurIPS-19
+,
+ICML-20
+,
+NeurIPS-20a
+,
+b
+,
+c
+,
+NeurIPS-21
+,
+CleaR-22
+,
+ICLR-23
+,
+AAAI-24
+,
+ICLR-24
+,
+NeurIPS-24
+,
+ICLR-25
+,
+ICML-25
+,
+UAI-25
+,
+NeurIPS-25
+,
+ICML-26
+).
+This work is based on a framework called
+causal reinforcement learning
+, which was introduced in a tutorial at
+ICML-20
+and summarized in this paper (
+link
+).
+My group also demonstrated the key role of causality in the context of explanations, including fairness analysis in various contexts (
+AAAI-18
+,
+NeurIPS-18
+,
+UAI-19
+,
+NeurIPS-23a
+,
+b
+,
+AAAI-24
+,
+NeurIPS-24
+,
+AAAI-25
+).
+This work is based on a framework called
+causal fairness analysis
+, which was presented in a tutorial at
+ICML-22
+and is summarized in our
+FnTML-24
+paper.
+Additionally, we showed that causality is fundamental to generative modeling, including applications in computer vision, as discussed in various papers
+(
+CVPR-22
+,
+ICLR-23
+,
+NeurIPS-23
+,
+AAAI-24
+,
+ICML-24
+,
+NeurIPS-24
+,
+NeurIPS-25a
+,
+b
+).
+This work builds on our formalization of the Pearl Causal Hierarchy, developed in the
+ACM-22
+chapter, which led to the discovery of how causal and neural modes of reasoning are related, as presented in the
+NeurIPS-21
+paper.
+– Causal Data Science.
+I also believe that causality is an essential component in making credible scientific claims and should form the basis of the discipline of data science. Specifically, my group is interested in understanding how to make robust and generalizable interventional and counterfactual claims in the context of heterogeneous and biased data collections, addressing challenges such as confounding bias, selection bias, dataset shifts, and issues of external validity (transportability).
+A survey of recent developments on this topic, when combining massive sets of research data, appeared at the Proceedings of the National Academy of Sciences (PNAS), see the
+story
+and the
+paper
+.
+A brief summary of the automated scientist project was also highlighted at the IEEE Intelligent Systems (
+link
+,
+story
+).
+For an overview of some of my thoughts on causal data science, refer to the talk I gave at Columbia University,
+link
+. For some of the latest results on this topic, please refer to (
+UAI-19
+,
+ICML-19a
+,
+b
+,
+NeurIPS-19
+,
+AAAI-20a
+,
+b
+,
+ICML-20
+,
+NeurIPS-20
+,
+NeurIPS-21a
+,
+b
+,
+ICML-22
+,
+NeurIPS-23
+,
+AAAI-24
+,
+NeurIPS-24a
+,
+b
+,
+AAAI-25a
+,
+b
+,
+NeurIPS-25a
+,
+b
+,
+c
+,
+ICML-26
+).
+Additional information (September 20, 2026) --
+CV (
+pdf
+),
+short bio (
+txt
+),
+long bio (
+txt
+),
+hi-res picture (
+jpg
+),
+social (
+x
+),
+videos (
+yt
+).
+software (
+gh
+).
+News
+I am honored to have been named AAAI Fellow, for significant contributions to the theory of causality in AI and its applications.
+A draft of my forthcoming book
+Causal Artificial Intelligence: A Roadmap for Building Causally Intelligent Systems
+is now available online  (
+link
+).
+I am one of the new Editors-in-Chief of the Journal of Causal Inference  -- the premier journal dedicated exclusively to causal inference research. Please, consider submitting your work (
+link
+)!
+I am thankful for the support from NSF for our initiative on AI Decision-making (
+press
+).
+I am honored to have been selected for the DARPA Young Faculty Award.
+The slides and video of my tutorial at ICML-22 (with D. Plecko) on the intersection of causal inference and fairness analysis are now available online (
+link
+;
+paper
+).
+I am honored to have been selected for the ONR Young Investigator Award (
+link
+).
+I am thankful to the Sloan Foundation for supporting our work on the causal foundations of fairness analysis (
+link
+).
+I am co-organizing with J. Pearl, Y. Bengio, B. Scholkopf, T. Sejnowski the NeurIPS-21 Workshop "Causal Inference & Machine Learning: Why now?" (WHY-21), consider submitting your work (
+link
+).
+[see more]
+Our chapter "On Pearl’s Hierarchy and the Foundations of Causal Inference" (with Juan Correa, Duligur Ibeling, Thomas Icard) will appear at an ACM special volume in honor of Judea Pearl and is now available online (
+link
+).
+The slides and videos of my tutorial at ICML-20 on the intersection of causal inference and reinforcement learning, which I have been calling "causal reinforcement learning" (CRL), are now available online (
+link
+).
+The video of my talk at Columbia University on "causal data science" -- the intersection of causal inference and data science -- is now available online (
+link
+).
+Our paper "General Identifiability with Arbitrary Surrogate Experiments" (with Sanghack Lee and Juan Correa,
+pdf
+) was selected as the Best Paper Award (1 out 450 papers) at the Uncertainty in Artificial Intelligence conference (UAI-19).
+I am joining the Computer Science Department at Columbia University.
+I am co-organizing with J. Pearl, B. Scholkopf, C. Szepesvari, S. Mahadevan, P. Tadepalli the AAAI-19 Spring Symposium "Beyond Curve Fitting: Causation, Counterfactuals, and Imagination-based AI" (WHY-19), consider submitting your work (
+link
+).
+I am thankful for Adobe's generous gift ($50k) and support to our research.
+Our paper "Causal Identification under Markov Equivalence" (with Amin Jaber and Jiji Zhang,
+link
+) was selected as the Best Student Paper Award (1 out 337 papers) at the Uncertainty in Artificial Intelligence conference (UAI-18).
+Our paper "Generalized Adjustment Under Confounding and Selection Biases" (with Juan Correa and Jin Tian,
+link
+) just received the Outstanding Paper Award Honorable Mention (2 out 3800 papers) at the Annual Conference of the American Association for Artificial Intelligence (AAAI-18).
+I am thankful for IBM's generous gift ($50k) and support to our research and collaboration.
+I am joining the Editorial Board of the Journal of Causal Inference  (
+link
+), consider submitting your work.
+I am co-organizing the 7th UAI Causality Workshop: Learning, Inference, and Decision-Making (
+link
+), consider submitting your work.
+Our work on solving big data's fusion problem and combining massive sets of research data just appeared at the Proceedings of the National Academy of Sciences (PNAS), see
+story
+and
+paper
+.
+I am honored to be selected by IEEE Intelligent Systems as one of AI's 10 To Watch (
+story
+,
+pdf
+).
+I am co-organizing the 2016 ACM SIGKDD Workshop on Causal Discovery (
+link
+) and the 2016 UAI Workshop on Causation: Foundation to Application (
+link
+), consider submitting your work.
+Our paper "Recovering from selection bias in causal and statistical inference" was selected as a notable paper in computing in 2014, to appear in the ACM Computing Reviews' 19th Annual Best of Computing (see full list
+here
+).
+I will join the Computer Science Department at Purdue as an Assistant Professor in the Fall/2015.
+I was selected as the 2014 Edward K. Rice Outstanding Doctoral Student.  This award is given to a single PhD student in all engineering and applied sciences majors at UCLA.
+Our paper "Recovering from Selection Bias in Causal and
+Statistical Inference" (
+link
+) just received the best paper award (1 out 1406 papers) at the Annual Conference of the American Association for Artificial Intelligence (AAAI-14).
+I am honored that I was selected as the "Outstanding Graduating PhD Student" (commencement award), Computer Science, UCLA.
+I received the "Google Outstanding Graduate Research Award", Computer Science, UCLA.
+I am honored to be selected as one of the
+2014 Dan David Scholars
+for "outstanding achievement and future promise" in the field of Artificial Intelligence (citation
+here
+).
+I am co-organizing an ICML-14 workshop on Causal Modeling & Machine Learning (with B. Scholkopf, K. Zhang, JJ. Zhang), consider submitting your work,
+link
+.
+I am a guest editor (with J. Pearl, B. Scholkopf, K. Zhang, J. Li) of ACM Transactions on Intelligent Systems and Technology on "Causal Discovery and Inference". See the
+call for papers
+.
+With Judea Pearl, I gave a tutorial on "Causes and Counterfactuals: Concepts, Principles and Tools" at NeurIPS 2013. The video (with slides) is available online,
+link
+(requires HTML5).
+The video of my talk on meta-transportability in AISTATS-2013 is now available
+here
+.
+Teaching
+Spring/2025: CS 4775W (grad), Causal Inference II [syllabus / link]
+Fall/2024: CS 4775 (grad), Causal Inference I [
+syllabus
+/
+link
+]
+Fall/2023: CS 4775 (grad), Causal Inference I [
+syllabus
+/
+link
+]
+Fall/2023: CS 6995 (grad), Causal Trustworthy AI [
+syllabus
+/
+link
+]
+Spring/2023: CS 4775W (grad), Causal Inference II [syllabus /
+link
+]
+Fall/2022: CS 4775 (grad), Causal Inference I [
+syllabus
+/
+link
+]
+[see more]
+Spring/2022: CS 4775W (grad), Causal Inference II [syllabus /
+link
+]
+Fall/2021: CS 4775 (grad), Causal Inference I [
+syllabus
+/
+link
+]
+Spring/2021: CS 4775W (grad), Causal Inference II [syllabus /
+link
+]
+Fall/2020: CS 4775 (grad), Causal Inference I [
+syllabus
+/
+link
+]
+Spring/2020: CS 4775 (grad), Causal Inference I  [
+syllabus
+/
+link
+]
+Spring/2019: CS 59000-AML / STAT 59800 (grad), Causal Inference (Advanced Machine Learning) [
+syllabus
+/
+link
+]
+Fall/2018: CS 59000-AI (grad), Artificial Intelligence [
+syllabus
+/
+link
+]
+Spring/2018: CS 47100 (ugrad), Introduction to Artificial Intelligence [
+syllabus
+/
+link
+]
+Fall/2017: CS 59000-AML / STAT 59800 (grad), Advanced Machine Learning (Causal Inference) [
+syllabus
+/
+link
+]
+Spring/2017: CS 47100 (ugrad), Introduction to Artificial Intelligence [
+syllabus
+/
+link
+]
+Fall/2016: CS 59000-AI (grad), Artificial Intelligence [
+syllabus
+/
+link
+]
+Spring/2016: CS 59000-AML / STAT 59800 (grad), Advanced Machine Learning (Causal Inference) [
+syllabus
+/
+link
+]
+Fall/2015: CS 57800 / STAT 59000 (grad), Machine Learning [
+syllabus
+/
+link
+]
+Research Group
+PhD Students and Postdocs:
+Alina Chandra
+Adiba Ejaz
+Shreyas Havaldar
+Inwoo Hwang
+Kasra Jalaldoust
+Hyun Chai Jeong
+Kai-Zhan Lee
+Mingxuan Li
+Aurghya Maiti
+Yushu Pan
+Arvind Raghavan
+Terry Tong
+Erica Wang
+Jeffrey Wu
+Hongshuo Yang
+Former students and postdocs:
+Tara Anand
+(Postdoc, Medical School, Columbia University)
+Juan D. Correa
+(Assistant Professor, Universidad Autónoma de Manizales)
+Amin Jaber
+(Researcher, Synlico)
+Daniel Kumor
+(Researcher, Amazon)
+Yonghan Jung
+(Assistant Professor, UIUC)
+Alexis Bellot
+(Researcher, Google DeepMind)
+Sanghack Lee
+(Assistant Professor, Seoul National University)
+Adele Ribeiro
+(Postdoc, Philipps-Universität Marburg)
+Junzhe Zhang
+(Assistant Professor, Syracuse University)
+Adam Li
+(Senior Applied Scientist, Amazon)
+Drago Plecko
+(Assistant Professor, UCLA)
+Kevin Xia
+(Applied Scientist, Amazon)
+Tutorials
+"Causal Fairness Analysis" (with D. Plecko), European Conference on Articial Intelligence (ECAI), 2024.
+"Causal Fairness Analysis" (with D. Plecko), Association for Advancement of Artificial Intelligence (AAAI), 2024.
+"Causal Fairness Analysis" (with D. Plecko), International Conference on Machine Learning (ICML), Jul/2022. [
+slides
+;
+video
+;
+website
+]
+"Causal Inference and the Data-Fusion Problem" (with A. Ribeiro), Lisbon Machine Learning School (LxML), Jun/2022.
+"An Introduction to Causal Inference", Bellairs Invitational Workshop on Causal Inference & Representation Learning, Barbados, Mar/2022.
+"Causal Inference and the Data-Fusion Problem" (with A. Ribeiro), Lisbon Machine Learning School (LxML), Jun/2021.
+"Causal Fairness Analysis" (with D. Plecko, J. Zhang), ACM Conference on Fairness, Accountability, and Transparency (FaccT), Mar/2021. [
+video
+]
+"Causal Inference in the Health Sciences" (with A. Ribeiro), Annual Deming Conference on Applied Statistics, Dec/2020.
+"Causal Inference in the Health Sciences" (with A. Ribeiro, M. Adibuzzaman), American Medical Informatics Association Annual Symposium (AMIA), Nov/2020.
+"Causal Reinforcement Learning", International Conference on Machine Learning (ICML), Jul/2020. [
+slides
+;
+video
+;
+website
+]
+"Causal Reinforcement Learning" (with S. Lee, J. Zhang), International Joint Conference on Artificial Intelligence (IJCAI), Macau, China, Aug/2019.
+"Introduction to Causal Inference", Machine Learning Research School (MLRS), Bangkok, Thailand, Aug/2019.
+"Causal Reinforcement Learning", Uncertainty in Artificial Intelligence (UAI), Tel Aviv, Israel, Jul/2019. [
+video
+]
+"Causal Inference and the Data-Fusion Problem", International Conference on Autonomous Agents and Multi-agent Systems (AAMAS), Sao Paulo, May/2017.
+"Introduction to Causal Inference", West Coast Experiments Conference, Los Angeles, CA, Apr/2017.
+"Causal Inference and the Data-Fusion Problem", Association for Advancement of Artificial Intelligence (AAAI), San Francisco, CA, Feb/2017.
+"Causal Inference and the Data-Fusion Problem", Department of Computing Science, University of Alberta, Edmonton, Canada, Aug/2016.
+"Causes and Counterfactuals: Concepts, principles, and tools" (with J. Pearl), NeurIPS, Lake Tahoe, NV, Dec/2013.
+"Causality and Big Data", EMC2 Summer School on Big Data, Rio de Janeiro, Brazil, Feb/2013.
+"An Introduction to Causal Inference", 2nd IEEE Conf. on Healthcare  Informatics, Imaging, and Systems Biology, La Jolla, CA, Sep/2012.
+Publications
+2026 & Pre-prints:
+Counterfactual Debugging the World Model Transfer Gap
+M. Li, K. Lee, M. Dennis, E. Bareinboim
+NeurIPS-26.
+In
+Proceedings of the 40th Annual Conference on Neural Information Processing Systems, forthcoming.
+Columbia CausalAI Laboratory, Technical Report (R-155)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+Neural Causal Models Under Markov Equivalence
+A. Ejaz, Y. Pan, H. Yang,  E. Bareinboim
+NeurIPS-26.
+In
+Proceedings of the 40th Annual Conference on Neural Information Processing Systems, forthcoming.
+Columbia CausalAI Laboratory, Technical Report (R-154)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+A Characterization of Latent Variable Causal Models Consistent with Observational Data
+H. Yang, E. Ejaz, Y. Pan, E. Bareinboim
+NeurIPS-26.
+In
+Proceedings of the 40th Annual Conference on Neural Information Processing Systems, forthcoming.
+Columbia CausalAI Laboratory, Technical Report (R-153)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+Learning in Causal Markov Games
+A. Maiti, E. Bareinboim
+NeurIPS-26.
+In
+Proceedings of the 40th Annual Conference on Neural Information Processing Systems, forthcoming.
+Columbia CausalAI Laboratory, Technical Report (R-152)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+Causal Discovery over Clusters of Variables in Non-Markovian Systems
+T. Anand, A. Ribeiro, J. Tian, G. Hripcsak, E. Bareinboim
+NeurIPS-26.
+In
+Proceedings of the 40th Annual Conference on Neural Information Processing Systems, forthcoming.
+Columbia CausalAI Laboratory, Technical Report (R-149)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+Improving Causal Explanations
+K. Lee, D. Plecko, E. Bareinboim
+NeurIPS-26.
+In
+Proceedings of the 40th Annual Conference on Neural Information Processing Systems, forthcoming.
+Columbia CausalAI Laboratory, Technical Report (R-135)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+CoBe: A Benchmark For Conversational Counterfactual Text Editing
+A. Raghavan, I. Hwang, S. Havaldar, K Lee, A. Maiti, Y Pan, J. Wu, M. Li, E. Bareinboim
+NeurIPS-26-{AI4GOOD,TAE}.
+In
+Trustworthy AI for good & Trustworthy AI evaluations Workshops, forthcoming.
+Columbia CausalAI Laboratory, Technical Report (R-150)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+Confounding Robust Continuous Control via Automatic Reward Shaping
+M. Juliani, M. Li, E. Bareinboim
+AAMAS-26.
+In
+Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems.
+Columbia CausalAI Laboratory, Technical Report (R-138)
+, Mar, 2026.
+[
+pdf
+,
+bib
+]
+Causal Identification from Counterfactual Data: Completeness and Bounding Results
+A. Raghavan, E. Bareinboim
+ICML-26.
+In
+Proceedings of the 43rd International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-144)
+, Mar, 2026.
+[
+pdf
+,
+bib
+]
+Causal Flow Q-Learning for Robust Offline Reinforcement Learning
+M. Li, J. Zhang, E. Bareinboim
+ICML-26.
+In
+Proceedings of the 43rd International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-141)
+, Mar, 2026.
+[
+pdf
+,
+bib
+]
+Relational Structural Causal Models
+A. Ejaz, E. Bareinboim
+ICML-26.
+In
+Proceedings of the 43rd International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-140)
+, Mar, 2026.
+[
+pdf
+,
+bib
+]
+Counterfactual Shapley Credit Assignment
+M. Li, K. Lee, E. Bareinboim
+RLC-26.
+In
+Proceedings of the 3rd Reinforcement Learning Conference
+.
+Columbia CausalAI Laboratory, Technical Report (R-148)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+Scalable Causal Imitation Learning
+E. Tagor, M. Li, E. Bareinboim
+RLC-26.
+In
+Proceedings of the 3rd Reinforcement Learning Conference
+.
+Columbia CausalAI Laboratory, Technical Report (R-143)
+, Mar, 2026.
+[
+pdf
+,
+bib
+]
+Confounder Detection via Treatment Intent: A New Observational Study Design
+D. Plecko, P. Okanovic, T. Hoefler, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-151)
+, May, 2026.
+[
+pdf
+,
+bib
+]
+Causal Algorithmic Recourse: Foundations and Methods
+D. Plecko, C. Wang, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-147)
+, Mar, 2026.
+[
+pdf
+,
+bib
+]
+Sequential Causal Games
+A. Maiti, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-145)
+, Mar, 2026.
+[
+pdf
+,
+bib
+]
+Productive Actual Causation
+K. Lee, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-142)
+.
+[
+pdf
+,
+bib
+]
+Abduction–Deduction Entanglement: Domain Generalization via Representation Transplants
+K. Jalaldoust, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-141)
+, forthcoming.
+How useful is Causal Invariance for Domain Adaptation in Finite Sample Settings?
+J. Kostin, K. Jalaldoust, E. Bareinboim, S. Kpotufe, F. Yang
+Columbia CausalAI Laboratory, Technical Report (R-139)
+, forthcoming.
+Epidemiology of LLMs: A Benchmark for Observational Distribution Knowledge
+D. Plecko, P. Okanovic, T. Hoefler, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-136)
+, May, 2025.
+[
+pdf
+,
+bib
+,
+web
+]
+Adapting, Fast and Slow: A Causal Approach to Few-Shot Sequence Learning
+K. Jalaldoust, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-133)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+Causal Generative Modeling for Confounding Robust Treatment Evaluation
+J. Zhang, E. Bareinboim.
+Columbia CausalAI Laboratory, Technical Report (R-131)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+Learning Invariances for Causal Abstraction Inference
+P. Kroeger, K. Xia, E. Bareinboim
+Columbia CausalAI Laboratory, Technical Report (R-129)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+Counterfactual Rationality: A Causal Approach to Game Theory
+A. Maiti, P. Jain, E. Bareinboim.
+Columbia CausalAI Laboratory, Technical Report (R-125)
+, Jan, 2025.
+[
+pdf
+,
+bib
+]
+An Algorithmic Approach for Causal Health Equity: A Look at Race Differentials in Intensive Care Unit Outcomes
+D. Plecko, P. Secombe, A. Clarke, A. Fiske, S. Toby, D. Duff, D. Pilcher, L. Celi, R. Bellomo, E. Bareinboim.
+Columbia CausalAI Laboratory, Technical Report (R-121)
+, Jan, 2025.
+[
+pdf
+,
+bib
+]
+On the Structural Basis of Conditional Ignorability
+E Bareinboim, D. Plecko.
+Columbia CausalAI Laboratory, Technical Report (R-120)
+, Aug, 2025.
+[
+pdf
+,
+bib
+]
+Beyond the back-door: Probabilities of Identification
+D. Plečko, D. Bradač, M. Bucić, E. Bareinboim.
+Columbia CausalAI Laboratory, Technical Report (R-118)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+Characterizing and Learning Multi-domain Causal Structures from Observational and Experimental Data
+A. Li, A. Jaber, E. Bareinboim.
+Columbia CausalAI Laboratory, Technical Report (R-114)
+, Aug, 2024.
+[
+pdf
+,
+bib
+]
+An Introduction to Causal Reinforcement Learning
+E. Bareinboim, J. Zhang, S. Lee.
+Columbia CausalAI Laboratory, Technical Report (R-65)
+, Dec, 2024.
+[
+pdf
+,
+bib
+]
+2025:
+Counterfactual Image Editing with Disentangled Causal Latent Space
+Y. Pan, E. Bareinboim.
+NeurIPS-25.
+In
+Proceedings of the 39th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-137)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+Less Greedy Equivalence Search
+A. Ejaz, E. Bareinboim.
+NeurIPS-25.
+In
+Proceedings of the 39th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-134)
+, May, 2025.
+[
+pdf
+,
+bib
+,
+code
+]
+Confounding Robust Deep Reinforcement Learning: A Causal Approach
+M. Li, J. Zhang, E. Bareinboim.
+NeurIPS-25.
+In
+Proceedings of the 39th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-132)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+A Hierarchy of Graphical Models for Counterfactual Inferences
+H. Yang, E. Bareinboim
+NeurIPS-25.
+In
+Proceedings of the 39th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-130)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+Causal Discovery over Clusters of Variables in Markovian Systems
+T. Anand, A. Ribeiro, J. Tian, G. Hripcsak, E. Bareinboim.
+NeurIPS-25.
+In
+Proceedings of the 39th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-128)
+, June, 2025.
+[
+pdf
+,
+bib
+]
+From Black-box to Causal-box: Towards Building More Interpretable Models
+I. Hwang, Y. Pan, E. Bareinboim.
+NeurIPS-25.
+In
+Proceedings of the 39th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-127)
+, May, 2025.
+[
+pdf
+,
+bib
+]
+Structural Causal Bandits under Markov Equivalence
+M. Park, A. Arditi, E. Bareinboim, S. Lee.
+NeurIPS-25.
+In
+Proceedings of the 39th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-122)
+, Feb, 2025.
+[
+pdf
+,
+bib
+]
+Eligibility Traces for Confounding Robust Off-Policy Evaluation
+J. Zhang, E. Bareinboim.
+UAI-25.
+In
+Proceedings of the 41st Conference on Uncertainty in Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-105)
+, May, 2024.
+[
+pdf
+,
+bib
+]
+Causal Abstraction Inference under Lossy Representations
+K. Xia, E. Bareinboim.
+ICML-25.
+In
+Proceedings of the 42nd International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-124)
+, Jan, 2025.
+[
+pdf
+,
+bib
+]
+Automatic Reward Shaping from Confounded Offline Data
+M. Li, J. Zhang, E. Bareinboim.
+ICML-25.
+In
+Proceedings of the 42nd International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-123)
+, Jan, 2025.
+[
+pdf
+,
+bib
+]
+Counterfactual Graphical Models: Constraints and Inference
+J. Correa, E. Bareinboim.
+ICML-25.
+In
+Proceedings of the 42nd International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-115)
+, Aug, 2024.
+[
+pdf
+,
+bib
+]
+Spotlight Poster (2.6%, out of 12,107 papers).
+Counterfactual Realizability
+A. Raghavan, E. Bareinboim.
+ICLR-25.
+In
+Proceedings of the 13rd International Conference on Learning Representations
+.
+Columbia CausalAI Laboratory, Technical Report (R-113)
+, May, 2024.
+[
+pdf
+,
+bib
+]
+Spotlight Presentation (<5.2%, out of 11,373 papers).
+Testing Causal Models with Hidden Variables in Polynomial Delay via Conditional Independencies
+H. Jeong, A. Ejaz, J. Tian, E. Bareinboim.
+AAAI-25.
+In
+Proceedings of the 39th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-117)
+, Aug, 2024.
+[
+pdf
+,
+slides
+,
+bib
+,
+code
+]
+Oral Presentation (<5%, out of 12,957 papers).
+Counterfactual Identification Under Monotonicity Constraints
+A. Maiti, D. Plecko, E. Bareinboim.
+AAAI-25.
+In
+Proceedings of the 39th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-116)
+, Aug, 2024.
+[
+pdf
+,
+slides
+,
+blog
+,
+bib
+]
+Fairness-Accuracy Trade-Offs: A Causal Perspective
+D. Plecko, E. Bareinboim.
+AAAI-25.
+In
+Proceedings of the 39th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-107)
+, May, 2024.
+[
+pdf
+,
+bib
+]
+2024:
+Unified Covariate Adjustment for Causal Inference
+Y. Jung, J. Tian, E. Bareinboim.
+NeurIPS-24.
+In
+Proceedings of the 38th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-112)
+, May, 2024.
+[
+pdf
+,
+bib
+]
+Disentangled Representation Learning in Non-Markovian Causal Systems
+A. Li, Y. Pan, E. Bareinboim.
+NeurIPS-24.
+In
+Proceedings of the 38th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-110)
+, May, 2024.
+[
+pdf
+,
+bib
+]
+Mind the Gap: A Causal Perspective on Bias Amplification in Prediction & Decision-Making
+D. Plecko, E. Bareinboim.
+NeurIPS-24.
+In
+Proceedings of the 38th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-108)
+, May, 2024.
+[
+pdf
+,
+bib
+]
+Causal Imitation for Markov Decision Processes: a Partial Identification Approach
+K. Ruan, J. Zhang, S. Di, E. Bareinboim.
+NeurIPS-24.
+In
+Proceedings of the 38th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-104)
+, May, 2024.
+[
+pdf
+,
+bib
+]
+Partial Transportability for Domain Generalization
+K. Jalaldoust, A. Bellot, E. Bareinboim.
+NeurIPS-24.
+In
+Proceedings of the 38th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-88),
+May, 2023.
+[
+pdf
+,
+bib
+]
+Counterfactual Image Editing
+Y. Pan, E. Bareinboim.
+ICML-24.
+In
+Proceedings of the 41st International Conference on Machine Learning
+Columbia CausalAI Laboratory, Technical Report (R-103)
+, Dec, 2023.
+[
+pdf
+,
+bib
+]
+Causally Aligned Curriculum Learning
+M. Li. J. Zhang, E. Bareinboim.
+ICLR-24.
+In
+Proceedings of the 12th International Conference on Learning Representations
+Columbia CausalAI Laboratory, Technical Report (R-102)
+, Oct, 2023.
+[
+pdf
+,
+bib
+]
+Neural Causal Abstractions
+K. Xia, E. Bareinboim.
+AAAI-24.
+In
+Proceedings of the 38th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-101)
+, Dec, 2023.
+[
+pdf
+,
+bib
+,
+code
+]
+Transportable Representations for Domain Generalization
+K. Jalaldoust, E. Bareinboim.
+AAAI-24.
+In
+Proceedings of the 38th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-99)
+, May, 2023.
+[
+pdf
+,
+bib
+]
+Towards Safe Policy Learning under Partial Identifiability: A Causal Approach
+J. Joshi, J. Zhang, E. Bareinboim.
+AAAI-24.
+In
+Proceedings of the 38th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-96)
+, May, 2023.
+[
+pdf
+,
+bib
+]
+Reconciling Predictive and Statistical Parity: A Causal Approach
+D. Plecko, E. Bareinboim.
+AAAI-24.
+In
+Proceedings of the 38th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-92)
+, February, 2023.
+[
+pdf
+,
+bib
+]
+Scores for Learning Discrete Causal Graphs with Unobserved Confounders
+A. Bellot, J. Zhang, E. Bareinboim.
+AAAI-24.
+In
+Proceedings of the 38th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-83)
+, May, 2022.
+[
+pdf
+,
+bib
+]
+2023:
+Causal discovery from observational and interventional data across multiple environments
+A. Li, A. Jaber, E. Bareinboim.
+NeurIPS-23.
+In
+Proceedings of the 37th Annual Conference on Neural Information Processing Systems.
+Columbia CausalAI Laboratory, Technical Report (R-98)
+, May, 2023.
+[
+pdf
+,
+bib
+]
+Estimating Causal Effects Identifiable from Combination of Observations and Experiments
+Y. Jung, I. Díaz, J. Tian, E. Bareinboim.
+NeurIPS-23.
+In
+Proceedings of the 37th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-97)
+, May, 2023.
+[
+pdf
+,
+bib
+]
+Causal Fairness for Outcome Control
+D. Plecko, E. Bareinboim.
+NeurIPS-23.
+In
+Proceedings of the 37th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-95)
+, May, 2023.
+[
+pdf
+,
+bib
+]
+Nonparametric Identifiability of Causal Representations from Unknown Interventions
+J. von Kügelgen, M. Besserve, W. Liang, L. Gresele, A. Kekić, E. Bareinboim, D. Blei, B. Schölkopf
+NeurIPS-23.
+In
+Proceedings of the 37th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-94)
+, June, 2023.
+[
+pdf
+,
+bib
+]
+A Causal Framework for Decomposing Spurious Variations
+D. Plecko, E. Bareinboim.
+NeurIPS-23.
+In
+Proceedings of the 37th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-93)
+, May, 2023.
+[
+pdf
+,
+bib
+]
+Estimating Joint Treatment Effects by Combining Multiple Experiments
+Y. Jung, J. Tian, E. Bareinboim.
+ICML-23.
+In
+Proceedings of the 40th International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-91)
+, May, 2023.
+[
+pdf
+,
+bib
+]
+Causal Fairness Analysis
+D. Plecko, E. Bareinboim.
+FnTML-24.
+In
+Foundations and Trends in Machine Learning: Vol. 17: No. 3, pp 304-589
+, 2024.
+Columbia CausalAI Laboratory, Technical Report (R-90)
+, July, 2022.
+[
+pdf
+,
+bib
+]
+Causal Imitation Learning via Inverse Reinforcement Learning
+K. Ruan, J. Zhang, S. Di, E. Bareinboim.
+ICLR-23.
+In
+Proceedings of the 11th International Conference on Learning Representations
+.
+Columbia CausalAI Laboratory, Technical Report (R-89)
+, Sep, 2022.
+[
+pdf
+,
+bib
+]
+Neural Causal Models for Counterfactual Identification and Estimation
+K. Xia, Y. Pan, E. Bareinboim.
+ICLR-23.
+In
+Proceedings of the 11th International Conference on Learning Representations
+.
+Columbia CausalAI Laboratory, Technical Report (R-87)
+, May, 2022.
+[
+pdf
+,
+bib
+,
+code
+]
+Effect Identification in Causal Diagrams with Clustered Variables
+T. Anand, A. Ribeiro, J. Tian, E. Bareinboim.
+AAAI-23.
+In
+Proceedings of the 37th AAAI Conference on Artificial Intelligence
+.
+Columbia CausalAI Laboratory, Technical Report (R-77)
+, Jun, 2021.
+[
+pdf
+,
+bib
+]
+2022:
+Causal Identification under Markov equivalence: Calculus, Algorithm, and Completeness
+A. Jaber, A. Ribeiro, JJ. Zhang, E. Bareinboim.
+NeurIPS-22.
+In
+Proceedings of the 36th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-86)
+, May, 2022.
+[
+pdf
+,
+bib
+]
+Highlighted Paper (<2%,  out of 10,411 papers).
+Finding and Listing Front-door Adjustment Sets
+H. Jeong, J. Tian, E. Bareinboim.
+NeurIPS-22.
+In
+Proceedings of the 36th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-85)
+, Oct, 2022.
+[
+pdf
+,
+bib
+,
+code
+]
+Online Reinforcement Learning for Mixed Policy Scopes
+J. Zhang, E. Bareinboim.
+NeurIPS-22.
+In
+Proceedings of the 36th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-84)
+, May, 2022.
+[
+pdf
+,
+bib
+]
+Counterfactual Transportability: A Formal Approach
+J. Correa, S. Lee, E. Bareinboim.
+ICML-22.
+In
+Proceedings of the 39th International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-82)
+, May, 2022.
+[
+pdf
+,
+bib
+]
+On Measuring Causal Contributions via do-Interventions
+Y. Jung, S. Kasiviswanathan, J. Tian, D. Janzing, E. Bareinboim.
+ICML-22.
+In
+Proceedings of the 39th International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-81)
+, May, 2022.
+[
+pdf
+,
+bib
+]
+Partial Counterfactual Identification from Observational and Experimental Data
+J. Zhang, J. Tian, E. Bareinboim.
+ICML-22.
+In
+Proceedings of the 39th International Conference on Machine Learning
+.
+Columbia CausalAI Laboratory, Technical Report (R-78)
+, Jun, 2021.
+[
+pdf
+,
+bib
+]
+Causal Transportability for Visual Recognition
+C. Mao, K. Xia, J. Wang, H. Wang, J. Yang, E. Bareinboim, C. Vondrick
+CVPR-22.
+In
+Proceedings of the IEEE/CVF Conference on Computer Vision & Pattern Recognition, 2022
+.
+Columbia CausalAI Laboratory, Technical Report (R-74)
+, Apr, 2022.
+[
+pdf
+,
+bib
+]
+Causal Inference and Data Fusion: Towards an Accelerated Process of Scientific Discovery
+A. Ribeiro, E. Bareinboim.
+OECD-22.
+Organisation for Economic Co-operation and Development,
+Volume “AI and the productivity of science”.
+Columbia CausalAI Laboratory, Technical Report (R-73)
+, Apr, 2022.
+[
+pdf
+,
+bib
+]
+Can Humans Be Out of the Loop?
+J. Zhang, E. Bareinboim.
+CleaR-22.
+In
+Proceedings of the 1st Conference on Causal Learning and Reasoning
+, 2022.
+Columbia CausalAI Laboratory, Technical Report (R-64)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+2021:
+The Causal-Neural Connection: Expressiveness, Learnability, and Inference
+K. Xia, K. Lee, Y. Bengio, E. Bareinboim.
+NeurIPS-21.
+In
+Proceedings of the 35th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-80)
+, Jun, 2021.
+[
+pdf
+,
+bib
+,
+code
+]
+Nested Counterfactual Identification from Arbitrary Surrogate Experiments
+J. Correa, S. Lee, E. Bareinboim.
+NeurIPS-21.
+In
+Proceedings of the 35th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-79)
+, Jun, 2021.
+[
+pdf
+,
+bib
+]
+Sequential Causal Imitation Learning with Unobserved Confounders
+D. Kumor, J. Zhang, E. Bareinboim.
+NeurIPS-21.
+In
+Proceedings of the 35th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-76)
+, Jun, 2021.
+[
+pdf
+,
+bib
+]
+Oral Presentation (<1%,  out of 9,122 papers).
+Double Machine Learning Density Estimation for Local Treatment Effects with Instruments
+Y. Jung, J. Tian, E. Bareinboim.
+NeurIPS-21.
+In
+Proceedings of the 35th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-75)
+, Jun, 2021.
+[
+pdf
+,
+bib
+]
+Spotlight Presentation (<3%,  out of 9,122 papers).
+Causal Identification with Matrix Equations
+S. Lee, E. Bareinboim.
+NeurIPS-21.
+In
+Proceedings of the 35th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-70)
+, Jun, 2021.
+[
+pdf
+,
+bib
+]
+Oral Presentation (<1%,  out of 9,122 papers).
+Non-Parametric Methods for Partial Identification of Causal Effects
+J. Zhang, E. Bareinboim.
+Columbia CausalAI Laboratory, Technical Report (R-72)
+, Feb, 2021.
+[
+pdf
+,
+bib
+]
+Estimating Identifiable Causal Effects on Markov Equiv. Class through Double Machine Learning
+Y. Jung, J. Tian, E. Bareinboim.
+ICML-21.
+In
+Proceedings of the  38th International Conference on Machine Learning
+, 2021.
+Columbia CausalAI Laboratory, Technical Report (R-71)
+, Feb, 2021.
+[
+pdf
+,
+bib
+]
+Estimating Identifiable Causal Effects through Double Machine Learning
+Y. Jung, J. Tian, E. Bareinboim.
+AAAI-21.
+In
+Proceedings of the 35th AAAI Conference on Artificial Intelligence
+, 2021.
+Columbia CausalAI Laboratory, Technical Report (R-69)
+, Dec, 2020.
+[
+pdf
+,
+bib
+]
+Bounding Causal Effects on Continuous Outcomes
+J. Zhang, E. Bareinboim.
+AAAI-21.
+In
+Proceedings of the 35th AAAI Conference on Artificial Intelligence
+, 2021.
+Columbia CausalAI Laboratory, Technical Report (R-61)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+2020:
+General Transportability of Soft Interventions: Completeness Results
+J. Correa, E. Bareinboim.
+NeurIPS-20.
+In
+Proceedings of the 34th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-68)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+Causal Discovery from Soft Interventions with Unknown Targets: Characterization & Learning
+A. Jaber, M. Kocaoglu, K. Shanmugam, E. Bareinboim.
+NeurIPS-20.
+In
+Proceedings of the 34th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-67)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+Causal Imitation Learning with Unobserved Confounders
+J. Zhang, D. Kumor, E. Bareinboim.
+NeurIPS-20.
+In
+Proceedings of the 34th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-66)
+, Jun, 2020.
+[
+pdf
+,
+slides
+,
+bib
+]
+Oral Presentation (105 out of 9,454 papers).
+Characterizing Optimal Mixed Policies: Where to Intervene, What to Observe
+S. Lee, E. Bareinboim.
+NeurIPS-20.
+In
+Proceedings of the 34th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-63)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+Learning Causal Effects via Weighted Empirical Risk Minimization
+Y. Jung, J. Tian, E. Bareinboim.
+NeurIPS-20.
+In
+Proceedings of the 34th Annual Conference on Neural Information Processing Systems
+.
+Columbia CausalAI Laboratory, Technical Report (R-62)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+On Pearl’s Hierarchy and the Foundations of Causal Inference
+E. Bareinboim, J. Correa, D. Ibeling, T. Icard.
+ACM-22.
+In
+Probabilistic and Causal Inference: The Works of Judea Pearl (ACM, Special Turing Series), pp. 507-556, 2022.
+Columbia CausalAI Laboratory, Technical Report (R-60)
+, Jul, 2020.
+[
+pdf
+,
+bib
+]
+Causal Effect Identifiability under Partial-Observability
+S. Lee, E. Bareinboim.
+ICML-20.
+In
+Proceedings of the  37th International Conference on Machine Learning
+, 2020.
+Columbia CausalAI Laboratory, Technical Report (R-58)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+Designing Optimal Dynamic Treatment Regimes: A Causal Reinforcement Learning Approach
+J. Zhang, E. Bareinboim.
+ICML-20.
+In
+Proceedings of the  37th International Conference on Machine Learning
+, 2020.
+Columbia CausalAI Laboratory, Technical Report (R-57)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+Efficient Identification in Linear Structural Causal Models with Auxiliary Cutsets
+D. Kumor, C. Cinelli, E. Bareinboim.
+ICML-20.
+In
+Proceedings of the  37th International Conference on Machine Learning
+, 2020.
+Columbia CausalAI Laboratory, Technical Report (R-56)
+, Jun, 2020.
+[
+pdf
+,
+bib
+]
+A Calculus For Stochastic Interventions: Causal Effect Identification and Surrogate Experiments
+J. Correa, E. Bareinboim.
+AAAI-20.
+In
+Proceedings of the 34th AAAI Conference on Artificial Intelligence
+, 2020.
+Columbia CausalAI Laboratory, Technical Report (R-55)
+, Nov, 2019.
+[
+pdf
+,
+bib
+]
+Estimating Causal Effects Using Weighting-Based Estimators
+Y. Jung, J. Tian, E. Bareinboim.
+AAAI-20.
+In
+Proceedings of the 34th AAAI Conference on Artificial Intelligence
+, 2020.
+Columbia CausalAI Laboratory, Technical Report (R-54)
+, Nov, 2019.
+[
+pdf
+,
+bib
+]
+General Transportability: Synthesis of Experiments from Heterogeneous Domains
+S. Lee, J. Correa, E. Bareinboim.
+AAAI-20.
+In
+Proceedings of the 34th AAAI Conference on Artificial Intelligence
+, 2020.
+Columbia CausalAI Laboratory, Technical Report (R-53)
+, Nov, 2019.
+[
+pdf
+,
+bib
+]
+Identifiability from a Combination of Observations and Experiments
+S. Lee, J. Correa, E. Bareinboim.
+AAAI-20.
+In
+Proceedings of the 34th AAAI Conference on Artificial Intelligence
+, 2020.
+Columbia CausalAI Laboratory, Technical Report (R-52)
+, Nov, 2019.
+[
+pdf
+,
+bib
+]
+2019:
+Causal Inference and Data-Fusion in Econometrics
+P. Hünermund, E. Bareinboim.
+EJ-23.
+The Econometrics Journal
+, 2023.
+Columbia CausalAI Laboratory, Technical Report (R-51)
+, Dec, 2019.
+[
+pdf
+,
+bib
+]
+Identification of Conditional Causal Effects under Markov Equivalence
+A. Jaber, JJ. Zhang, E. Bareinboim.
+NeurIPS-19.
+In
+Proceedings of the 33rd Annual Conference on Neural Information Processing Systems
+, 2019.
+Spotlight Presentation (164 out of 6743 papers).
+Columbia CausalAI Laboratory, Technical Report (R-50)
+, Sep, 2019.
+[
+pdf
+,
+bib
+]
+Efficient Identification in Linear Structural Causal Models with Instrumental Cutsets
+D. Kumor, B. Chen, E. Bareinboim.
+NeurIPS-19.
+In
+Proceedings of the 33rd Annual Conference on Neural Information Processing Systems
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-49)
+, Oct, 2019.
+[
+pdf
+,
+bib
+]
+Near-Optimal Reinforcement Learning in Dynamic Treatment Regimes
+J. Zhang, E. Bareinboim.
+NeurIPS-19.
+In
+Proceedings of the 33rd Annual Conference on Neural Information Processing Systems
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-48)
+, Oct, 2019.
+[
+pdf
+,
+bib
+]
+Characterization and Learning of Causal Graphs with Latent Variables from Soft Interventions
+M. Kocaoglu, A. Jaber, K. Shanmugam, E. Bareinboim.
+NeurIPS-19.
+In
+Proceedings of the 33rd Annual Conference on Neural Information Processing Systems
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-47)
+, Oct, 2019.
+[
+pdf
+,
+bib
+]
+General Identifiability with Arbitrary Surrogate Experiments
+S. Lee, J. Correa, E. Bareinboim.
+UAI-19.
+In
+Proceedings of the 35th Conference on Uncertainty in Artificial Intelligence
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-46)
+, May, 2019.
+[
+pdf
+,
+errata
+,
+bib
+]
+Best Paper Award (1 out of 450 papers).
+From Statistical Transportability to Estimating the Effect of Stochastic Interventions
+J. Correa, E. Bareinboim.
+IJCAI-19.
+In
+Proceedings of the 28th International Joint Conference on Artificial Intelligence
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-45)
+, May, 2019.
+[
+pdf
+,
+bib
+]
+On Causal Identification under Markov Equivalence
+A. Jaber, JJ. Zhang, E. Bareinboim.
+IJCAI-19.
+In
+Proceedings of the 28th International Joint Conference on Artificial Intelligence
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-44)
+, May, 2019.
+[
+pdf
+,
+bib
+]
+Adjustment Criteria for Generalizing Experimental Findings
+J. Correa, J. Tian, E. Bareinboim.
+ICML-19.
+In
+Proceedings of the  36th International Conference on Machine Learning
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-43)
+, Apr, 2019.
+[
+pdf
+,
+bib
+]
+Causal Identification under Markov Equivalence: Completeness Results
+A. Jaber, JJ. Zhang, E. Bareinboim.
+ICML-19.
+In
+Proceedings of the  36th International Conference on Machine Learning
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-42)
+, Apr, 2019.
+[
+pdf
+,
+bib
+]
+Sensitivity Analysis of Linear Structural Causal Models
+C. Cinelli, D. Kumor, B. Chen, J. Pearl, E. Bareinboim.
+ICML-19.
+In
+Proceedings of the  36th International Conference on Machine Learning
+, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-41)
+, Apr, 2019.
+[
+pdf
+,
+bib
+]
+Structural Causal Bandits with Non-manipulable Variables
+S. Lee, E. Bareinboim.
+AAAI-19.
+In
+Proceedings of the 33rd AAAI Conference on Artificial Intelligence,
+2019.
+Columbia CausalAI Laboratory, Technical Report (R-40)
+, Nov, 2018.
+[
+pdf
+,
+bib
+]
+Counterfactual Randomization: Rescuing Experimental Studies from Obscured Confounding
+A. Forney, E. Bareinboim.
+AAAI-19.
+In
+Proceedings of the 33rd AAAI Conference on Artificial Intelligence,
+2019.
+Columbia CausalAI Laboratory, Technical Report (R-39)
+, Nov, 2018.
+[
+pdf
+,
+bib
+]
+Identification of Causal Effects in the Presence of Selection Bias
+J. Correa, J. Tian, E. Bareinboim.
+AAAI-19.
+In
+Proceedings of the 33rd AAAI Conference on Artificial Intelligence,
+2019.
+Columbia CausalAI Laboratory, Technical Report (R-38)
+, Nov, 2018.
+[
+pdf
+,
+bib
+]
+2018:
+Equality of Opportunity in Classification: A Causal Approach
+J. Zhang, E. Bareinboim.
+NeurIPS-18.
+In
+Proceedings of the 32nd Annual Conference on Neural Information Processing Systems
+, 2018.
+Columbia CausalAI Laboratory, Technical Report (R-37)
+, Oct, 2018.
+[
+pdf
+,
+bib
+]
+Structural Causal Bandits: Where to Intervene?
+S. Lee, E. Bareinboim.
+NeurIPS-18.
+In
+Proceedings of the 32nd Annual Conference on Neural Information Processing Systems
+, 2018.
+Columbia CausalAI Laboratory, Technical Report (R-36)
+, Sep, 2018.
+[
+pdf
+,
+bib
+,
+code
+]
+Causal Identification under Markov Equivalence
+A. Jaber, JJ. Zhang, E. Bareinboim.
+UAI-18.
+In
+Proceedings of the 34th Conference on Uncertainty in Artificial Intelligence
+, 2018.
+Columbia CausalAI Laboratory, Technical Report (R-35)
+, Aug, 2018.
+[
+pdf
+,
+bib
+]
+Best Student Paper Award (1 out of 337 papers).
+Non-Parametric Path Analysis in Structural Causal Models
+J. Zhang, E. Bareinboim.
+UAI-18.
+In
+Proceedings of the 34th Conference on Uncertainty in Artificial Intelligence
+, 2018.
+Columbia CausalAI Laboratory, Technical Report (R-34)
+, May, 2018.
+[
+pdf
+,
+bib
+]
+Budgeted Experiment Design for Causal Structure Learning
+A. Ghassami, S. Salehkaleybar, N. Kiyavash, E. Bareinboim.
+ICML-18.
+In
+Proceedings of the  35th International Conference on Machine Learning
+, 2018.
+Columbia CausalAI Laboratory, Technical Report (R-33)
+, May, 2018.
+[
+pdf
+,
+bib
+]
+A Graphical Criterion for Effect Identification in Equivalence Classes of Causal Diagrams
+A. Jaber, JJ. Zhang, E. Bareinboim.
+IJCAI-18.
+In
+Proceedings of the 27th International Joint Conference on Artificial Intelligence
+, 2018.
+Columbia CausalAI Laboratory, Technical Report (R-32)
+, May, 2018.
+[
+pdf
+,
+bib
+]
+A note on "Generalizability of Study Results (Lesko et al., 2017)"
+J. Pearl, E. Bareinboim.
+EPI-18.
+Epidemiology,
+v. 30(2), pp. 186-188, 2019.
+Columbia CausalAI Laboratory, Technical Report (R-31)
+, Apr, 2018.
+[
+pdf
+,
+bib
+]
+Fairness in Decision-Making -- The Causal Explanation Formula
+J. Zhang, E. Bareinboim.
+AAAI-18.
+In
+Proceedings of the 32nd AAAI Conference on Artificial Intelligence,
+2018.
+Columbia CausalAI Laboratory, Technical Report (R-30)
+, Nov, 2017.
+[
+pdf
+,
+bib
+]
+Generalized Adjustment Under Confounding and Selection Biases
+J. Correa, J. Tian, E. Bareinboim.
+AAAI-18.
+In
+Proceedings of the 32nd AAAI Conference on Artificial Intelligence,
+2018.
+Columbia CausalAI Laboratory, Technical Report (R-29)
+, Nov, 2017.
+[
+pdf
+,
+bib
+]
+Outstanding Paper Award Honorable Mention (2 out of 3,800 papers).
+2017:
+Experimental Design for Learning Causal Graphs with Latent Variables
+M. Kocaoglu, K. Shanmugam, E. Bareinboim.
+NeurIPS-17.
+In
+Proceedings of the 31st Annual Conference on Neural Information Processing Systems
+, 2017.
+Columbia CausalAI Laboratory, Technical Report (R-28)
+, Nov, 2017.
+[
+pdf
+,
+bib
+]
+Identification and Model Testing in Linear Structural Equation Models using Auxiliary Variables
+B. Chen, D. Kumor, E. Bareinboim.
+ICML-17.
+In
+Proceedings of the  34th International Conference on Machine Learning
+, 2017.
+Columbia CausalAI Laboratory, Technical Report (R-27)
+, Jun, 2017.
+[
+pdf
+,
+bib
+]
+Counterfactual Data-Fusion for Online Reinforcement Learners
+A. Forney, J. Pearl, E. Bareinboim.
+ICML-17.
+In
+Proceedings of the  34th International Conference on Machine Learning
+, 2017.
+Columbia CausalAI Laboratory, Technical Report (R-26)
+, Jun, 2017.
+[
+pdf
+,
+bib
+]
+Transfer Learning in Multi-Armed Bandits: A Causal Approach
+J. Zhang, E. Bareinboim.
+IJCAI-17.
+In
+Proceedings of the 26th International Joint Conference on Artificial Intelligence
+, 2017.
+Columbia CausalAI Laboratory, Technical Report (R-25)
+, Jun, 2017.
+[
+pdf
+,
+bib
+]
+Causal Effect Identification by Adjustment under Confounding and Selection Biases
+J. Correa, E. Bareinboim.
+AAAI-17.
+In
+Proceedings of the 31st AAAI Conference on Artificial Intelligence
+, 2017.
+Columbia CausalAI Laboratory, Technical Report (R-24)
+, Nov, 2016.
+[
+pdf
+,
+bib
+]
+2016:
+Markov Decision Processes with Unobserved Confounders: A Causal Approach
+J. Zhang, E. Bareinboim.
+Columbia CausalAI Laboratory, Technical Report (R-23)
+, 2016.
+[
+pdf
+,
+bib
+]
+Incorporating Knowledge into Structural Equation Models using Auxiliary Variables
+B. Chen, J. Pearl, E. Bareinboim.
+IJCAI-16.
+In
+Proceedings of the 25th International Joint Conference on Artificial Intelligence
+, 2016.
+Columbia CausalAI Laboratory, Technical Report (R-22)
+, 2016.
+[
+pdf
+,
+bib
+]
+Causal Inference and The Data-Fusion Problem
+E. Bareinboim, J. Pearl.
+PNAS-16.
+Proceedings of the National Academy of Sciences
+, v. 113 (27), pp. 7345-7352, 2016.
+Columbia CausalAI Laboratory, Technical Report (R-21)
+, 2016. [
+pdf
+,
+bib
+]
+Comment on "Causal Inference Using Invariance Prediction: Identification and Confidence Intervals (by Peters, Buhlmann and Meinshausen)"
+E. Bareinboim.
+RSS-16.
+Journal of the Royal Statistical Society
+, Series B.
+Columbia CausalAI Laboratory, Technical Report (R-20)
+, 2016.
+[
+bib
+]
+2015:
+Bandits with Unobserved Confounders: A Causal Approach
+E. Bareinboim, A. Forney, J. Pearl.
+NeurIPS-15.
+In
+Proceedings of the 28th Annual Conference on Neural Information Processing Systems
+, 2015.
+Columbia CausalAI Laboratory, Technical Report (R-19)
+, 2015.
+[
+pdf
+,
+bib
+]
+Recovering Causal Effects From Selection Bias
+E. Bareinboim, J. Tian.
+AAAI-15.
+In
+Proceedings of the 29th AAAI Conference on Artificial Intelligence
+, 2015.
+Columbia CausalAI Laboratory, Technical Report (R-18)
+, 2015.
+[
+pdf
+,
+bib
+]
+2014:
+Transportability from Multiple Environments with Limited Experiments: Completeness Results
+E. Bareinboim, J. Pearl.
+NeurIPS-14.
+In
+Proceedings of the 27th Annual Conference on Neural Information Processing Systems
+, 2014.
+[
+pdf
+,
+bib
+]
+Spotlight Presentation (62 out of 1678 papers).
+Recovering from Selection Bias in Causal and Statistical Inference
+E. Bareinboim, J. Tian, J. Pearl.
+AAAI-14.
+In
+Proceedings of the 28th AAAI Conference on Artificial Intelligence
+, 2014.
+[
+pdf
+,
+bib
+]
+Supplemental material, UCLA Cognitive Systems Laboratory, Technical Report (R-425-sup).
+[
+pdf
+]
+Best Paper Award (1 out of 1,406 papers).
+External Validity: From do-calculus to Transportability across Populations
+J. Pearl, E. Bareinboim.
+StSci-14.
+Statistical Science
+, v. 29(4), pp. 579-595, 2014.
+[
+pdf
+,
+bib
+]
+Generalizability in Causal Inference: Theory and Algorithms
+E. Bareinboim.
+Ph.D. Thesis, Computer Science Department, UCLA, 2014.
+[
+pdf
+,
+errata
+,
+bib
+]
+2013:
+Transportability from Multiple Environments with Limited Experiments
+E. Bareinboim, S. Lee, V. Honavar, J. Pearl.
+NeurIPS-13.
+In
+Proceedings of the 26th Annual Conference on Neural Information Processing Systems
+, 2013.
+[
+pdf
+,
+bib
+]
+Causal Transportability with Limited Experiments
+E. Bareinboim, J. Pearl.
+AAAI-13.
+In
+Proceedings of the 27th AAAI Conference on Artificial Intelligence
+, 2013.
+[
+pdf
+,
+bib
+]
+Meta-Transportability of Causal Effects: A Formal Approach
+E. Bareinboim, J. Pearl.
+AISTATS-13.
+In
+Proceedings of the 16th International Conference on Artificial Intelligence and Statistics
+, 2013.
+[
+pdf
+,
+bib
+]
+A General Algorithm for Deciding Transportability of Experimental Results
+E. Bareinboim, J. Pearl.
+JCI-13.
+Journal of Causal Inference
+, v. 1(1), pp. 107--134, 2013.
+[
+pdf
+,
+bib
+]
+2012:
+Causal Inference by Surrogate Experiments: z-Identifiability
+E. Bareinboim, J. Pearl.
+UAI-12.
+In
+Proceedings of the 28th Conference on Uncertainty in Artificial Intelligence
+, 2012.
+[
+pdf
+,
+bib
+]
+Transportability of Causal Effects: Completeness Results
+E. Bareinboim, J. Pearl.
+AAAI-12.
+In
+Proceedings of the 26th AAAI Conference on Artificial Intelligence
+, 2012.
+[
+pdf
+,
+bib
+]
+Controlling Selection Bias in Causal Inference
+E. Bareinboim, J. Pearl.
+AISTATS-12.
+In
+Proceedings of the 15th International Conference on Artificial Intelligence and Statistics
+, 2012.
+[
+pdf
+,
+bib
+]
+Local Characterizations of Causal Bayesian Networks
+E. Bareinboim, C. Brito, J. Pearl.
+LNAI-12.
+In
+Lecture Notes in Artificial Intelligence, Springer
+, 2012.
+[
+pdf
+,
+bib
+]
+2011:
+Transportability of Causal and Statistical Relations: A Formal Approach
+J. Pearl, E. Bareinboim.
+AAAI-11.
+In
+Proceedings of the 25th AAAI Conference on Artificial Intelligence
+, 2011.
+[
+pdf
+,
+bib
+]
+Extended Technical Report (R-372), UCLA Cognitive Systems Laboratory.
+[
+pdf
+,
+bib
+]
+Controlling Selection Bias in Causal Inference
+(Short paper)
+E. Bareinboim, J. Pearl.
+AAAI-11.
+In
+Proceedings of the 25th AAAI Conference on Artificial Intelligence
+, 2011.
+[
+pdf
+,
+bib
+]
+External Validity and Transportability: A Formal Approach
+J. Pearl, E. Bareinboim.
+JSM-ASA-11.
+In
+Proceedings of the Joint Statistical Meetings, American Statistical Association
+, 2011.
+[
+pdf
+,
+bib
+]
+Local Characterizations of Causal Bayesian Networks
+E. Bareinboim, C. Brito, J. Pearl.
+GKR-IJCAI-11.
+In
+Proceedings of the GKR-22nd International Joint Conference on Artificial Intelligence
+, 2011.
+[
+pdf
+,
+bib
+]
+Analyzing Marginal Cases in Differential Shotgun Proteomics
+P. Carvalho, J. Fischer, J. Perales, J. Yates III, V. Barbosa, E. Bareinboim.
+Bioinformatics
+, Vol. 27, pp. 275-276, 2011.
+[
+pdf
+,
+bib
+]
+Pre-PhD:
+Descents and Nodal Load in Scale-Free Networks
+E. Bareinboim, V.C. Barbosa.
+Physical Review E
+, Vol. 77, 046111, 2008.
+[
+pdf
+,
+bib
+]
+October 27, 2026.
+
+--- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) ---
+'@eliasbareinboim' -> https://x.com/eliasbareinboim
+'NeurIPS-15' -> http://ftp.cs.ucla.edu/pub/stat_ser/r460.pdf
+'ICML-17' -> https://causalai.net/r26.pdf
+'IJCAI-17' -> https://causalai.net/r25.pdf
+'NeurIPS-18' -> https://causalai.net/r36.pdf
+'AAAI-19' -> https://causalai.net/r40.pdf
+'NeurIPS-19' -> https://causalai.net/r48.pdf
+'ICML-20' -> https://causalai.net/r57.pdf
+'NeurIPS-20a' -> https://causalai.net/r63.pdf
+'b' -> https://causalai.net/r66.pdf
+'c' -> https://causalai.net/r67.pdf
+'NeurIPS-21' -> https://causalai.net/r76.pdf
+'CleaR-22' -> https://causalai.net/r64.pdf
+'ICLR-23' -> https://causalai.net/r89.pdf
+'AAAI-24' -> https://causalai.net/r96.pdf
+'ICLR-24' -> https://causalai.net/r102.pdf
+'NeurIPS-24' -> https://causalai.net/r104.pdf
+'ICLR-25' -> https://causalai.net/r113.pdf
+'ICML-25' -> https://causalai.net/r123.pdf
+'UAI-25' -> https://causalai.net/r105.pdf
+'NeurIPS-25' -> https://causalai.net/r122.pdf
+'ICML-26' -> https://causalai.net/r141.pdf
+'ICML-20' -> https://crl.causalai.net/
+'link' -> https://causalai.net/r65.pdf
+'AAAI-18' -> https://causalai.net/r30.pdf
+'NeurIPS-18' -> https://causalai.net/r37.pdf
+'UAI-19' -> https://causalai.net/r46.pdf
+'NeurIPS-23a' -> https://causalai.net/r95.pdf
+'b' -> https://causalai.net/r93.pdf
+'AAAI-24' -> https://causalai.net/r92.pdf
+'NeurIPS-24' -> https://causalai.net/r108.pdf
+'AAAI-25' -> https://causalai.net/r107.pdf
+'ICML-22' -> https://fairness.causalai.net/
+'FnTML-24' -> https://causalai.net/r90.pdf
+'CVPR-22' -> https://arxiv.org/pdf/2204.12363.pdf
+'ICLR-23' -> https://causalai.net/r87.pdf
+'NeurIPS-23' -> https://arxiv.org/pdf/2306.00542
+'AAAI-24' -> https://causalai.net/r101.pdf
+'ICML-24' -> https://causalai.net/r103.pdf
+'NeurIPS-24' -> https://causalai.net/r110.pdf
+'NeurIPS-25a' -> https://causalai.net/r137.pdf
+'b' -> https://causalai.net/r127.pdf
+'ACM-22' -> https://causalai.net/r60.pdf
+'NeurIPS-21' -> https://causalai.net/r80.pdf
+'story' -> http://newsroom.ucla.edu/releases/solving-big-datas-fusion-problem
+'paper' -> http://ftp.cs.ucla.edu/pub/stat_ser/r450-reprint.pdf
+'link' -> https://causalai.net/AIs-10-to-Watch-Bareinboim.pdf
+'story' -> https://www.cs.purdue.edu/news/articles/2016/BarenboimAI10toWatch.html
+'link' -> https://www.youtube.com/watch?v=dUsokjG4DHc&t
+'ICML-19a' -> https://causalai.net/r42.pdf
+'b' -> https://causalai.net/r43.pdf
+'NeurIPS-19' -> https://proceedings.neurips.cc/paper/2019/file/b2ead76dfdc4ae56a2abd1896ec46291-Paper.pdf
+'AAAI-20a' -> https://causalai.net/r55.pdf
+'b' -> https://aaai.org/ojs/index.php/AAAI/article/view/6582/6438
+'ICML-20' -> https://causalai.net/r58.pdf
+'NeurIPS-20' -> https://causalai.net/r68.pdf
+'NeurIPS-21a' -> https://causalai.net/r70.pdf
+'b' -> https://causalai.net/r79.pdf
+'ICML-22' -> https://causalai.net/r82.pdf
+'NeurIPS-23' -> https://causalai.net/r97.pdf
+'AAAI-24' -> https://causalai.net/r99.pdf
+'NeurIPS-24a' -> https://causalai.net/r112.pdf
+'b' -> https://causalai.net/r88.pdf
+'AAAI-25a' -> https://causalai.net/r116.pdf
+'b' -> https://causalai.net/r117.pdf
+'NeurIPS-25a' -> https://causalai.net/r128.pdf
+'b' -> https://causalai.net/r130.pdf
+'c' -> https://causalai.net/r134.pdf
+'ICML-26' -> https://causalai.net/r144.pdf
+'pdf' -> https://causalai.net/cv-bareinboim.pdf
+'txt' -> https://causalai.net/bio-short-bareinboim.txt
+'txt' -> https://causalai.net/bio-bareinboim.txt
+'jpg' -> https://causalai.net/pic-bareinboim.jpg
+'x' -> https://x.com/eliasbareinboim
+'yt' -> https://www.youtube.com/causalai
+'gh' -> https://github.com/CausalAILab
+'link' -> https://causalai-book.net/
+'link' -> https://www.degruyter.com/view/j/jci
+'press' -> https://www.engineering.columbia.edu/news/team-led-by-elias-bareinboim-wins-5m-nsf-grant-transform-ai-decision-making
+'link' -> http://fairness.causalai.net/
+'paper' -> https://causalai.net/r90.pdf
+'link' -> https://www.nre.navy.mil/education-outreach/sponsored-research/yip/2022-young-investigators
+'link' -> https://sloan.org/grant-detail/9620
+'link' -> http://why21.causalai.net/
+'link' -> https://causalai.net/r60.pdf
+'link' -> http://crl.causalai.net/
+'pdf' -> https://causalai.net/r46.pdf
+'link' -> http://why19.causalai.net/
+'link' -> https://causalai.net/r35.pdf
+'link' -> https://causalai.net/r29.pdf
+'link' -> https://causalai.net/causal-uai17/
+'pdf' -> https://causalai.net/AIs-10-to-Watch-Bareinboim.pdf
+'link' -> http://nugget.unisa.edu.au/CD2016/index.html
+'link' -> http://people.hss.caltech.edu/~fde/UAI2016WS/
+'here' -> http://www.computingreviews.com/recommend/bestof/notableitems.cfm?bestYear=2014
+'link' -> http://ftp.cs.ucla.edu/pub/stat_ser/r425.pdf
+'2014 Dan David Scholars' -> http://www.dandavidprize.org/scholars/2014
+'here' -> https://causalai.net/dan-david-bareinboim.jpg
+'link' -> http://people.tuebingen.mpg.de/causal-learning/
+'call for papers' -> http://tist.acm.org/CFPs/TIST-SI-CDI.html
+'link' -> http://research.microsoft.com/apps/video/default.aspx?id=206977
+'here' -> http://techtalks.tv/talks/meta-transportability-of-causal-effects-a-formal-approach/58079/
+'syllabus' -> https://causalai.net/cs4775_syllabus23f.pdf
+'link' -> http:///causalai.net/ci24
+'link' -> http:///causalai.net/ci23
+'link' -> http:///causalai.net/ctai23
+'link' -> http:///causalai.net/ci2i3s
+'syllabus' -> https://causalai.net/cs4775_syllabus22f.pdf
+'link' -> http:///causalai.net/ci22
+'link' -> http:///causalai.net/ci22s
+'syllabus' -> https://causalai.net/cs4775_syllabus20f.pdf
+'link' -> http:///causalai.net/ci20
+'link' -> http:///causalai.net/ci21s
+'syllabus' -> https://causalai.net/cs590_syllabus17.pdf
+'link' -> http://www.cs.purdue.edu/~eb/ci19
+'syllabus' -> https://causalai.net/cs590-ai18_syllabus.pdf
+'link' -> http://www.cs.purdue.edu/~eb/ai18f
+'syllabus' -> https://causalai.net/cs471-ai_syllabus.pdf
+'link' -> http://www.cs.purdue.edu/~eb/ai18
+'link' -> http://www.cs.purdue.edu/~eb/ci17
+'link' -> http://www.cs.purdue.edu/~eb/ai17
+'syllabus' -> https://causalai.net/cs590-ai_syllabus.pdf
+'link' -> https://causalai.net/ai16
+'syllabus' -> https://causalai.net/cs590_syllabus.pdf
+'link' -> http://www.cs.purdue.edu/~eb/ci16
+'syllabus' -> https://causalai.net/cs578_syllabus.pdf
+'link' -> http://www.cs.purdue.edu/~eb/ml15/
+'Alina Chandra' -> https://nuriachandra.github.io/nchandra/
+'Adiba Ejaz' -> https://www.cs.columbia.edu/~adiba.ejaz/
+'Shreyas Havaldar' -> https://shreyashavaldar7.github.io/
+'Inwoo Hwang' -> https://iwhwang.github.io/
+'Kasra Jalaldoust' -> https://www.cs.columbia.edu/~kasra/
+'Hyun Chai Jeong' -> https://www.linkedin.com/in/hyunchai-jeong-222a6a342/
+'Kai-Zhan Lee' -> https://scholar.google.com/citations?user=BAZQ1cgAAAAJ&hl=en
+'Mingxuan Li' -> https://mingxuan.me/
+'Aurghya Maiti' -> https://aurghya.github.io/
+'Yushu Pan' -> https://www.linkedin.com/in/yushu-pan-699a37194/
+'Arvind Raghavan' -> https://arvindraghavan.org/
+'Terry Tong' -> https://terrytong-git.github.io/
+'Jeffrey Wu' -> https://jeffreywu13579.github.io/
+'Tara Anand' -> https://taraanand.github.io/
+'Juan D. Correa' -> https://jdcorrea.me/
+'Amin Jaber' -> https://scholar.google.com/citations?user=Dfu661gAAAAJ&hl=en
+'Daniel Kumor' -> https://dkumor.com/about/
+'Yonghan Jung' -> https://sites.google.com/view/yonghanjung
+'Alexis Bellot' -> https://alexisbellot.github.io/Website/
+'Sanghack Lee' -> https://www.sanghacklee.me/
+'Adele Ribeiro' -> https://adele.github.io/#about
+'Junzhe Zhang' -> https://junzhez.com/
+'Adam Li' -> https://adam2392.github.io/
+'Drago Plecko' -> https://www.cs.columbia.edu/~dplecko
+'Kevin Xia' -> https://springo.github.io/
+'slides' -> https://fairness.causalai.net/fairness-icml22.pdf
+'video' -> https://www.youtube.com/watch?v=k2hC2jxAmBI
+'website' -> https://fairness.causalai.net/
+'video' -> https://www.youtube.com/watch?v=2xezFQvpJc8
+'slides' -> https://crl.causalai.net/crl-icml20.pdf
+'video' -> https://www.youtube.com/watch?v=QRTgLWfFBMM
+'website' -> https://crl.causalai.net/
+'video' -> https://www.youtube.com/watch?v=-cfXn3vopyw
+'pdf' -> https://causalai.net/r155.pdf
+'bib' -> https://causalai.net/references/r155.bib
+'pdf' -> https://causalai.net/r154.pdf
+'bib' -> https://causalai.net/references/r154.bib
+'pdf' -> https://causalai.net/r153.pdf
+'bib' -> https://causalai.net/references/r153.bib
+'pdf' -> https://causalai.net/r152.pdf
+'bib' -> https://causalai.net/references/r152.bib
+'pdf' -> https://causalai.net/r149.pdf
+'bib' -> https://causalai.net/references/r149.bib
+'pdf' -> https://causalai.net/r135.pdf
+'bib' -> https://causalai.net/references/r135.bib
+'pdf' -> https://causalai.net/r150.pdf
+'bib' -> https://causalai.net/references/r150.bib
+'pdf' -> https://causalai.net/r138.pdf
+'bib' -> https://causalai.net/references/r138.bib
+'pdf' -> https://causalai.net/r144.pdf
+'bib' -> https://causalai.net/references/r144.bib
+'pdf' -> https://causalai.net/r141.pdf
+'bib' -> https://causalai.net/references/r141.bib
+'pdf' -> https://causalai.net/r140.pdf
+'bib' -> https://causalai.net/references/r140.bib
+'pdf' -> https://causalai.net/r148.pdf
+'bib' -> https://causalai.net/references/r148.bib
+'pdf' -> https://causalai.net/r143.pdf
+'bib' -> https://causalai.net/references/r143.bib
+'pdf' -> https://causalai.net/r151.pdf
+'bib' -> https://causalai.net/references/r151.bib
+'pdf' -> https://causalai.net/r147.pdf
+'bib' -> https://causalai.net/references/r147.bib
+'pdf' -> https://causalai.net/r145.pdf
+'bib' -> https://causalai.net/references/r145.bib
+'pdf' -> https://causalai.net/r142.pdf
+'bib' -> https://causalai.net/references/r142.bib
+'pdf' -> https://causalai.net/r136.pdf
+'bib' -> https://causalai.net/references/r136.bib
+'web' -> http://llm-observatory.org/
+'pdf' -> https://causalai.net/r133.pdf
+'bib' -> https://causalai.net/references/r133.bib
+'pdf' -> https://causalai.net/r131.pdf
+'bib' -> https://causalai.net/references/r131.bib
+'pdf' -> https://causalai.net/r129.pdf
+'bib' -> https://causalai.net/references/r129.bib
+'pdf' -> https://causalai.net/r125.pdf
+'bib' -> https://causalai.net/references/r125.bib
+'pdf' -> https://causalai.net/r121.pdf
+'bib' -> https://causalai.net/references/r121.bib
+'pdf' -> https://causalai.net/r120.pdf
+'bib' -> https://causalai.net/references/r120.bib
+'pdf' -> https://causalai.net/r118.pdf
+'bib' -> https://causalai.net/references/r118.bib
+'pdf' -> https://causalai.net/r114.pdf
+'bib' -> https://causalai.net/references/r114.bib
+'pdf' -> https://causalai.net/r65.pdf
+'bib' -> https://causalai.net/references/r65.bib
+'pdf' -> https://causalai.net/r137.pdf
+'bib' -> https://causalai.net/references/r137.bib
+'pdf' -> https://causalai.net/r134.pdf
+'bib' -> https://causalai.net/references/r134.bib
+'code' -> https://github.com/CausalAILab/lges
+'pdf' -> https://causalai.net/r132.pdf
+'bib' -> https://causalai.net/references/r132.bib
+'pdf' -> https://causalai.net/r130.pdf
+'bib' -> https://causalai.net/references/r130.bib
+'pdf' -> https://causalai.net/r128.pdf
+'bib' -> https://causalai.net/references/r128.bib
+'pdf' -> https://causalai.net/r127.pdf
+'bib' -> https://causalai.net/references/r127.bib
+'pdf' -> https://causalai.net/r122.pdf
+'bib' -> https://causalai.net/references/r122.bib
+'pdf' -> https://causalai.net/r105.pdf
+'bib' -> https://causalai.net/references/r105.bib
+'pdf' -> https://causalai.net/r124.pdf
+'bib' -> https://causalai.net/references/r124.bib
+'pdf' -> https://causalai.net/r123.pdf
+'bib' -> https://causalai.net/references/r123.bib
+'pdf' -> https://causalai.net/r115.pdf
+'bib' -> https://causalai.net/references/r115.bib
+'pdf' -> https://causalai.net/r113.pdf
+'bib' -> https://causalai.net/references/r113.bib
+'pdf' -> https://causalai.net/r117.pdf
+'slides' -> https://causalai.net/r117-slides.pdf
+'bib' -> https://causalai.net/references/r117.bib
+'code' -> https://github.com/CausalAILab/ListConditionalIndependencies
+'pdf' -> https://causalai.net/r116.pdf
+'slides' -> https://causalai.net/r116-slides.pdf
+'blog' -> https://causalai.net/r116b.pdf
+'bib' -> https://causalai.net/references/r116.bib
+'pdf' -> https://causalai.net/r107.pdf
+'bib' -> https://causalai.net/references/r107.bib
+'pdf' -> https://causalai.net/r112.pdf
+'bib' -> https://causalai.net/references/r112.bib
+'pdf' -> https://causalai.net/r110.pdf
+'bib' -> https://causalai.net/references/r110.bib
+'pdf' -> https://causalai.net/r108.pdf
+'bib' -> https://causalai.net/references/r108.bib
+'pdf' -> https://causalai.net/r104.pdf
+'bib' -> https://causalai.net/references/r104.bib
+'pdf' -> https://causalai.net/r88.pdf
+'bib' -> https://causalai.net/references/r88.bib
+'pdf' -> https://causalai.net/r103.pdf
+'bib' -> https://causalai.net/references/r103.bib
+'pdf' -> https://causalai.net/r102.pdf
+'bib' -> https://causalai.net/references/r102.bib
+'pdf' -> https://causalai.net/r101.pdf
+'bib' -> https://causalai.net/references/r101.bib
+'code' -> https://github.com/CausalAILab/NeuralCausalAbstractions
+'pdf' -> https://causalai.net/r99.pdf
+'bib' -> https://causalai.net/references/r99.bib
+'pdf' -> https://causalai.net/r96.pdf
+'bib' -> https://causalai.net/references/r96.bib
+'pdf' -> https://causalai.net/r92.pdf
+'bib' -> https://causalai.net/references/r92.bib
+'pdf' -> https://causalai.net/r83.pdf
+'bib' -> https://causalai.net/references/r83.bib
+'pdf' -> https://causalai.net/r98.pdf
+'bib' -> https://causalai.net/references/r98.bib
+'pdf' -> https://causalai.net/r97.pdf
+'bib' -> https://causalai.net/references/r97.bib
+'pdf' -> https://causalai.net/r95.pdf
+'bib' -> https://causalai.net/references/r95.bib
+'pdf' -> https://arxiv.org/pdf/2306.00542.pdf
+'bib' -> https://causalai.net/references/r94.bib
+'pdf' -> https://causalai.net/r93.pdf
+'bib' -> https://causalai.net/references/r93.bib
+'pdf' -> https://causalai.net/r91.pdf
+'bib' -> https://causalai.net/references/r91.bib
+'pdf' -> https://causalai.net/r90.pdf
+'bib' -> https://causalai.net/references/r90.bib
+'pdf' -> https://causalai.net/r89.pdf
+'bib' -> https://causalai.net/references/r89.bib
+'pdf' -> https://causalai.net/r87.pdf
+'bib' -> https://causalai.net/references/r87.bib
+'code' -> https://github.com/CausalAILab/NCMCounterfactuals
+'pdf' -> https://causalai.net/r77.pdf
+'bib' -> https://causalai.net/references/r77.bib
+'pdf' -> https://causalai.net/r86.pdf
+'bib' -> https://causalai.net/references/r86.bib
+'pdf' -> https://causalai.net/r85.pdf
+'bib' -> https://causalai.net/references/r85.bib
+'code' -> https://github.com/CausalAILab/FrontdoorAdjustmentSets
+'pdf' -> https://causalai.net/r84.pdf
+'bib' -> https://causalai.net/references/r84.bib
+'pdf' -> https://causalai.net/r82.pdf
+'bib' -> https://causalai.net/references/r82.bib
+'pdf' -> https://causalai.net/r81.pdf
+'bib' -> https://causalai.net/references/r81.bib
+'pdf' -> https://causalai.net/r78.pdf
+'bib' -> https://causalai.net/references/r78.bib
+'pdf' -> https://arxiv.org/pdf/2204.12363.pdf
+'bib' -> https://causalai.net/references/r74.bib
+'pdf' -> https://causalai.net/r73.pdf
+'bib' -> https://causalai.net/references/r73.bib
+'pdf' -> https://causalai.net/r64.pdf
+'bib' -> https://causalai.net/references/r64.bib
+'pdf' -> https://causalai.net/r80.pdf
+'bib' -> https://causalai.net/references/r80.bib
+'code' -> https://github.com/CausalAILab/NeuralCausalModels
+'pdf' -> https://causalai.net/r79.pdf
+'bib' -> https://causalai.net/references/r79.bib
+'pdf' -> https://causalai.net/r76.pdf
+'bib' -> https://causalai.net/references/r76.bib
+'pdf' -> https://causalai.net/r75.pdf
+'bib' -> https://causalai.net/references/r75.bib
+'pdf' -> https://causalai.net/r70.pdf
+'bib' -> https://causalai.net/references/r70.bib
+'pdf' -> https://causalai.net/r72.pdf
+'bib' -> https://causalai.net/references/r72.bib
+'pdf' -> https://causalai.net/r71.pdf
+'bib' -> https://causalai.net/references/r71.bib
+'pdf' -> https://causalai.net/r69.pdf
+'bib' -> https://causalai.net/references/r69.bib
+'pdf' -> https://causalai.net/r61.pdf
+'bib' -> https://causalai.net/references/r61.bib
+'pdf' -> https://causalai.net/r68.pdf
+'bib' -> https://causalai.net/references/r68.bib
+'pdf' -> https://causalai.net/r67.pdf
+'bib' -> https://causalai.net/references/r67.bib
+'pdf' -> https://causalai.net/r66.pdf
+'slides' -> https://causalai.net/r66-slides.pdf
+'bib' -> https://causalai.net/references/r66.bib
+'pdf' -> https://causalai.net/r63.pdf
+'bib' -> https://causalai.net/references/r63.bib
+'pdf' -> https://causalai.net/r62.pdf
+'bib' -> https://causalai.net/references/r62.bib
+'pdf' -> https://causalai.net/r60.pdf
+'bib' -> https://causalai.net/references/r60.bib
+'pdf' -> https://causalai.net/r58.pdf
+'bib' -> https://causalai.net/references/r58.bib
+'pdf' -> https://causalai.net/r57.pdf
+'bib' -> https://causalai.net/references/r57.bib
+'pdf' -> https://causalai.net/r56.pdf
+'bib' -> https://causalai.net/references/r56.bib
+'pdf' -> https://causalai.net/r55.pdf
+'bib' -> https://causalai.net/references/r55.bib
+'pdf' -> https://causalai.net/r54.pdf
+'bib' -> https://causalai.net/references/r54.bib
+'pdf' -> https://causalai.net/r53.pdf
+'bib' -> https://causalai.net/references/r53.bib
+'pdf' -> https://aaai.org/ojs/index.php/AAAI/article/view/7119/6973
+'bib' -> https://causalai.net/references/r52.bib
+'pdf' -> https://causalai.net/r51.pdf
+'bib' -> https://causalai.net/references/r51.bib
+'pdf' -> https://papers.nips.cc/paper/9327-identification-of-conditional-causal-effects-under-markov-equivalence.pdf
+'bib' -> https://causalai.net/references/r50.bib
+'pdf' -> https://causalai.net/r49.pdf
+'bib' -> https://causalai.net/references/r49.bib
+'pdf' -> https://causalai.net/r48.pdf
+'bib' -> https://causalai.net/references/r48.bib
+'pdf' -> https://causalai.net/r47.pdf
+'bib' -> https://causalai.net/references/r47.bib
+'errata' -> https://causalai.net/r46e.pdf
+'bib' -> https://causalai.net/references/r46.bib
+'pdf' -> https://causalai.net/r45.pdf
+'bib' -> https://causalai.net/references/r45.bib
+'pdf' -> https://causalai.net/r44.pdf
+'bib' -> https://causalai.net/references/r44.bib
+'pdf' -> https://causalai.net/r43.pdf
+'bib' -> https://causalai.net/references/r43.bib
+'pdf' -> https://causalai.net/r42.pdf
+'bib' -> https://causalai.net/references/r42.bib
+'pdf' -> https://causalai.net/r41.pdf
+'bib' -> https://causalai.net/references/r41.bib
+'pdf' -> https://causalai.net/r40.pdf
+'bib' -> https://causalai.net/references/r40.bib
+'pdf' -> https://causalai.net/r39.pdf
+'bib' -> https://causalai.net/references/r39.bib
+'pdf' -> https://causalai.net/r38.pdf
+'bib' -> https://causalai.net/references/r38.bib
+'pdf' -> https://causalai.net/r37.pdf
+'bib' -> https://causalai.net/references/r37.bib
+'pdf' -> https://causalai.net/r36.pdf
+'bib' -> https://causalai.net/references/r36.bib
+'code' -> https://github.com/sanghack81/SCMMAB-NIPS2018/archive/master.zip
+'pdf' -> https://causalai.net/r35.pdf
+'bib' -> https://causalai.net/references/r35.bib
+'pdf' -> https://causalai.net/r34.pdf
+'bib' -> https://causalai.net/references/r34.bib
+'pdf' -> https://causalai.net/r33.pdf
+'bib' -> https://causalai.net/references/r33.bib
+'pdf' -> https://causalai.net/r32.pdf
+'bib' -> https://causalai.net/references/r32.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r478.pdf
+'bib' -> https://causalai.net/references/r31.bib
+'pdf' -> https://causalai.net/r30.pdf
+'bib' -> https://causalai.net/references/r30.bib
+'pdf' -> https://causalai.net/r29.pdf
+'bib' -> https://causalai.net/references/r29.bib
+'pdf' -> https://causalai.net/r28.pdf
+'bib' -> https://causalai.net/references/r28.bib
+'pdf' -> https://causalai.net/r27.pdf
+'bib' -> https://causalai.net/references/r27.bib
+'pdf' -> https://causalai.net/r26.pdf
+'bib' -> https://causalai.net/references/r26.bib
+'pdf' -> https://causalai.net/r25.pdf
+'bib' -> https://causalai.net/references/r25.bib
+'pdf' -> https://causalai.net/r24.pdf
+'bib' -> https://causalai.net/references/r24.bib
+'pdf' -> https://causalai.net/mdp-causal.pdf
+'bib' -> https://causalai.net/references/r23.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r461.pdf
+'bib' -> https://causalai.net/references/r22.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r450-reprint.pdf
+'bib' -> https://causalai.net/references/r21.bib
+'bib' -> https://causalai.net/references/r20.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r460.pdf
+'bib' -> https://causalai.net/references/r19.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r445.pdf
+'bib' -> https://causalai.net/references/r18.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r443.pdf
+'bib' -> https://causalai.net/references/r17.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r425.pdf
+'bib' -> https://causalai.net/references/r16.bib
+'pdf' -> https://causalai.net/r425-supplement.pdf
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r400-reprint.pdf
+'bib' -> https://causalai.net/references/r15.bib
+'pdf' -> https://causalai.net/thesis-bareinboim.pdf
+'errata' -> https://causalai.net/errata.pdf
+'bib' -> https://causalai.net/references/r-thesis.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r419.pdf
+'bib' -> https://causalai.net/references/r14.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r408.pdf
+'bib' -> https://causalai.net/references/r13.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r407.pdf
+'bib' -> https://causalai.net/references/r12.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r404-reprint.pdf
+'bib' -> https://causalai.net/references/r11.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r397.pdf
+'bib' -> https://causalai.net/references/r10.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r390.pdf
+'bib' -> https://causalai.net/references/r9.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r381.pdf
+'bib' -> https://causalai.net/references/r8.bib
+'pdf' -> https://causalai.net/r384-lnai.pdf
+'bib' -> https://causalai.net/references/r7.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r372-a.pdf
+'bib' -> https://causalai.net/references/r6.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r372.pdf
+'bib' -> https://causalai.net/references/r6-extend.bib
+'pdf' -> http://www.aaai.org/ocs/index.php/AAAI/AAAI11/paper/viewPaper/3522
+'bib' -> https://causalai.net/references/r5.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r372-jsm-corrected-reprint.pdf
+'bib' -> https://causalai.net/references/r4.bib
+'pdf' -> http://ftp.cs.ucla.edu/pub/stat_ser/r384.pdf
+'bib' -> https://causalai.net/references/r3.bib
+'pdf' -> http://dx.doi.org/10.1093/bioinformatics/btq632
+'bib' -> https://causalai.net/references/r2.bib
+'pdf' -> https://causalai.net/PhysRevE.77.046111.pdf
+'bib' -> https://causalai.net/references/r1.bib

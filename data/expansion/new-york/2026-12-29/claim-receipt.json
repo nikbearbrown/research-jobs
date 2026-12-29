@@ -1,0 +1,17 @@
+{
+  "region_id": "new-york",
+  "region_name": "New York",
+  "rank": 1,
+  "claimed_on": "2026-12-29",
+  "owner": "gronk",
+  "worker": "Gronk",
+  "run_url": "https://cursor.com/agents/bc-b954d600-cd80-4f8c-a912-53c14ccf73af",
+  "run_id": "bc-b954d600-cd80-4f8c-a912-53c14ccf73af",
+  "repo": "https://github.com/nikbearbrown/research-jobs",
+  "base_commit": "0ca62b0b3e26c5302927edce45ef84410da5162b",
+  "branch": "cursor/new-york-nyc-labs-73af",
+  "scope": "Bounded functionality pilot: five distinct named NYC-area research labs from official Cornell Tech, NYU computer science, or Columbia pages. Region is not complete.",
+  "status_at_claim": "claimed",
+  "status_after_pilot": "in-progress",
+  "notes": "Claim recorded before collection. Washington-Baltimore remains owned by muse and in-progress. Boston/Cambridge baseline is unchanged. After the five-lab pilot the region stays partial/in-progress and is not marked complete."
+}

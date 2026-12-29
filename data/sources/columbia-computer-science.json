@@ -1,0 +1,58 @@
+{
+  "id": "columbia-computer-science",
+  "institution": "Columbia University",
+  "unit": "Department of Computer Science",
+  "city": "New York, NY",
+  "checked_on": "2026-12-29",
+  "listing_urls": [
+    "https://www.cs.columbia.edu/research/labs/",
+    "https://www.cs.columbia.edu/people/faculty/"
+  ],
+  "labs": [
+    {
+      "id": "columbia-computer-science-elias-bareinboim",
+      "kind": "research-lab",
+      "lab_name": "Causal Artificial Intelligence Lab",
+      "pi_name": "Elias Bareinboim",
+      "pi_title": "Associate Professor",
+      "pi_email": "eb@cs.columbia.edu",
+      "accepting_grad_students": null,
+      "lab_website": "https://causalai.net/",
+      "location": "530 W 120th St (Schapiro Center), New York, NY 10027",
+      "phone": "212-853-8438",
+      "admin_name": null,
+      "admin_email": null,
+      "research_summary": "Studies causal inference foundations and their use in artificial intelligence, machine learning, and data science.",
+      "member_count": 16,
+      "member_breakdown": "1 PI, 15 PhD students and postdocs",
+      "members_page_url": "https://causalai.net/",
+      "join_page_url": null,
+      "join_notes": null,
+      "profile_url": "https://causalai.net/",
+      "notes": "Columbia CS labs listing names Causal Artificial Intelligence Lab. Department lab page rendered empty, so the lab site linked from the faculty listing was used. Lab homepage lists Research Group / PhD Students and Postdocs (15 names) then Former students and postdocs; former members excluded. Count is PI plus the 15 current names. Lab site title is Professor; Columbia faculty listing title Associate Professor is used here. Faculty listing office 605 CEPSR, phone 212-853-8438, email eb@cs.columbia.edu. Lab homepage writes email as 'eb at cs dot columbia dot edu' and location 530 W 120th St (Schapiro Center). https://causalai.net/group.html returned 404; roster is on the homepage. No join page was found. Columbia /wp-json/ is robots-disallowed and was not used."
+    },
+    {
+      "id": "columbia-computer-science-brian-smith",
+      "kind": "research-lab",
+      "lab_name": "Computer-Enabled Abilities Laboratory (CEAL)",
+      "pi_name": "Brian A. Smith",
+      "pi_title": "Associate Professor",
+      "pi_email": "brian@cs.columbia.edu",
+      "accepting_grad_students": null,
+      "lab_website": "https://ceal.cs.columbia.edu/",
+      "location": "Room 6LE5 Schapiro CEPSR, 530 W 120th St, New York, NY 10027",
+      "phone": "212-853-8455",
+      "admin_name": null,
+      "admin_email": null,
+      "research_summary": "Develops computers that act as partners in human ability, including accessibility, interaction, and human-centered AI systems.",
+      "member_count": 31,
+      "member_breakdown": "1 director, 4 PhD students, 2 visiting PhD students, 1 MS thesis student, 6 MS students, 1 visiting MS student, 1 visiting graduate student, 1 postbac student, 8 undergraduate students, 2 visiting undergraduates, 2 research scientists, 1 research engineer, 1 research development assistant",
+      "members_page_url": "https://ceal.cs.columbia.edu/people",
+      "join_page_url": "https://ceal.cs.columbia.edu/joinCEAL",
+      "join_notes": "Join page says the lab is always looking for motivated people, typically recruits 0-3 research assistants per term depending on project needs, and can recruit only Columbia and Barnard students. Interested people fill out a CEAL Interest Form. This is a general recruiting page, not a dated vacancy census.",
+      "profile_url": "http://www.cs.columbia.edu/~brian/",
+      "notes": "Columbia CS labs listing names Computer-Enabled Abilities Laboratory. People page sections used for the count: Director, Students, Research Scientists/Engineers, Research Development Assistants. Affiliated Faculty, External Collaborators, and Alumni are excluded. Static /people HTML was thin; Playwright rendering was required. Faculty listing office 611 CEPSR, phone 212-853-8455, email brian@cs.columbia.edu. Contact page lists lab visit address Room 6LE5 and mail address CEAL Lab c/o Brian Smith, 500 W. 120 St, Room 450. accepting_grad_students is null because the join page describes research-assistant recruiting rather than a graduate-admissions statement."
+    }
+  ],
+  "non_lab_people": []
+}
