@@ -1,0 +1,10 @@
+{
+  "region_id": "new-york",
+  "worker": "gronk",
+  "status": "claimed-pilot-in-progress",
+  "claimed_at": "2026-12-29T20:13:00Z",
+  "base_commit": "0ca62b0b3e26c5302927edce45ef84410da5162b",
+  "scope": "Five named NYC-area research labs from official public institutional sources; one reviewable PR",
+  "receipt": "Cloud agent request accepted and observed processing; no claim of completion",
+  "coordination": "Do not claim this region in another worker while the pilot is active; update region worklist after verified PR or release claim on failure"
+}
