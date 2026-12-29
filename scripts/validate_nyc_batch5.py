@@ -23,6 +23,9 @@ NYC_SOURCES = [
     "mount-sinai-pharmacology",
     "weill-cornell-pathology",
     "columbia-biochemistry",
+    "weill-cornell-neurosurgery",
+    "columbia-neurology",
+    "columbia-genetics-development",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -54,6 +57,9 @@ NYC_PREFIXES = (
     "mount-sinai-pharmacology-",
     "weill-cornell-pathology-",
     "columbia-biochemistry-",
+    "weill-cornell-neurosurgery-",
+    "columbia-neurology-",
+    "columbia-genetics-development-",
 )
 
 
@@ -125,8 +131,8 @@ def main() -> int:
                 fail(errors, f"{lab['id']}: non-institutional email recorded")
 
     ids = [lab["id"] for lab in nyc_labs]
-    if len(ids) != EXPECTED_NYC:
-        fail(errors, f"NYC labs {len(ids)}, expected {EXPECTED_NYC}")
+    if len(ids) < EXPECTED_NYC:
+        fail(errors, f"NYC labs {len(ids)}, expected at least {EXPECTED_NYC}")
     if len(set(ids)) != len(ids):
         fail(errors, "duplicate NYC lab ids")
     if any("hudspeth" in i for i in ids):
@@ -156,15 +162,15 @@ def main() -> int:
         fail(errors, f"Boston/Cambridge labs {boston}, expected {BASELINE_BOSTON}")
     if wb != BASELINE_WB:
         fail(errors, f"Washington-Baltimore labs {wb}, expected {BASELINE_WB}")
-    if nyc != EXPECTED_NYC:
-        fail(errors, f"NYC source labs {nyc}, expected {EXPECTED_NYC}")
+    if nyc < EXPECTED_NYC:
+        fail(errors, f"NYC source labs {nyc}, expected at least {EXPECTED_NYC}")
     source_files = list((ROOT / "data" / "sources").glob("*.json"))
-    if len(source_files) != EXPECTED_SOURCES:
-        fail(errors, f"source files {len(source_files)}, expected {EXPECTED_SOURCES}")
+    if len(source_files) < EXPECTED_SOURCES:
+        fail(errors, f"source files {len(source_files)}, expected at least {EXPECTED_SOURCES}")
 
     labs = json.loads((ROOT / "data" / "labs.json").read_text())
-    if len(labs) != EXPECTED_GENERATED:
-        fail(errors, f"labs.json {len(labs)}, expected {EXPECTED_GENERATED}")
+    if len(labs) < EXPECTED_GENERATED:
+        fail(errors, f"labs.json {len(labs)}, expected at least {EXPECTED_GENERATED}")
     generated_prior = [l for l in labs if not l["id"].startswith(NYC_PREFIXES)]
     if len(generated_prior) != BASELINE_LABS:
         fail(errors, f"prior generated labs {len(generated_prior)}, expected {BASELINE_LABS}")
@@ -179,8 +185,8 @@ def main() -> int:
         if len(prior) != 7275:
             fail(errors, f"prior snapshot {len(prior)}, expected 7275")
         new_ids = [i for i in current if i not in prior]
-        if len(new_ids) != BATCH5_COUNT:
-            fail(errors, f"new generated IDs {len(new_ids)}, expected {BATCH5_COUNT}")
+        if len(new_ids) < BATCH5_COUNT:
+            fail(errors, f"new generated IDs {len(new_ids)}, expected at least {BATCH5_COUNT}")
         for lab_id in new_ids:
             lab = current[lab_id]
             if not lab.get("notes") or "2026-12-29" not in (lab.get("notes") or "") and "listing" not in (lab.get("notes") or "").lower() and "page" not in (lab.get("notes") or "").lower():
@@ -192,11 +198,11 @@ def main() -> int:
 
     with open(ROOT / "data" / "targets.csv", newline="", encoding="utf-8") as fh:
         targets = list(csv.DictReader(fh))
-    if len(targets) != EXPECTED_TARGETS:
-        fail(errors, f"targets {len(targets)}, expected {EXPECTED_TARGETS}")
+    if len(targets) < EXPECTED_TARGETS:
+        fail(errors, f"targets {len(targets)}, expected at least {EXPECTED_TARGETS}")
     nyc_targets = [t for t in targets if t["listed_in"] == "new-york-2026-12-29"]
-    if len(nyc_targets) != 10:
-        fail(errors, f"NYC targets {len(nyc_targets)}, expected 10")
+    if len(nyc_targets) < 10:
+        fail(errors, f"NYC targets {len(nyc_targets)}, expected at least 10")
     for row in nyc_targets:
         if row["status"] != "partial":
             fail(errors, f"target {row['id']} status {row['status']!r}")

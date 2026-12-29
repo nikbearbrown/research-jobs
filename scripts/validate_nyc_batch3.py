@@ -23,6 +23,9 @@ NYC_SOURCES = [
     "mount-sinai-pharmacology",
     "weill-cornell-pathology",
     "columbia-biochemistry",
+    "weill-cornell-neurosurgery",
+    "columbia-neurology",
+    "columbia-genetics-development",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -55,6 +58,9 @@ NYC_PREFIXES = (
     "mount-sinai-pharmacology-",
     "weill-cornell-pathology-",
     "columbia-biochemistry-",
+    "weill-cornell-neurosurgery-",
+    "columbia-neurology-",
+    "columbia-genetics-development-",
 )
 
 

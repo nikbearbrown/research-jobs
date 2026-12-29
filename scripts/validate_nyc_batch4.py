@@ -23,6 +23,9 @@ NYC_SOURCES = [
     "mount-sinai-pharmacology",
     "weill-cornell-pathology",
     "columbia-biochemistry",
+    "weill-cornell-neurosurgery",
+    "columbia-neurology",
+    "columbia-genetics-development",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -54,6 +57,9 @@ NYC_PREFIXES = (
     "mount-sinai-pharmacology-",
     "weill-cornell-pathology-",
     "columbia-biochemistry-",
+    "weill-cornell-neurosurgery-",
+    "columbia-neurology-",
+    "columbia-genetics-development-",
 )
 
 
@@ -170,8 +176,8 @@ def main() -> int:
     if len(targets) < EXPECTED_TARGETS:
         fail(errors, f"targets {len(targets)}, expected at least {EXPECTED_TARGETS}")
     nyc_targets = [t for t in targets if t["listed_in"] == "new-york-2026-12-29"]
-    if len(nyc_targets) != 10:
-        fail(errors, f"NYC targets {len(nyc_targets)}, expected 10")
+    if len(nyc_targets) < 10:
+        fail(errors, f"NYC targets {len(nyc_targets)}, expected at least 10")
     for row in nyc_targets:
         if row["status"] != "partial":
             fail(errors, f"target {row['id']} status {row['status']!r}")

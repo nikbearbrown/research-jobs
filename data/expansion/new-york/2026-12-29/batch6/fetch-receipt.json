@@ -1,0 +1,943 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-29T22:01:43.560671+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. wp.nyu.edu Crawl-delay 30 honored.",
+  "urls": [
+    {
+      "url": "https://engineering.nyu.edu/research/labs-and-groups",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b0b22a26d20c383ad5664de1132b44bd27bf910514f3423f7e9a16ed293b367e",
+      "excerpt": "Research Labs and Groups | NYU Tandon School of Engineering | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/research/labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6cc45c9926df8f0e97c657ce2af944c0df2764796d081de1bcfd5fbaa1d9f9f",
+      "excerpt": "Labs | Department of Computer Science, Columbia University | Labs – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/the-barnard-accessible-and-accelerated-robotics-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b879a0e082d47448715999296da4839e2839f415121d7506afbd1ec9276ac249",
+      "excerpt": "The Barnard Accessible and Accelerated Robotics Lab | Department of Computer Science, Columbia University | The Barnard Accessible and Accelerated Robotics Lab – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Direct"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/software-systems-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "704d96c693a1cff824b252ec7548005919cc0b057958b92e31d0ac7074bf1a02",
+      "excerpt": "Software Systems Laboratory | Department of Computer Science, Columbia University | Software Systems Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/columbia-artificial-intelligence-and-robotics-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9d97bed3826aa92c8b2f81557e8d31dfc08d2f383139d4da053afcdd12b3306a",
+      "excerpt": "Columbia Artificial Intelligence and Robotics Lab | Department of Computer Science, Columbia University | Columbia Artificial Intelligence and Robotics Lab – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/wireless-and-mobile-networking-mimnet-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "05884545bd6599d33cc577a51b58b758fb2193412254e11c92b608aa843afc6f",
+      "excerpt": "Wireless and Mobile Networking (WiMNet) Laboratory | Department of Computer Science, Columbia University | Wireless and Mobile Networking (WiMNet) Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Director"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/ccls/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "289d927dd0034e87e59a2669c24c53b21132006b78b2e15f0deb2d318abf0bd4",
+      "excerpt": "Center for Computational Learning Systems | Department of Computer Science, Columbia University | Center for Computational Learning Systems – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/computational-biology-bi-group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "72cd16d06ebe3f4e21715e0da17efb11c8e549e573e5c9ec997ba41145b5f160",
+      "excerpt": "Computational Biology Bi-Group | Department of Computer Science, Columbia University | Computational Biology Bi-Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/cvgc/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "c1359b5d48c30abd84bc357b2b9f9c8c2abe855088fd94224f84ff9a8ecc56de",
+      "excerpt": "404 page not found"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/dvm/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fc9b460021e2d14ffe2b1bc7310e15571453233a961b19ec472f786cfb663e80",
+      "excerpt": "Digital Video and Multimedia | Department of Computer Science, Columbia University | Digital Video and Multimedia – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/robotics/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ace7686414faadce08accd4ca6a2ff4b0e43b61f7e2107ebd249390c4e22c271",
+      "excerpt": "Robotics Laboratory | Department of Computer Science, Columbia University | Robotics Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/theory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "67f3020020e32f3aced9ab7e2d86983d4e4bed4450efc85203747b23aa1422d6",
+      "excerpt": "Theory of Computing Group | Department of Computer Science, Columbia University | Theory of Computing Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/ssl/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "471d1bb6b19fc49ff0e6e45e38003fe506244f66a2c189bab9e4e66b6f246d88",
+      "excerpt": "Software Systems Laboratory | Department of Computer Science, Columbia University | Software Systems Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/psl/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "22056764dd64cf98f59039abb55bf4daf1723d0577c66e03b02beca4471e553f",
+      "excerpt": "Programming Systems Laboratory | Department of Computer Science, Columbia University | Programming Systems Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/ncl/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "528f6175bab8d62f65181b3c1627dd931d22b436a984a63eb8c1a6164d7700ff",
+      "excerpt": "Network Computing Laboratory | Department of Computer Science, Columbia University | Network Computing Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/lc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8ab1467b370377812b74d96f273aa13029866e90fc70e7ba4922fd77162de702",
+      "excerpt": "Languages and Compilers Group | Department of Computer Science, Columbia University | Languages and Compilers Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/database/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "68c363d83e414e791fbc8fbaaefa323477c3c72b5cce622115f31b04afb6d530",
+      "excerpt": "Database Research Group | Department of Computer Science, Columbia University | Database Research Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/ssc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "09e8f7738914a46cba5769373f8da211b034b7e809c184c2118da90152790ad1",
+      "excerpt": "Systems Security Center | Department of Computer Science, Columbia University | Systems Security Center – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/nsl/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "97102bd73025a88d79afdccd44d19c2a102798c4cab605c7f9e50ff66fdaae6e",
+      "excerpt": "Network Security Lab | Department of Computer Science, Columbia University | Network Security Lab – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/ids/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2300a153aa8698b33788d60b84468162a0d67dd0ab87be82043deb4c3d7c3456",
+      "excerpt": "Intrusion Detection Systems | Department of Computer Science, Columbia University | Intrusion Detection Systems – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/castl/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ea3363d3c8f4ce3495181788bf016f60d5697047a3dd47b7f2de0f84913e78d2",
+      "excerpt": "Computer Architecture and Security Technologies | Department of Computer Science, Columbia University | Computer Architecture and Security Technologies – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/spoken-language-processing-group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2dc70cdbeaedf8ce5e95c34cd7b122b47d2f68d8fe1afa57dd199ff5be47a821",
+      "excerpt": "Spoken Language Processing Group | Department of Computer Science, Columbia University | Spoken Language Processing Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/nlp/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8874a938d28b89a21e87cb877ae277f3eeac0084a4e83ea4892f9d9e8aa919a8",
+      "excerpt": "Natural Language Processing Group | Department of Computer Science, Columbia University | Natural Language Processing Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/dcc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e96aff54ef02fe65e97be3ad6338a8209ba43277dd33d73878127463d136d7df",
+      "excerpt": "Distributed Computing & Communications Laboratory | Department of Computer Science, Columbia University | Distributed Computing & Communications Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/irt/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8b277fc30f67b25a6c26ca74e22bcfc9b46f4a84c3cd36778a67f512f80ef9cb",
+      "excerpt": "Internet Real-Time Laboratory | Department of Computer Science, Columbia University | Internet Real-Time Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/dna/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "37796a1ca3be8204502b438ce723f785eda2299a179dd9256922dc246daecddb",
+      "excerpt": "Distributed Network Analysis Research Group | Department of Computer Science, Columbia University | Distributed Network Analysis Research Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/learning/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3a8207ca6236f3ea4df57754dae320bbb1e2f8d2b84b79a0bbc79182a6a6c588",
+      "excerpt": "Machine Learning @ Columbia | Department of Computer Science, Columbia University | Machine Learning @ Columbia – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/columbia-computer-graphics-group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ed25e5f9372231d450558fdc24498773b9eddbf3fa82929ab77fdf660d4e53b2",
+      "excerpt": "Columbia Computer Graphics Group | Department of Computer Science, Columbia University | Columbia Computer Graphics Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/computer-graphics-and-user-interfaces-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8b9d3b45a48b0939d99ca85dec56a29bcae36b9393550d0d1411e65cd2aca351",
+      "excerpt": "Computer Graphics and User Interfaces Laboratory | Department of Computer Science, Columbia University | Computer Graphics and User Interfaces Laboratory – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/sld/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "37347adb3b8d75fdf4e080d4237de5ff4dda224c81264f35410888d708724ca8",
+      "excerpt": "System-Level Design Group | Department of Computer Science, Columbia University | System-Level Design Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/asynchronous-circuits-and-systems-group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4926ebdb319e9a6271dac98f54a4af0f2f18ea7f6e2186d085ea949ce04a041d",
+      "excerpt": "Asynchronous Circuits and Systems Group | Department of Computer Science, Columbia University | Asynchronous Circuits and Systems Group – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/arcade/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "92577dc5550821b1a5fea14b50b9ebb331b370f4c7fbdb8325b5f8fcd984b8e7",
+      "excerpt": "Columbia Architecture and Design Lab | Department of Computer Science, Columbia University | Columbia Architecture and Design Lab – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://med.nyu.edu/faculty/steven-h-baete",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d2aa8642ade45cd8fdd4f047985d9f49609eedfc8b2fb813a75125def791c4ac",
+      "excerpt": "Steven H. Baete | We use cookies and similar tools to give you the best website experience. By using our site, you accept our | websites privacy policy | . | . Opens in a new tab | Close | Skip to Main Content | Patient Care | NYU Grossman School of Medicine | NYU Grossman School of Medicine | NYU Grossman Long Island School of Medicine | Apply"
+    },
+    {
+      "url": "https://cs.nyu.edu/theory-group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1de93e082503f5be9b80cf9bf3acaa3d2ed792bbc6804c2bffede27d7d5b50b6",
+      "excerpt": "Theoretical Computer Science at NYU | Theoretical Computer Science at NYU | Home | Seminars + Events | Current Courses | Join Us | We are the Theoretical Computer Science Group at New York University. Researchers in our group are interested in applying mathematical tools to a variety of disciplines in computer science, from security, to systems, to computational geometry, and beyond. Visit our ind"
+    },
+    {
+      "url": "https://wp.nyu.edu/adol/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5911ecdc921048e7a5a4fb47491f16ee005f09c85f47bd235a17a4f2e5cc16a7",
+      "excerpt": "Applied Dynamics and Optimization Laboratory | Skip to content | Applied Dynamics and Optimization Laboratory | Menu | Introduction | About | Team | Publications | Photos | Introduction | Optimization of Dynamic Systems | Welcome to"
+    },
+    {
+      "url": "https://wp.nyu.edu/built/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "40e2f89fb5584e9dbf07b1d83d7ece280caac9b912efc66ecba0c77f95b72e5d",
+      "excerpt": "BUILT @ NYU | Behavioral Urban Informatics, Logistics, and Transport Laboratory | Skip to content | BUILT @ NYU | Behavioral Urban Informatics, Logistics, and Transport Laboratory | Menu | About BUILT | People | Principal Investigator | Active Researchers | Visiting Scholars | Past Researchers | Research"
+    },
+    {
+      "url": "http://research.engineering.nyu.edu/~rlevicky/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "aff7010e0b3ff914bff2f8557dd5e9ec2ab066572e00932f110c1de706a9cb26",
+      "excerpt": "Biointerfacial and Diagnostics Lab | Home | Courses | Programs | Contact | We study how biomolecules organize and function at interfaces and how this behavior impacts applications, especially in biodiagnostics. Below are some examples from our work. | Nucleic Acid Diagnostics | Assemblies of nucleic acids on solid supports are integral to technologies that include biosensors, microarrays, and sequ"
+    },
+    {
+      "url": "http://engineering.nyu.edu//bilab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e1fa994dd81ca3c0b08f99aa3b4a8d1bf593d3528d3f4efa3cdf3c6ee26fd435",
+      "excerpt": "biLAB | Building Informatics and Visualization Lab | Toggle navigation | About | Research Team | Projects | Current Projects | Past Projects | Publications | Journals | Book Chapters | Conferences | News"
+    },
+    {
+      "url": "https://www.juanitahidalgo-lab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "54812f710c22247dada86cbd7e39670ba535a52e9e1d4b83290554caa5391dd4",
+      "excerpt": "NYU Hidalgo Lab | 0 | Skip to Content | NYU Hidalgo Lab | Home | Team | Research | Publications | Gallery/News | Contact | Open Menu | Close Menu"
+    },
+    {
+      "url": "http://engineering.nyu.edu/composites/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "88753ef9eaf661fc56d29c89f84f3993db8a8e451e4ea86633fe26084948badc",
+      "excerpt": "Intro | Skip to primary navigation | Skip to main content | Skip to primary sidebar | Composite Materials and Mechanics Laboratory | Innovation in Lightweight Materials | Home | Research | People | Dr. Nikhil Gupta | Dr. Dzung Luong | Dr. Rakesh Behera"
+    },
+    {
+      "url": "https://www.tsirigos.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a8265f58da4bb4059ddef8e215e9eb352dd3336bb97f477411db9acd47c0e960",
+      "excerpt": "Tsirigos lab | Computational Genomics & Precision Medicine | Tsirigos lab | Home | Our Lab | Research | Publications | Collaborators | Funding | Tools | Contact | Tsirigos lab | Advancing cancer research through computational biology and precision medicine"
+    },
+    {
+      "url": "http://crrl.poly.edu/",
+      "status": "playwright-error: Page.goto: net::ERR_EMPTY_RESPONSE at http://crrl.poly.edu/\nCall log:\n  - navigating to \"http://crrl.poly.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_EMPTY_RESPONSE at http://crrl.poly.edu/\nCall log:\n  - navigating to \"http://crrl.poly.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://ama-website.github.io/research/index.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "588bf81b8fbe11b1b824c9d2d83e3f83ffd66272ab9b774d8ca6c2a06f963885",
+      "excerpt": "Site not found · GitHub Pages | 404 | There isn't a GitHub Pages site here. | If you're trying to publish one, | read the full documentation | to learn how to set up | GitHub Pages | for your repository, organization, or user account. | GitHub Status | — | @githubstatus | --- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) ---"
+    },
+    {
+      "url": "https://wp.nyu.edu/ensure_group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a2cec79ee4ab223f49a4d380cb7dd2328e9c29469c684a319c42397afda07e2c",
+      "excerpt": "EnSuRe Research Group – Energy-Aware, Secure and Reliable Computing | Skip to content | EnSuRe Research Group | Energy-Aware, Secure and Reliable Computing | Menu | Projects | Team | current students/post-docs | Alumni | About the PI | Publications | News"
+    },
+    {
+      "url": "https://fire.engineering.nyu.edu/home/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e3fa4a4e4be1fb4933321554728bfdb3ce5c164a51e1a1b4e150979d4695ebad",
+      "excerpt": "Home | Saving the lives of life savers | FireRescue Magazine: ALIVE training tool is a game changer | New York Times: Fire officials tackle challenges of high-rise blazes | ASME Magazine: Firefighters & scientists combat a lethal threat | Set a fire to stop a fire: Live fire tests by NYU & FDNY, 1975 | Poly teams up with FDNY to fight fire with engineering | Modern Fire Dynamics | Download & Insta"
+    },
+    {
+      "url": "https://engineering.nyu.edu/game-design-future-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3dc2e8260a73e509c60cf27cd863e87a7bdf139b45c3c99d2a1ae8bcda57c284",
+      "excerpt": "NYC Game Design Future Lab | NYU Tandon School of Engineering | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://geosimulation.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8ac55076638ea44727f001c163456ec48471400953c16b467a9adb2334741200",
+      "excerpt": "Geosimulation :: Innovative geographical research | Home | | | Background | | | Book | | | Research | | | Publications | | | Bio"
+    },
+    {
+      "url": "https://wp.nyu.edu/hsr/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5fd61d18a77e811f3035e261cae3810fb952f7ed05b4624e903ea3def292ad73",
+      "excerpt": "Geotechnical Impact Engineering Laboratories – NYU Tandon Geotechnical Impact Engineering Laboratories | Skip to primary navigation | Skip to main content | Home | Resources | Ballistic Ranges | PDV | Geotechnical Lab | Drop Weight Apparatus | Transparent Soils | CPT | Simulations"
+    },
+    {
+      "url": "https://engineering.nyu.edu/highspeed/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7956c27023271bd76f95b0b9214adb78c47630fe41d9599374d7ff8cb9a35658",
+      "excerpt": "High Speed Networking Lab | Skip to main content | High Speed Networking Lab | Search form | Search | Menu | Home | Research | Publications | People | Teaching | Contact"
+    },
+    {
+      "url": "https://wp.nyu.edu/tandonschoolofengineering-humanfuel/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bf02c60faf829e9ab02b2e50fdfdf1c3916d9d644ea07fb34646683d9497ad75",
+      "excerpt": "HumanFUEL – Human Factors & Urban Ergonomics Lab | Skip to content | HumanFUEL | Human Factors & Urban Ergonomics Lab | Menu | Search for: | Search | Home | Team | Projects | News | Publications"
+    },
+    {
+      "url": "https://hybridnanolab.weebly.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "988a77bb6c6d6adf48664f8c5f6916d61e6552097d461d9a8f4a91f491752974",
+      "excerpt": "NYU HYBRID NANOMATERIALS LAB - Home | NYU HYBRID NANOMATERIALS LAB | Home | Research | Thermoelectrics | IR Detectors | Catalysis | Publications | Team | Contact Us | N | ew"
+    },
+    {
+      "url": "https://www.omarwani.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f034422ad2c55624d46e01bc96f8c63b64d7a134927c9e967c472a48fea789fb",
+      "excerpt": "home | Search this site | Embedded Files | Skip to main content | Skip to navigation | Wani Research Group | home | PI | ongoing research | publications | team | teaching & mentorship"
+    },
+    {
+      "url": "https://wp.nyu.edu/idc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "155ad9a4beba6f70df93307a30e1f761c19620cfc1402435804fbeda6ab6ccfa",
+      "excerpt": "Institute of Design & Construction Innovation Hub | Skip to main navigation | Skip to main content | Skip to footer | Institute of Design & Construction Innovation Hub | Menu | Search for: | Home | About Us | People | Membership | News"
+    },
+    {
+      "url": "https://idmnyu.github.io/audiolab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "40717b337d647edc2bd7d3d43771951212d077be820d9fc3243cf89fc962c752",
+      "excerpt": "NYU Integrated Design & Media | audiolab | audiolab | assets for the IDM audio lab (2MTC, room 824) | View On GitHub | This project is maintained by | IDMNYU | NYU Integrated Design & Media | Audio Lab website and studio manual | Information about the IDM Audio Lab (2MTC, Room 824) | Last updated Fall, 2026. | Policies, Accessibility, and Contacts | The Synthesizers"
+    },
+    {
+      "url": "https://www.ignytelab.org",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "071b81c4d721fdc47350de48d98fa6f84dd9ae2c02ff490354013da4e6de99c7",
+      "excerpt": "NYU Tandon fire lab | Search this site | Embedded Files | Skip to main content | Skip to navigation | NYU Tandon fire lab | Home | Our Research | Heritage Conservation | Space Exploration | Flammability Database | Urban air quality"
+    },
+    {
+      "url": "https://med.nyu.edu/kirschlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c9dccec437da8ff6b9f78ca2f9e52f730e326c69ed8aea5f63cbca19358dd077",
+      "excerpt": "Kirsch Lab | NYU Langone Health | Kirsch Lab | NYU Langone Health | We use cookies and similar tools to give you the best website experience. By using our site, you accept our | websites privacy policy | . | . Opens in a new tab | Close | Skip to Main Content | Patient Care | NYU Grossman School of Medicine | NYU Grossman School of Medicine | NYU Grossman Long Island School of Medicine"
+    },
+    {
+      "url": "http://engineering.nyu.edu/larx/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "01ae80bfd8d0d1ffb1bf918d163b432a8d3b6d4361250230a487db0303e820d5",
+      "excerpt": "LARX | Laboratory for Agile and Resilient Complex Systems | Skip to main content | LARX | Laboratory for Agile and Resilient Complex Systems | Search form | Search | Menu | Home | Research | People | Publications | Courses"
+    },
+    {
+      "url": "https://longlab.med.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4c6aeb484d18c9d0c40c7ffd5735f6e514439fcf7c2dae8f87a35331ea1fbf47",
+      "excerpt": "Long Lab | NYU School of Medicine | research | group | publications | jobs | contact | Select Page | Images by | Julia Kuhl | | Website by | Branded Entertainer | |"
+    },
+    {
+      "url": "https://livinginterfaces.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a19fe52db482e1d656c1d30d5d04f4ca1b6d677132e76429c0478180832a725e",
+      "excerpt": "Hénaff Lab | henaff-lab | Projects | Topics | People | What's Happening | Teaching | Hénaff Lab | Projects | Topics | People | What’s Happening"
+    },
+    {
+      "url": "https://www.ruggleslab.org",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e446db5bd1d9bbf37a305f39691fe0c985cadf6a9e18bc2128b53363421ce67f",
+      "excerpt": "RUGGLES LAB | Home | The Lab | Research | BMI MS | Internal | Back | Lab Members | Alums | Lab Gallery | Back | Publications"
+    },
+    {
+      "url": "https://miniorganslab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2a6feab135f65efdbf598fae6b96b33d10251718d4f5c78795f048374e0045c1",
+      "excerpt": "Edwin Rosado-Olivieri, PhD — Laboratory of Human Organogenesis, NYU | HUMAN ORGANOGENESIS LAB | Edwin Rosado-Olivieri, New York University | Contact | Overview | Research | Team | Publications | News | Mission | Laboratory of Human Organogenesis | Building human organs, one developmental principle at a time."
+    },
+    {
+      "url": "https://wp.nyu.edu/lowpwrlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "36dd44e430b81d02eccfab9c67b465fc1771db07aa9f85ad54a11be189c80aef",
+      "excerpt": "🌞£ Ø W⚡Þ w ®🔌L ∆ β📡 – Sustainable & off-grid computing @ NYU | Skip to primary navigation | Skip to main content | 🌞£ Ø W⚡Þ w ®🔌L ∆ β📡 | Sustainable & off-grid computing @ NYU | Welcome | Low Pwr Lab | is a research lab led by | Prof. Benedetta Piantella | (NYU Tandon, Department of Technology, Culture & Society) focused on climate-resilient, rugged and low-power computing for community-owned solu"
+    },
+    {
+      "url": "https://www.machinesinmotion.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3e5ca00de6aed75f00b0ef6d6e988cbe484f37dac0c0efb0627bb9fdd389d78a",
+      "excerpt": "Machines in Motion Laboratory | robotics research results, publications, videos and general activities of the lab | People | Research | Education | Publications | Joining | The | Machines in Motion laboratory | conducts fundamental and applied research in robotics. | We strive to discover the algorithmic foundations of robotic movements. We believe | that understanding how machines should move and"
+    },
+    {
+      "url": "https://www.maimonlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d23a1b2115b5f1fb3dc05e16d814b0779ab11bde1efb6e3d8be2ca467a40f11a",
+      "excerpt": "Maimon Lab | For Therapeutic Neurogenesis and Brain Regeneration | top of page | Cajal | Home | Team | Research | Publications and Media | Funding | Contact/Join | Cajal | Home | Team"
+    },
+    {
+      "url": "http://mechatronics.engineering.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8c822a5110a89679696117e5c7c8d6e5136011f28fc49badd051481095ee5165",
+      "excerpt": "Mechatronics, Controls, and Robotics Lab | NYU Tandon School of Engineering | toggle navigation | About | Background | Evolution of Mechatronics | Elements of Mechatronics | Rationale | Approaches | Lab | Laboratory Experiment Manual | Experiments | Equipment Manuals"
+    },
+    {
+      "url": "http://www.mp3l.org/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "520b775c4fe3b4b437dc2b48c52a4574c0559e5163e127eef4cad33af7219af7",
+      "excerpt": "MP3L Home | <body> | <p>This page uses frames, but your browser doesn't support them.</p>"
+    },
+    {
+      "url": "https://wp.nyu.edu/tandonschoolofengineering-montclarelabs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5a0f7bce7514ca47c719ff63e47c15054b31db7219c3276e62e72a8358bc2375",
+      "excerpt": "Montclare Lab – Protein Engineering and Molecular Design Lab | Skip to content | Montclare Lab | Protein Engineering and Molecular Design Lab | Menu | Home | Research | Team | Collaborations | Publications | News | Outreach"
+    },
+    {
+      "url": "http://www.miguelmodestino.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fed7222c4312500c32e03c7d90284ed29d74918fbc851a60d543c2891eb5f393",
+      "excerpt": "Modestino Group - Home | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us | Home | News | Team | Publications"
+    },
+    {
+      "url": "https://www.delazarolab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4571f0cd666c17cbcf3c2743666f7141adb7e4013e8e6e942bfa42ce48fcf8dc",
+      "excerpt": "NanoBioEngineering for Tissue Reprogramming | de Lázaro Lab | top of page | de Lázaro Lab | NYU Tandon School of Engineering | Home | Research | People | Publications | News | #LabLife | Open Positions | Contact"
+    },
+    {
+      "url": "https://www.cai-labs.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "67dc4a6d64497713cba60c28a490bf32d057b32fec9aa26012ab45035780131c",
+      "excerpt": "NYU | Nano-OpticalBio-Engineering Lab | United States | top of page | Nano-Optical | Bio-Engineering | Home | Research | Publication | People | Opening | News | About | More"
+    },
+    {
+      "url": "https://neural-circuits-and-algorithms.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "79329448d45c79cf2a4b6ba72bdf2a5334893f61cde5ff882ded61e8c009dbf0",
+      "excerpt": "Neural Circuits and Algorithms | CHKLOVSKII LAB | Toggle navigation | Blog | Careers | People | Publications | Neural Circuits and Algorithms | Flatiron Institute | , | Center for Computational Neuroscience | Our goal is to understand how the brain analyzes large and complex datasets streamed by sensory organs in order to aid efforts at building artificial neural systems and treating mental illnes"
+    },
+    {
+      "url": "https://www.nivs-lab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "76810a667c3c0d09dcb20d91a892674bc55f094ae3914c9d3e3eb08665399104",
+      "excerpt": "Research | NeuroImaging and Visual Science Laboratory | United States | top of page | NeuroImaging and Visual Science Laboratory | Spencer Center for Vision Research, Byers Eye Institute, Department of Ophthalmology, Stanford Medicine | Home | Research | Team | News | Publications | Volunteer | Job Openings | Gallery"
+    },
+    {
+      "url": "https://www.neuroinformaticslab.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b7e325295df1e5a43e55f666cc44d4b6140c4cf6e4c4edf2ea20960232c8ba82",
+      "excerpt": "Neuroinformatics lab | Skip to content | Menu | Main | Team | Publications | Funding | Job Openings | Neuroinformatics | CS-GY 9223 | Computer Vision | CS-GY 6643"
+    },
+    {
+      "url": "https://med.nyu.edu/research/srinivasan-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cfb78b3956ecc03c67a7c75b7b4333f09fd12febb25011e789ba45a3daf80c93",
+      "excerpt": "Neurophotonics Lab | NYU Langone Health | Neurophotonics Lab | NYU Langone Health | We use cookies and similar tools to give you the best website experience. By using our site, you accept our | websites privacy policy | . | . Opens in a new tab | Close | Skip to Main Content | Patient Care | NYU Grossman School of Medicine | NYU Grossman School of Medicine | NYU Grossman Long Island School of Medi"
+    },
+    {
+      "url": "https://wp.nyu.edu/nanolab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "69a3a5b21081b42f16072187f0e1c292b025510e290d631a1321f5f34e4ee134",
+      "excerpt": "NYU Nanolab – Laboratory for Nanoelectronics Research | Skip to main navigation | Skip to main content | Skip to footer | NYU Nanolab | Laboratory for Nanoelectronics Research | Menu | Search for: | Publications | Research Team | Courses | Skip to menu toggle button"
+    },
+    {
+      "url": "https://www.osiris.cyber.nyu.edu/",
+      "status": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.osiris.cyber.nyu.edu/\nCall log:\n  - navigating to \"https://www.osiris.cyber.nyu.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.osiris.cyber.nyu.edu/\nCall log:\n  - navigating to \"https://www.osiris.cyber.nyu.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://wp.nyu.edu/picoforcelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "61562709c78dba8eed26a6c64be57fbea0b68c6f4b55ebf0959527e80f4102f9",
+      "excerpt": "PicoForce Lab | Skip to content | PicoForce Lab | Research | Publications | People | Contact | Home | Home | Research | ▾ | Nanoengineering for Health"
+    },
+    {
+      "url": "https://physics.nyu.edu/pine/home.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "00c2e1400e5cec4eedfca767f480d72451eea8d53495276711c79b2de00ec356",
+      "excerpt": "Pine > HOME | Home | People | Research | Publications | Teaching | Contact | Home | People | Research | Publications | Teaching"
+    },
+    {
+      "url": "http://www.pinkertonresearch.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "566a6de8ba5ffb374cbd027a520a7f941b1214288d829a3697000a5038d083db",
+      "excerpt": "Pinkerton Research Group - Home | Home | Team | Research | Publications | News | Outreach | Teaching | Instrumentation | Lab Olympics | Pinkies in Action | Contact"
+    },
+    {
+      "url": "http://engineering.nyu.edu/power/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a807f3035f36ed13b6ce843a62d52d82a861f67bc37f565c90743c5f2d25eaf6",
+      "excerpt": "Power Lab | Skip to main content | Power Lab | Search form | Search | Menu | People | Publications | Courses | Gallery | Contact Us | Wireless Power Transfer"
+    },
+    {
+      "url": "https://www.prema-lab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "abd45aa169ec12d22d3f35c3e671a261ece247a388c3a40537789d10177d0c06",
+      "excerpt": "Prema Lab | NYU | Search this site | Embedded Files | Skip to main content | Skip to navigation | Prema Lab | NYU | HOME | Student Projects | People | Openings | Prema Lab | NYU | HOME"
+    },
+    {
+      "url": "https://www.truonglab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9f36914f4873e04811f3280c6f8a015207f32bcdbe7f4dd18593007ba1b5e8e4",
+      "excerpt": "Synthetic Biology, Genomes, & Cells | David Truong Lab | NYU |  | New York City | top of page | Programmable Regenerative Immunity | Truong Lab | Start | Team | Research | Publications | News | Contact | Manifesto | Media/Teaching"
+    },
+    {
+      "url": "https://www.philrauscher.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "91de73a44f44ef2711386e1bb660b9a402629f218a70dea9df6aae04a11c5de5",
+      "excerpt": "Rauscher Group @ NYU Tandon | 0 | Skip to Content | Rauscher Group @ NYU Tandon | Home | Team | Research | Publications | Resources | Open Menu | Close Menu | Rauscher Group @ NYU Tandon"
+    },
+    {
+      "url": "https://wp.nyu.edu/rahmani/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cabb2754851e5137ef397aaf5b4f9d3a1b4f55c704dcee6da794a9a0247f02ff",
+      "excerpt": "Research in Advanced Integrated Systems and Electronics – Just another Web Publishing @ NYU site | Skip to primary navigation | Skip to main content | Skip to footer | Research in Advanced Integrated Systems and Electronics | Home | Research | Projects | Members | News | Publications | Teaching"
+    },
+    {
+      "url": "https://www.takayabe.net/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2af2c34874a03cf0c0c1ff24129510a8c27654be314b04058e9dadb2290320a1",
+      "excerpt": "Resilient Urban Networks Lab @ NYU | top of page | Resilient Urban Networks Lab | We develop computational models to study the resilience of urban complex systems | Welcome to the Resilient Urban Networks Lab webpage! | Cities are the main engines of productivity, innovation, and culture, owing to the dense social and economic connections formed by people and organizations. However, cities are als"
+    },
+    {
+      "url": "https://sites.google.com/view/riviere-robot-lab/home",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "250a8f8285ee6f793824d052eadb9227f3026f0da9c96f9a7dcf16be499f1ac1",
+      "excerpt": "Riviere Robot Lab | Search this site | Embedded Files | Skip to main content | Skip to navigation | Riviere Robot Lab | Home | News | People | Robots | Join | Riviere Robot Lab"
+    },
+    {
+      "url": "https://wp.nyu.edu/ruylelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "790e8c60cc0514a9b2b8ff751a1c4db3c0d2d6776b29d11e4f93926a661d8217",
+      "excerpt": "Ruyle Lab – HOME – Civil and Urban Engineering, NYU Tandon School of Engineering | Skip to primary navigation | Skip to main content | Home | Research | Lab | People | Publications | News | Join us | Search | Ruyle Laboratory"
+    },
+    {
+      "url": "https://www.shukti-chakravarti-lab.org",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3e6b6622401f2971683313fe0aa36a0f69e38844ab3728d583d5ce57f9fb0f2a",
+      "excerpt": "Home Page - Shukti Chakravarti Lab | Login | Home | About the PI | Research | People | Publications | News | Photos | Opportunities | Contact | Click to open the search input field"
+    },
+    {
+      "url": "https://wp.nyu.edu/silvermangroup/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e937071e61beee50191cbb54dd15d0d69ae779ae36b260b615bf76b2e5d7bf0e",
+      "excerpt": "Silverman Laboratory – Civil, Urban & Environmental Engineering, NYU Tandon School of Engineering | Skip to content | Silverman Laboratory | Civil, Urban & Environmental Engineering, NYU Tandon School of Engineering | Menu | Home | Projects | People | Publications | News | Press | The Silverman Laboratory conducts research to understand and design sustainable and appropriate wastewater treatment p"
+    },
+    {
+      "url": "https://www.rothenberglab.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1dc3490d7c344d1ffaef07f4909a9351f63f728b345e6516e44fd1d76d0f9d99",
+      "excerpt": "The Eli Rothenberg Biophotonics Lab | top of page | The Rothenberg Biophotonics  Single molecule Lab | HOME | RESEARCH | METHODS | PUBLICATIONS | PEOPLE | SPONSORS | JOIN US | CONTACT | Use tab to navigate through the menu items."
+    },
+    {
+      "url": "https://siberlab.engineering.nyu.edu/",
+      "status": "playwright-error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://siberlab.engineering.nyu.edu/\nCall log:\n  - navigating to \"https://siberlab.engineering.nyu.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CERT_AUTHORITY_INVALID at https://siberlab.engineering.nyu.edu/\nCall log:\n  - navigating to \"https://siberlab.engineering.nyu.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://flinkerlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b4c8eef3faeb9a99a23a67334b579ee79846b8cc32d9c1cf01a903a883ecd9df",
+      "excerpt": "flinkerlab – Speech Language Electrocorticography | flinkerlab | Toggle Navigation | Research | Publications | Lab Philosophy | People | News | Speech Language Electrocorticography | Research | Publications | People"
+    },
+    {
+      "url": "https://wp.nyu.edu/mallapragada/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1bd63ee13d22979d2e511ab9aaf7a8b495c00b1922cd2b162038d87ba6725ae6",
+      "excerpt": "Sustainable Energy Transitions Group | Skip to primary navigation | Skip to main content | Sustainable Energy Transitions Group | Enabling decision support for achieving a sustainable and equitable global energy transition | Home | About Dharik | Team | Research | Electrified processes | Energy and supply chains | Teaching"
+    },
+    {
+      "url": "https://www.urban-planet-lab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "51391691a081e28e995689a3e47bd70cf2b30705a963bdffc99ef62e4aef0c79",
+      "excerpt": "The Urban Planet Lab | Urban Planet Lab | The Urban Planet Lab | Research | Publications | People | News | Courses | The Urban Planet Lab | Tandon School of Engineering · New York University | Cities extend their influence far beyond their physical boundaries, affecting ecosystems, climate, and societies worldwide. | At the Urban Planet Lab, we study how growing cities and a changing climate inter"
+    },
+    {
+      "url": "https://www.wosczynalab.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d3378d999f4e946f2305e3d7606a6bffde7c8a2b061c216dcb570cbb76b4db79",
+      "excerpt": "Wosczyna Laboratory | Advance Tissue Research - Join Us Today | 0 | Skip to Content | Wosczyna Laboratory | Home | Our Research | Publications | Meet the Team | Lab News | Contact/Join | Open Menu | Close Menu"
+    },
+    {
+      "url": "https://www.tmdlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9c9f6832fe07dd59cc2a12de8594680a48c4d703227acd5cc2eb6fab84556212",
+      "excerpt": "TMD NYU | Home | Home | People | Research | News | Publications | Gallery | Transformative | Materials | & Devices Lab | Home"
+    },
+    {
+      "url": "https://ucomp.net/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "135a3f9c6069ca37ba89679509cc53af4ed72e5c3f20cd782d61ef4e77150048",
+      "excerpt": "Urban Complexity Lab | team | publications | collaborations | blogs | projects | Contact us | Complex Analytics For Simpler Urban Life | urban complexity lab | We promote potential of data science and complexity to broad audience and the students through teaching and public speaking. Our courses include Applied Data Science, Machine Learning, Network Analysis, Scientific Writing. | Publications | "
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/jake-lee",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c4a0674a815bbbdd6ea1cf81357b587c537f59e113b97172d1c2bdb1535b0de5",
+      "excerpt": "The Jake Lee Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatments, uncovering the causes of "
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/joo-hyeon-lee",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9e728b8db4a382d6e9ad5bc16baef5018308a7d3828ca5603578f4b8f5fc2d65",
+      "excerpt": "The Joo-Hyeon Lee Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/christina-leslie",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "612f40fa9d6ead09fa8c6e453de83fb208797baa182b42616ae1f13ca6b348df",
+      "excerpt": "The Christina Leslie Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/ross-levine",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4fbfb1c7bba9af882b1af0a0e067254dc10c46154f1dac9cef63006732686f28",
+      "excerpt": "The Ross Levine Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatments, uncovering the causes "
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/jason-lewis",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5517fde37e892bf8ace734e85302c28cc9e5c58e08fd35fe610354b77027f594",
+      "excerpt": "The Jason Lewis Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/mengtong-li",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6a78632408b43be0202b471092b755381e1005a581f31232bf5b04d196f8a13",
+      "excerpt": "The Mengtong Li Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/ming-li",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b69ba355b812574fa0547099063c8a5f162831f5b3aca02275ae086908f25658",
+      "excerpt": "The Ming Li Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/yueming-li",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0e83640b4fc1f2abed015610cbea8fe13ddec761636383f263574069439bde38",
+      "excerpt": "The Yueming Li Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/johnson-lim",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "26b722011ab3e03f4d417682eaaa082196e3bc64bee844543eb42d7673f5b3c2",
+      "excerpt": "The Kojo Elenitoba-Johnson and Megan Lim Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatment"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/christopher-lima",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "946e6d23736f146fad1d46237ba18bce9bcfbcc9acc60c332e4ca768a1e5ca4d",
+      "excerpt": "The Christopher Lima Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/piro-lito",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "deb2e89ffa6fc1611503c403d3fa51df92e15949874a1dd964a99c2888750017",
+      "excerpt": "The Piro Lito Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatments, uncovering the causes of"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/stephen-long",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "72682ac7cc04a24ea490f19e06bf311c3e19046900cb0d38a3c40f164f06c112",
+      "excerpt": "The Stephen Long Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/scott-lowe",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ce72c8d29c2402f59cdae3e66b395900c46feab42fe66932461abb100e1b5a17",
+      "excerpt": "The Scott Lowe Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/minkui-luo",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "91ef491e194384dac797704a708ae37262ab61475f7ab5e270a0b3f9994991d2",
+      "excerpt": "The Minkui Luo Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/john-maciejowski",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3ccc2241dfa3fdd371445777a53e34999c632e0bb18bd87d02a6a35ceed2ab30",
+      "excerpt": "The John Maciejowski Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us"
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-lymphomagenesis-and-humanized-mouse-models",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a4e1d209e0b65874d13937c4e446cd2e67e120a7c7fb6fb3bc8e5d2e85edbefa",
+      "excerpt": "Laboratory of Lymphomagenesis and Humanized Mouse Models | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-epigenetics-and-immunity",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6222a78bd79f427f3c9cc3f7dd6a6da97f179bebee09dfc1defb82ca7362c316",
+      "excerpt": "Laboratory of Epigenetics and Immunity | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/regulatory-noncoding-rna",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "63a2008ad291a4142dc260210df101d8376f24c803aa538e623884fe5e48de28",
+      "excerpt": "Regulatory Noncoding RNA | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/metabolic-alterations-prostate-tumorigenesis",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5edc4ae73eeb6811be4ba66e055ed3ba56b3b8a2fc7cc400e27a2f3372209e46",
+      "excerpt": "Metabolic Alterations in Prostate Tumorigenesis | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/computational-and-systems-pathology",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "16152aebb83635ff566df4050d90fab1927c704b0a06eb8d5185494bffe16e3f",
+      "excerpt": "Computational and Systems Pathology | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    }
+  ]
+}

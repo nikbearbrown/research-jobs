@@ -1,0 +1,935 @@
+{
+  "checked_on": "2026-12-29",
+  "purpose": "Separable provenance enrichment for 20 batch-5 profile-only records. Existing source records were not modified.",
+  "baseline_generated_records_unchanged": true,
+  "audited": 20,
+  "official_lab_pages_read": 20,
+  "members_list_observed": 15,
+  "current_member_counts_recorded": 0,
+  "lab_specific_join_routes_observed": 6,
+  "linked_lab_websites_observed_not_fetched": 3,
+  "conflicts_held": 0,
+  "records": [
+    {
+      "audit_url": "https://www.mskcc.org/research-areas/labs/jake-lee",
+      "matched_existing_id": "msk-research-labs-jake-lee",
+      "matched_existing_ids": [
+        "msk-research-labs-jake-lee"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-jake-lee",
+        "pi_name": "Jake June-Koo Lee",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research-areas/labs/jake-lee"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research-areas/labs/jake-lee",
+        "fetched": true,
+        "status": 200,
+        "sha256": "c4a0674a815bbbdd6ea1cf81357b587c537f59e113b97172d1c2bdb1535b0de5",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 5,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/jake-lee",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Jake | Lee | Lab | | | Memorial | Sloan | Kettering | Cancer | Center | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | Research | Changing | how | the | world | understands | and | treats | cancer | Our | scientists | pursue | every | aspect | of",
+        "limitation": "Page shows 5 member cards, including 0 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/jake-lee",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/joo-hyeon-lee",
+      "matched_existing_id": "msk-research-labs-joo-hyeon-lee",
+      "matched_existing_ids": [
+        "msk-research-labs-joo-hyeon-lee"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-joo-hyeon-lee",
+        "pi_name": "Joo-Hyeon Lee",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/joo-hyeon-lee"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/joo-hyeon-lee",
+        "fetched": true,
+        "status": 200,
+        "sha256": "9e728b8db4a382d6e9ad5bc16baef5018308a7d3828ca5603578f4b8f5fc2d65",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 10,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/joo-hyeon-lee",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Joo-Hyeon | Lee | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 10 member cards, including 0 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/joo-hyeon-lee",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/christina-leslie",
+      "matched_existing_id": "msk-research-labs-christina-leslie",
+      "matched_existing_ids": [
+        "msk-research-labs-christina-leslie"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-christina-leslie",
+        "pi_name": "Christina Leslie",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/christina-leslie"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/christina-leslie",
+        "fetched": true,
+        "status": 200,
+        "sha256": "612f40fa9d6ead09fa8c6e453de83fb208797baa182b42616ae1f13ca6b348df",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 27,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/christina-leslie",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Christina | Leslie | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 27 member cards, including 0 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/christina-leslie",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research-areas/labs/ross-levine",
+      "matched_existing_id": "msk-research-labs-ross-levine",
+      "matched_existing_ids": [
+        "msk-research-labs-ross-levine"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-ross-levine",
+        "pi_name": "Ross L. Levine",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research-areas/labs/ross-levine"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research-areas/labs/ross-levine",
+        "fetched": true,
+        "status": 200,
+        "sha256": "4fbfb1c7bba9af882b1af0a0e067254dc10c46154f1dac9cef63006732686f28",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 88,
+        "former_or_dated_cards": 5,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/ross-levine",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Ross | Levine | Lab | | | Memorial | Sloan | Kettering | Cancer | Center | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | Research | Changing | how | the | world | understands | and | treats | cancer | Our | scientists | pursue | every | aspect | of",
+        "limitation": "Page shows 88 member cards, including 5 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/ross-levine",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/jason-lewis",
+      "matched_existing_id": "msk-research-labs-jason-lewis",
+      "matched_existing_ids": [
+        "msk-research-labs-jason-lewis"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-jason-lewis",
+        "pi_name": "Jason S. Lewis",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/jason-lewis"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/jason-lewis",
+        "fetched": true,
+        "status": 200,
+        "sha256": "5517fde37e892bf8ace734e85302c28cc9e5c58e08fd35fe610354b77027f594",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 106,
+        "former_or_dated_cards": 22,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/jason-lewis",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Jason | Lewis | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 106 member cards, including 22 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/jason-lewis",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/mengtong-li",
+      "matched_existing_id": "msk-research-labs-mengtong-li",
+      "matched_existing_ids": [
+        "msk-research-labs-mengtong-li"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-mengtong-li",
+        "pi_name": "Mengtong Li",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/mengtong-li"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/mengtong-li",
+        "fetched": true,
+        "status": 200,
+        "sha256": "f6a78632408b43be0202b471092b755381e1005a581f31232bf5b04d196f8a13",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 2,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/mengtong-li",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/mengtong-li/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Mengtong | Li | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 2 member cards, including 0 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/mengtong-li",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/mengtong-li/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/ming-li",
+      "matched_existing_id": "msk-research-labs-ming-li",
+      "matched_existing_ids": [
+        "msk-research-labs-ming-li"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-ming-li",
+        "pi_name": "Ming Li",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/ming-li"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/ming-li",
+        "fetched": true,
+        "status": 200,
+        "sha256": "b69ba355b812574fa0547099063c8a5f162831f5b3aca02275ae086908f25658",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 49,
+        "former_or_dated_cards": 7,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/ming-li",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/ming-li/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Ming | Li | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 49 member cards, including 7 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/ming-li",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/ming-li/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/yueming-li",
+      "matched_existing_id": "msk-research-labs-yueming-li",
+      "matched_existing_ids": [
+        "msk-research-labs-yueming-li"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-yueming-li",
+        "pi_name": "Yueming Li",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/yueming-li"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/yueming-li",
+        "fetched": true,
+        "status": 200,
+        "sha256": "0e83640b4fc1f2abed015610cbea8fe13ddec761636383f263574069439bde38",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 59,
+        "former_or_dated_cards": 1,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/yueming-li",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/yueming-li/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Yueming | Li | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 59 member cards, including 1 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/yueming-li",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/yueming-li/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research-areas/labs/johnson-lim",
+      "matched_existing_id": "msk-research-labs-kojo-elenitoba-johnson",
+      "matched_existing_ids": [
+        "msk-research-labs-kojo-elenitoba-johnson",
+        "msk-research-labs-megan-lim"
+      ],
+      "shared_profile_url": true,
+      "before": {
+        "id": "msk-research-labs-kojo-elenitoba-johnson",
+        "pi_name": "Kojo S. Elenitoba-Johnson",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research-areas/labs/johnson-lim"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research-areas/labs/johnson-lim",
+        "fetched": true,
+        "status": 200,
+        "sha256": "26b722011ab3e03f4d417682eaaa082196e3bc64bee844543eb42d7673f5b3c2",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 20,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/johnson-lim",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Kojo | Elenitoba-Johnson | and | Megan | Lim | Lab | | | Memorial | Sloan | Kettering | Cancer | Center | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | Research | Changing | how | the | world | understands | and | treats | cancer | Our | scientists | pursue",
+        "limitation": "Page shows 20 member cards, including 0 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/johnson-lim",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/christopher-lima",
+      "matched_existing_id": "msk-research-labs-christopher-lima",
+      "matched_existing_ids": [
+        "msk-research-labs-christopher-lima"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-christopher-lima",
+        "pi_name": "Christopher D. Lima",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/christopher-lima"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/christopher-lima",
+        "fetched": true,
+        "status": 200,
+        "sha256": "946e6d23736f146fad1d46237ba18bce9bcfbcc9acc60c332e4ca768a1e5ca4d",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 56,
+        "former_or_dated_cards": 2,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/christopher-lima",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/christopher-lima/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Christopher | Lima | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 56 member cards, including 2 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/christopher-lima",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/christopher-lima/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research-areas/labs/piro-lito",
+      "matched_existing_id": "msk-research-labs-piro-lito",
+      "matched_existing_ids": [
+        "msk-research-labs-piro-lito"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-piro-lito",
+        "pi_name": "Piro Lito",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research-areas/labs/piro-lito"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research-areas/labs/piro-lito",
+        "fetched": true,
+        "status": 200,
+        "sha256": "deb2e89ffa6fc1611503c403d3fa51df92e15949874a1dd964a99c2888750017",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 20,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/piro-lito",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Piro | Lito | Lab | | | Memorial | Sloan | Kettering | Cancer | Center | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | Research | Changing | how | the | world | understands | and | treats | cancer | Our | scientists | pursue | every | aspect | of",
+        "limitation": "Page shows 20 member cards, including 0 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research-areas/labs/piro-lito",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/stephen-long",
+      "matched_existing_id": "msk-research-labs-stephen-long",
+      "matched_existing_ids": [
+        "msk-research-labs-stephen-long"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-stephen-long",
+        "pi_name": "Stephen B. Long",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/stephen-long"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/stephen-long",
+        "fetched": true,
+        "status": 200,
+        "sha256": "72682ac7cc04a24ea490f19e06bf311c3e19046900cb0d38a3c40f164f06c112",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 24,
+        "former_or_dated_cards": 11,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/stephen-long",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Stephen | Long | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 24 member cards, including 11 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/stephen-long",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/scott-lowe",
+      "matched_existing_id": "msk-research-labs-scott-lowe",
+      "matched_existing_ids": [
+        "msk-research-labs-scott-lowe"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-scott-lowe",
+        "pi_name": "Scott W. Lowe",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/scott-lowe"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/scott-lowe",
+        "fetched": true,
+        "status": 200,
+        "sha256": "ce72c8d29c2402f59cdae3e66b395900c46feab42fe66932461abb100e1b5a17",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 85,
+        "former_or_dated_cards": 14,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/scott-lowe",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Scott | Lowe | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 85 member cards, including 14 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/scott-lowe",
+        "join_page_url": null,
+        "join_route": "Open Positions section points at the generic MSK Career Center; no lab-specific dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/minkui-luo",
+      "matched_existing_id": "msk-research-labs-minkui-luo",
+      "matched_existing_ids": [
+        "msk-research-labs-minkui-luo"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-minkui-luo",
+        "pi_name": "Minkui Luo",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/minkui-luo"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/minkui-luo",
+        "fetched": true,
+        "status": 200,
+        "sha256": "91ef491e194384dac797704a708ae37262ab61475f7ab5e270a0b3f9994991d2",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 43,
+        "former_or_dated_cards": 30,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/minkui-luo",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/minkui-luo/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | Minkui | Luo | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 43 member cards, including 30 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/minkui-luo",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/minkui-luo/career-opportunities",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski",
+      "matched_existing_id": "msk-research-labs-john-maciejowski",
+      "matched_existing_ids": [
+        "msk-research-labs-john-maciejowski"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "msk-research-labs-john-maciejowski",
+        "pi_name": "John Maciejowski",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski"
+      },
+      "observed": {
+        "url": "https://www.mskcc.org/research/ski/labs/john-maciejowski",
+        "fetched": true,
+        "status": 200,
+        "sha256": "3ccc2241dfa3fdd371445777a53e34999c632e0bb18bd87d02a6a35ceed2ab30",
+        "official_lab_page": true,
+        "members_list_observed": true,
+        "member_cards": 16,
+        "former_or_dated_cards": 5,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski/open-positions",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read.",
+        "linked_lab_website": null,
+        "excerpt": "The | John | Maciejowski | Lab | | | Sloan | Kettering | Institute | Skip | to | main | content | Skip | to | footer | Memorial | Sloan | Kettering | Cancer | Center | Sloan | Kettering | Institute | MSKCC.org | Home | Find | a | Researcher | Contact | Us | Search | What | can | we | help | you | find | today? | Search | About",
+        "limitation": "Page shows 16 member cards, including 5 cards with former or closed date ranges. Current member_count stays null.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski",
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski/open-positions",
+        "join_route": "Lab page links Apply now. That linked page was not fetched, and no dated vacancy was read."
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-lymphomagenesis-and-humanized-mouse-models",
+      "matched_existing_id": "weill-cornell-pathology-giorgio-inghirami",
+      "matched_existing_ids": [
+        "weill-cornell-pathology-giorgio-inghirami"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "weill-cornell-pathology-giorgio-inghirami",
+        "pi_name": "Giorgio Inghirami",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-lymphomagenesis-and-humanized-mouse-models"
+      },
+      "observed": {
+        "url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-lymphomagenesis-and-humanized-mouse-models",
+        "fetched": true,
+        "status": 200,
+        "sha256": "a4e1d209e0b65874d13937c4e446cd2e67e120a7c7fb6fb3bc8e5d2e85edbefa",
+        "official_lab_page": true,
+        "members_list_observed": false,
+        "member_cards": 0,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null,
+        "linked_lab_website": null,
+        "excerpt": "Laboratory | of | Lymphomagenesis | and | Humanized | Mouse | Models | | | Pathology | & | Laboratory | Medicine | Skip | to | main | content | Enter | the | terms | you | wish | to | search | for. | Select | Search | Option | This | Site | All | WCM | Sites | Directory | Menu | Weill | Cornell | Medicine | Care | Discover | Teach",
+        "limitation": "Official Weill lab page was read. No people or members roster is shown on this page.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-epigenetics-and-immunity",
+      "matched_existing_id": "weill-cornell-pathology-steven-josefowicz",
+      "matched_existing_ids": [
+        "weill-cornell-pathology-steven-josefowicz"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "weill-cornell-pathology-steven-josefowicz",
+        "pi_name": "Steven Josefowicz",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-epigenetics-and-immunity"
+      },
+      "observed": {
+        "url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-epigenetics-and-immunity",
+        "fetched": true,
+        "status": 200,
+        "sha256": "6222a78bd79f427f3c9cc3f7dd6a6da97f179bebee09dfc1defb82ca7362c316",
+        "official_lab_page": true,
+        "members_list_observed": false,
+        "member_cards": 0,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null,
+        "linked_lab_website": null,
+        "excerpt": "Laboratory | of | Epigenetics | and | Immunity | | | Pathology | & | Laboratory | Medicine | Skip | to | main | content | Enter | the | terms | you | wish | to | search | for. | Select | Search | Option | This | Site | All | WCM | Sites | Directory | Menu | Weill | Cornell | Medicine | Care | Discover | Teach | Pathology | &",
+        "limitation": "Official Weill lab page was read. No people or members roster is shown on this page.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://pathology.weill.cornell.edu/research/research-labs/regulatory-noncoding-rna",
+      "matched_existing_id": "weill-cornell-pathology-benjamin-kleaveland",
+      "matched_existing_ids": [
+        "weill-cornell-pathology-benjamin-kleaveland"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "weill-cornell-pathology-benjamin-kleaveland",
+        "pi_name": "Benjamin Kleaveland",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://pathology.weill.cornell.edu/research/research-labs/regulatory-noncoding-rna"
+      },
+      "observed": {
+        "url": "https://pathology.weill.cornell.edu/research/research-labs/regulatory-noncoding-rna",
+        "fetched": true,
+        "status": 200,
+        "sha256": "63a2008ad291a4142dc260210df101d8376f24c803aa538e623884fe5e48de28",
+        "official_lab_page": true,
+        "members_list_observed": false,
+        "member_cards": 0,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null,
+        "linked_lab_website": "https://kleavelandlab.org/",
+        "excerpt": "Regulatory | Noncoding | RNA | | | Pathology | & | Laboratory | Medicine | Skip | to | main | content | Enter | the | terms | you | wish | to | search | for. | Select | Search | Option | This | Site | All | WCM | Sites | Directory | Menu | Weill | Cornell | Medicine | Care | Discover | Teach | Pathology | & | Laboratory | Medicine",
+        "limitation": "Official Weill lab page was read. No people or members roster is shown on this page. The page links lab website https://kleavelandlab.org/, which was not fetched in this audit.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": "https://kleavelandlab.org/",
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://pathology.weill.cornell.edu/research/research-labs/metabolic-alterations-prostate-tumorigenesis",
+      "matched_existing_id": "weill-cornell-pathology-massimo-loda",
+      "matched_existing_ids": [
+        "weill-cornell-pathology-massimo-loda"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "weill-cornell-pathology-massimo-loda",
+        "pi_name": "Massimo Loda",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://pathology.weill.cornell.edu/research/research-labs/metabolic-alterations-prostate-tumorigenesis"
+      },
+      "observed": {
+        "url": "https://pathology.weill.cornell.edu/research/research-labs/metabolic-alterations-prostate-tumorigenesis",
+        "fetched": true,
+        "status": 200,
+        "sha256": "5edc4ae73eeb6811be4ba66e055ed3ba56b3b8a2fc7cc400e27a2f3372209e46",
+        "official_lab_page": true,
+        "members_list_observed": false,
+        "member_cards": 0,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null,
+        "linked_lab_website": "https://lodalab.weill.cornell.edu/",
+        "excerpt": "Metabolic | Alterations | in | Prostate | Tumorigenesis | | | Pathology | & | Laboratory | Medicine | Skip | to | main | content | Enter | the | terms | you | wish | to | search | for. | Select | Search | Option | This | Site | All | WCM | Sites | Directory | Menu | Weill | Cornell | Medicine | Care | Discover | Teach | Pathology | &",
+        "limitation": "Official Weill lab page was read. No people or members roster is shown on this page. The page links lab website https://lodalab.weill.cornell.edu/, which was not fetched in this audit.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": "https://lodalab.weill.cornell.edu/",
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    },
+    {
+      "audit_url": "https://pathology.weill.cornell.edu/research/research-labs/computational-and-systems-pathology",
+      "matched_existing_id": "weill-cornell-pathology-luigi-marchionni",
+      "matched_existing_ids": [
+        "weill-cornell-pathology-luigi-marchionni"
+      ],
+      "shared_profile_url": false,
+      "before": {
+        "id": "weill-cornell-pathology-luigi-marchionni",
+        "pi_name": "Luigi Marchionni",
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "profile_url": "https://pathology.weill.cornell.edu/research/research-labs/computational-and-systems-pathology"
+      },
+      "observed": {
+        "url": "https://pathology.weill.cornell.edu/research/research-labs/computational-and-systems-pathology",
+        "fetched": true,
+        "status": 200,
+        "sha256": "16152aebb83635ff566df4050d90fab1927c704b0a06eb8d5185494bffe16e3f",
+        "official_lab_page": true,
+        "members_list_observed": false,
+        "member_cards": 0,
+        "former_or_dated_cards": 0,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null,
+        "linked_lab_website": "http://marchionnilab.org/",
+        "excerpt": "Computational | and | Systems | Pathology | | | Pathology | & | Laboratory | Medicine | Skip | to | main | content | Enter | the | terms | you | wish | to | search | for. | Select | Search | Option | This | Site | All | WCM | Sites | Directory | Menu | Weill | Cornell | Medicine | Care | Discover | Teach | Pathology | & | Laboratory",
+        "limitation": "Official Weill lab page was read. No people or members roster is shown on this page. The page links lab website http://marchionnilab.org/, which was not fetched in this audit.",
+        "checked_on": "2026-12-29"
+      },
+      "proposed_enrichment_not_applied": {
+        "lab_website": "http://marchionnilab.org/",
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_route": null
+      },
+      "applied_to_source_record": false,
+      "conflict_held": false,
+      "hold_reason": null
+    }
+  ]
+}
