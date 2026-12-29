@@ -59,3 +59,5 @@ Receipt: `enrichment-receipt.json`.
 ## Limitations
 
 New York remains partial. Member counts for the new labs are unknown. Several Tandon cards link a clinical or faculty page; those pages were not fetched, and identity comes from the Tandon listing. Weill Neurosurgery lab pages linked by the listing were not separately fetched. Enrichment observations were held out of the baseline records.
+
+Branch head for this batch: `fa64ee0206bd8226857ead01ad3a26bbb44349fd`.
