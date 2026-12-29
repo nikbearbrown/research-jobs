@@ -6,7 +6,9 @@
   "checked_on": "2026-12-29",
   "listing_urls": [
     "https://www.cs.columbia.edu/research/labs/",
-    "https://www.cs.columbia.edu/people/faculty/"
+    "https://www.cs.columbia.edu/people/faculty/",
+    "https://wan-research-group.github.io/",
+    "https://wan-research-group.github.io/join.html"
   ],
   "labs": [
     {
@@ -52,6 +54,28 @@
       "join_notes": "Join page says the lab is always looking for motivated people, typically recruits 0-3 research assistants per term depending on project needs, and can recruit only Columbia and Barnard students. Interested people fill out a CEAL Interest Form. This is a general recruiting page, not a dated vacancy census.",
       "profile_url": "http://www.cs.columbia.edu/~brian/",
       "notes": "Columbia CS labs listing names Computer-Enabled Abilities Laboratory. People page sections used for the count: Director, Students, Research Scientists/Engineers, Research Development Assistants. Affiliated Faculty, External Collaborators, and Alumni are excluded. Static /people HTML was thin; Playwright rendering was required. Faculty listing office 611 CEPSR, phone 212-853-8455, email brian@cs.columbia.edu. Contact page lists lab visit address Room 6LE5 and mail address CEAL Lab c/o Brian Smith, 500 W. 120 St, Room 450. accepting_grad_students is null because the join page describes research-assistant recruiting rather than a graduate-admissions statement."
+    },
+    {
+      "id": "columbia-computer-science-zishen-wan",
+      "kind": "research-lab",
+      "lab_name": "Wan Lab",
+      "pi_name": "Zishen Wan",
+      "pi_title": "Assistant Professor of Computer Science",
+      "pi_email": "zishen.wan@columbia.edu",
+      "accepting_grad_students": null,
+      "lab_website": "https://wan-research-group.github.io/",
+      "location": "522 CSB, Columbia University, New York, NY",
+      "phone": "857-999-6367",
+      "admin_name": null,
+      "admin_email": null,
+      "research_summary": "Builds computing systems for emerging AI workloads and develops agentic AI methods that design and verify computing systems.",
+      "member_count": null,
+      "member_breakdown": null,
+      "members_page_url": null,
+      "join_page_url": "https://wan-research-group.github.io/join.html",
+      "join_notes": "Join page states 2-3 fully funded PhD positions for Fall 2027, applications due December 2026, and asks applicants to apply to Columbia CS or EE and mention Prof. Zishen Wan. This is a recruiting statement, not an independently verified vacancy census.",
+      "profile_url": "https://zishenwan.github.io/",
+      "notes": "Columbia CS labs listing names Wan Lab and links https://www.cs.columbia.edu/labs/wan-lab/, which rendered empty. Faculty listing: Assistant Professor of Computer Science, office 522 CSB, phone 857-999-6367, email zishen.wan@columbia.edu, and personal site https://zishenwan.github.io/ which links Wan Lab. People page shows no named roster, so member_count stays null. Department lab page was not used as a roster. Columbia /wp-json/ was not used."
     }
   ],
   "non_lab_people": []
