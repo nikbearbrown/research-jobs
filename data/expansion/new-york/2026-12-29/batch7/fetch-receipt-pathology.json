@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-29T23:10:33.765354+00:00",
+  "note": "Columbia Pathology lab people and join pages. Concise excerpts only.",
+  "urls": [
+    {
+      "url": "http://www.canmanlab.com/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "392d8bc5d6ab097db1d34450613534dc059df3975b3f8d985f0fba0230060482",
+      "excerpt": "People — Canman Lab | Research | People | Lab Pictures | Publications | Contact | Openings | Menu | Department of Pathology and Cell Biology | Canman Lab | Columbia University | Illuminating CYtokinesis one cell at a time"
+    },
+    {
+      "url": "http://www.canmanlab.com/openings",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "326099d84061b927efc5b6628e94977929653361a507c77f0ab69ebe733c6876",
+      "excerpt": "Openings — Canman Lab | Research | People | Lab Pictures | Publications | Contact | Openings | Menu | Department of Pathology and Cell Biology | Canman Lab | Columbia University | Illuminating CYtokinesis one cell at a time"
+    },
+    {
+      "url": "http://www.rhaeuslerlab.com/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d8a66fb4fe3363297130404ad7c7dcff5fcdb735312e2f53de7dba9c494dd3fa",
+      "excerpt": "People — Haeusler lab | Haeusler lab | Home | Research | People | Contact | Home | Research | People | Contact | Haeusler lab | Scroll"
+    },
+    {
+      "url": "https://theponlab.wordpress.com/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "eb6223f9cb0bdd0667e8070d666dd9791cb446e2c6199910a60320bf73dc256b",
+      "excerpt": "Team – The Pon Lab | Skip to content | The Pon Lab | Department of Pathology and Cell Biology | Menu | + | × | expanded | collapsed | Research | Publications | Galleries"
+    },
+    {
+      "url": "https://www.teichlab.com/Team.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4402f3c01b028eed89e5e143394db93403c867b164a03edd87a35f766f9578a7",
+      "excerpt": "Team - Teich Lab | Teich Lab | Home | Team | Research | Publications | Lab News | Join Us | Contact | Home | Team | Research"
+    },
+    {
+      "url": "https://www.teichlab.com/Join-Us.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cba4c46f4269c1f99026c5127b1d6230ea9fb491e1e6cd5a379f15cacd3a8d27",
+      "excerpt": "Join Us - Teich Lab | Teich Lab | Home | Team | Research | Publications | Lab News | Join Us | Contact | Home | Team | Research"
+    },
+    {
+      "url": "https://mellislab.org/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "882734da2d9fcebd0706221bea1ebb654b389d737de50423055af84592619917",
+      "excerpt": "Team | Team | Mellis Lab | Toggle navigation | Research | Papers | Team | News | Join | Current Members | Principal Investigator | Ian Mellis | Assistant Professor"
+    },
+    {
+      "url": "https://mellislab.org/positions/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "561fbb80bd1903666038990ae4ff9c45813967916238be6610862f5bb09eb7cb",
+      "excerpt": "Join | Join | Mellis Lab | Toggle navigation | Research | Papers | Team | News | Join | We are hiring! | Come join us to help shape the future of virology, immunology, and gene and cell therapy research! | Postdocs: | We have both experimental and theoretical projects and we welcome postdocs from all backgrounds. Please email Ian with a brief statement of your research interests and CV. Open searc"
+    },
+    {
+      "url": "https://www.francescabartolinilab.org/lab-members",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "894698b1e7d4b3aadb4a201d84514f176a155ee59abb108e368d3287d7140b3c",
+      "excerpt": "Lab Members | BartoliniLab | top of page | Barto | lini's Lab | Home | Lab Members | Research Interests | News | Videos | Protocols | Publications | Past Events"
+    }
+  ]
+}

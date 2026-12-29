@@ -1,0 +1,139 @@
+{
+  "checked_on": "2026-12-29",
+  "kind": "field-level-provenance-review",
+  "applied_to_source_records": false,
+  "records_reviewed": 3,
+  "records": [
+    {
+      "id": "nyu-tandon-quanyan-zhu",
+      "pi_name": "Quanyan Zhu",
+      "source_profile_url": "http://engineering.nyu.edu/larx/",
+      "source_lab_website": "http://engineering.nyu.edu/larx/",
+      "listing_url": "https://engineering.nyu.edu/research/labs-and-groups",
+      "listing_href_observed": "http://engineering.nyu.edu/larx/",
+      "listing_hrefs_on_cached_page": {
+        "larx": "http://engineering.nyu.edu/larx/",
+        "modestino": "http://www.miguelmodestino.com/",
+        "pinkerton": "http://www.pinkertonresearch.com/"
+      },
+      "pages": [
+        {
+          "url": "http://engineering.nyu.edu/larx/",
+          "status": 200,
+          "final_url": null,
+          "sha256": "01ae80bfd8d0d1ffb1bf918d163b432a8d3b6d4361250230a487db0303e820d5",
+          "excerpt": "LARX | Laboratory for Agile and Resilient Complex Systems | Skip to main content | LARX | Laboratory for Agile and Resilient Complex Systems | Search form | Search | Menu | Home",
+          "names_pi": true
+        },
+        {
+          "url": "https://engineering.nyu.edu/larx/",
+          "status": 200,
+          "final_url": null,
+          "sha256": "01ae80bfd8d0d1ffb1bf918d163b432a8d3b6d4361250230a487db0303e820d5",
+          "excerpt": "LARX | Laboratory for Agile and Resilient Complex Systems | Skip to main content | LARX | Laboratory for Agile and Resilient Complex Systems | Search form | Search | Menu | Home",
+          "names_pi": true
+        }
+      ],
+      "applied_to_source_record": false,
+      "note": "Official Tandon listing href is HTTP. HTTP and HTTPS versions returned 200 with matching page checksums on 2026-12-29. Source record was not rewritten."
+    },
+    {
+      "id": "nyu-tandon-nathalie-pinkerton",
+      "pi_name": "Nathalie Pinkerton",
+      "source_profile_url": "http://www.pinkertonresearch.com/team.html",
+      "source_lab_website": "http://www.pinkertonresearch.com/",
+      "listing_url": "https://engineering.nyu.edu/research/labs-and-groups",
+      "listing_href_observed": "http://www.pinkertonresearch.com/",
+      "listing_hrefs_on_cached_page": {
+        "larx": "http://engineering.nyu.edu/larx/",
+        "modestino": "http://www.miguelmodestino.com/",
+        "pinkerton": "http://www.pinkertonresearch.com/"
+      },
+      "pages": [
+        {
+          "url": "http://www.pinkertonresearch.com/",
+          "status": 200,
+          "final_url": null,
+          "sha256": "566a6de8ba5ffb374cbd027a520a7f941b1214288d829a3697000a5038d083db",
+          "excerpt": "Pinkerton Research Group - Home | Home | Team | Research | Publications | News | Outreach | Teaching",
+          "names_pi": true
+        },
+        {
+          "url": "https://www.pinkertonresearch.com/",
+          "status": 200,
+          "final_url": null,
+          "sha256": "566a6de8ba5ffb374cbd027a520a7f941b1214288d829a3697000a5038d083db",
+          "excerpt": "Pinkerton Research Group - Home | Home | Team | Research | Publications | News | Outreach | Teaching",
+          "names_pi": true
+        },
+        {
+          "url": "http://www.pinkertonresearch.com/team.html",
+          "status": 200,
+          "final_url": null,
+          "sha256": "e9e3bdd942a5e2aef0997c296af3182c70321394536c568b80c95ae8c5212717",
+          "excerpt": "Team - Pinkerton Research Group | Home | Team | Research | Publications | News | Outreach | Teaching",
+          "names_pi": true
+        },
+        {
+          "url": "https://www.pinkertonresearch.com/team.html",
+          "status": 200,
+          "final_url": null,
+          "sha256": "e9e3bdd942a5e2aef0997c296af3182c70321394536c568b80c95ae8c5212717",
+          "excerpt": "Team - Pinkerton Research Group | Home | Team | Research | Publications | News | Outreach | Teaching",
+          "names_pi": true
+        }
+      ],
+      "applied_to_source_record": false,
+      "note": "Official Tandon listing href is HTTP. HTTP and HTTPS versions returned 200 with matching page checksums on 2026-12-29. Source record was not rewritten."
+    },
+    {
+      "id": "nyu-tandon-miguel-a-modestino",
+      "pi_name": "Miguel A. Modestino",
+      "source_profile_url": "http://www.miguelmodestino.com/team.html",
+      "source_lab_website": "http://www.miguelmodestino.com/",
+      "listing_url": "https://engineering.nyu.edu/research/labs-and-groups",
+      "listing_href_observed": "http://www.miguelmodestino.com/",
+      "listing_hrefs_on_cached_page": {
+        "larx": "http://engineering.nyu.edu/larx/",
+        "modestino": "http://www.miguelmodestino.com/",
+        "pinkerton": "http://www.pinkertonresearch.com/"
+      },
+      "pages": [
+        {
+          "url": "http://www.miguelmodestino.com/",
+          "status": 200,
+          "final_url": null,
+          "sha256": "fed7222c4312500c32e03c7d90284ed29d74918fbc851a60d543c2891eb5f393",
+          "excerpt": "Modestino Group - Home | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us",
+          "names_pi": true
+        },
+        {
+          "url": "https://www.miguelmodestino.com/",
+          "status": 200,
+          "final_url": null,
+          "sha256": "fed7222c4312500c32e03c7d90284ed29d74918fbc851a60d543c2891eb5f393",
+          "excerpt": "Modestino Group - Home | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us",
+          "names_pi": true
+        },
+        {
+          "url": "http://www.miguelmodestino.com/team.html",
+          "status": 200,
+          "final_url": null,
+          "sha256": "0a1e3eb1291f7fb56f0809ded89a379a3d9b136fc21e03ac47c7e5ab10effa52",
+          "excerpt": "Team - Modestino Group | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us",
+          "names_pi": true
+        },
+        {
+          "url": "https://www.miguelmodestino.com/team.html",
+          "status": 200,
+          "final_url": null,
+          "sha256": "0a1e3eb1291f7fb56f0809ded89a379a3d9b136fc21e03ac47c7e5ab10effa52",
+          "excerpt": "Team - Modestino Group | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us",
+          "names_pi": true
+        }
+      ],
+      "applied_to_source_record": false,
+      "note": "Official Tandon listing href is HTTP. HTTP and HTTPS versions returned 200 with matching page checksums on 2026-12-29. Source record was not rewritten."
+    }
+  ]
+}

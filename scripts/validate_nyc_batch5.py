@@ -26,6 +26,11 @@ NYC_SOURCES = [
     "weill-cornell-neurosurgery",
     "columbia-neurology",
     "columbia-genetics-development",
+    "icahn-oncological-sciences",
+    "icahn-psychiatry",
+    "icahn-medicine",
+    "columbia-pathology",
+    "weill-cornell-pediatrics",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -60,6 +65,11 @@ NYC_PREFIXES = (
     "weill-cornell-neurosurgery-",
     "columbia-neurology-",
     "columbia-genetics-development-",
+    "icahn-oncological-sciences-",
+    "icahn-psychiatry-",
+    "icahn-medicine-",
+    "columbia-pathology-",
+    "weill-cornell-pediatrics-",
 )
 
 
@@ -250,8 +260,8 @@ def main() -> int:
     if len(columbia["labs"]) != 12:
         fail(errors, f"Columbia BMB labs {len(columbia['labs'])}, expected 12")
     sinai = json.loads((ROOT / "data" / "sources" / "mount-sinai-pharmacology.json").read_text())
-    if len(sinai["labs"]) != 14:
-        fail(errors, f"Mount Sinai labs {len(sinai['labs'])}, expected 14")
+    if len(sinai["labs"]) < 14:
+        fail(errors, f"Mount Sinai labs {len(sinai['labs'])}, expected at least 14")
 
     if errors:
         print("FAILED")

@@ -26,6 +26,11 @@ NYC_SOURCES = [
     "weill-cornell-neurosurgery",
     "columbia-neurology",
     "columbia-genetics-development",
+    "icahn-oncological-sciences",
+    "icahn-psychiatry",
+    "icahn-medicine",
+    "columbia-pathology",
+    "weill-cornell-pediatrics",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -61,6 +66,11 @@ NYC_PREFIXES = (
     "weill-cornell-neurosurgery-",
     "columbia-neurology-",
     "columbia-genetics-development-",
+    "icahn-oncological-sciences-",
+    "icahn-psychiatry-",
+    "icahn-medicine-",
+    "columbia-pathology-",
+    "weill-cornell-pediatrics-",
 )
 
 
