@@ -1,0 +1,139 @@
+{
+  "base_commit": "38eee02adb4dc162fe85c5d3516771490211777c",
+  "base_pr": "https://github.com/nikbearbrown/research-jobs/pull/1",
+  "checked_on": "2026-12-29",
+  "changes": [
+    {
+      "id": "msk-research-labs-mengtong-li",
+      "before": {
+        "join_page_url": null,
+        "join_notes": null,
+        "pi_email": null,
+        "accepting_grad_students": null
+      },
+      "set": {
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/mengtong-li/career-opportunities",
+        "join_notes": "Checked 2026-12-29. The lab welcomes graduate students, postdocs, and technicians interested in brain-immune interactions and asks interested people to email lim11@mskcc.org. No posting date or application deadline was shown on this page.",
+        "pi_email": "lim11@mskcc.org",
+        "accepting_grad_students": true
+      },
+      "classification": "general",
+      "evidence_url": "https://www.mskcc.org/research/ski/labs/mengtong-li/career-opportunities",
+      "sha256": "9c2ce18466ca8ed06fce1cfd32a8667a9f3d076a3d9e9bd1daeac33fed33e047",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "msk-research-labs-ming-li",
+      "before": {
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "set": {
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/ming-li/career-opportunities",
+        "join_notes": "Checked 2026-12-29. Page states postdoctoral positions are currently available for candidates with a background in immunology, biochemistry, molecular biology, cell biology, or mouse genetics with interests in immunology. Listed contact: lim@mskcc.org. No posting date or application deadline was shown on this page."
+      },
+      "classification": "stated available, undated",
+      "evidence_url": "https://www.mskcc.org/research/ski/labs/ming-li/career-opportunities",
+      "sha256": "cffb54bc8383db29d9555db30185d13075200dbb87f0a6f018ff8bd335b8ca4c",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "msk-research-labs-yueming-li",
+      "before": {
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "set": {
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/yueming-li/career-opportunities",
+        "join_notes": "Checked 2026-12-29. Page states postdoctoral fellow positions are available to study regulated intramembrane proteolysis, signal transduction, and drug target identification. Applicants should send a CV, a brief description of previous training, selected reprints, and names of three references. Listed contact: liy2@mskcc.org. No posting date or application deadline was shown on this page."
+      },
+      "classification": "stated available, undated",
+      "evidence_url": "https://www.mskcc.org/research/ski/labs/yueming-li/career-opportunities",
+      "sha256": "a6279cd3c213aae142ee0dba084dd2821c248f57d8a9261d9e7d8a526b8ff114",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "msk-research-labs-christopher-lima",
+      "before": {
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "set": {
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/christopher-lima/career-opportunities",
+        "join_notes": "Checked 2026-12-29. The lab says applicants interested in post-translational protein modification or RNA processing are always encouraged to apply for postdoctoral fellow positions. Applicants should send a CV and names and contact information for three references. Listed contact: limac@mskcc.org. No posting date or application deadline was shown on this page."
+      },
+      "classification": "general",
+      "evidence_url": "https://www.mskcc.org/research/ski/labs/christopher-lima/career-opportunities",
+      "sha256": "531169db2ee77682b4deb654768c269a0dca68ddead1babf975250876dfe6516",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "msk-research-labs-minkui-luo",
+      "before": {
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "set": {
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/minkui-luo/career-opportunities",
+        "join_notes": "Checked 2026-12-29. The lab is open year-round to graduate students in the Tri-Institutional area and to undergraduates majoring in chemistry or biology; both should contact Dr. Luo at luom@mskcc.org. Postdoctoral candidates should send a cover letter with expected starting date, CV, and names of three references to the same address. No posting date or application deadline was shown on this page.",
+        "accepting_grad_students": true
+      },
+      "classification": "general",
+      "evidence_url": "https://www.mskcc.org/research/ski/labs/minkui-luo/career-opportunities",
+      "sha256": "7e42aebb41b62e122f6b6b8cdb622533ce6a820854967380b90e8775af5ae0cf",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "msk-research-labs-john-maciejowski",
+      "before": {
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_name": "His lab"
+      },
+      "set": {
+        "join_page_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski/open-positions",
+        "join_notes": "Checked 2026-12-29. The lab takes rotation students, postdoctoral fellows, and research technicians. Details are linked at https://maciejowskilab.org/join.html. PhD students are admitted through their graduate program. Postdoctoral applicants and prospective research technicians should email maciejoj@mskcc.org directly rather than apply through a job posting. No posting date or application deadline was shown on this page.",
+        "lab_name": "The John Maciejowski Lab"
+      },
+      "classification": "general",
+      "evidence_url": "https://www.mskcc.org/research/ski/labs/john-maciejowski/open-positions",
+      "sha256": "7980f04f0135861df93375829ca2a3c30ae073757d54f78ca8d9449b415f67b6",
+      "checked_on": "2026-12-29",
+      "additional_changes": []
+    },
+    {
+      "id": "msk-research-labs-caleb-lareau",
+      "before": {
+        "lab_name": "Our lab"
+      },
+      "set": {
+        "lab_name": "The Caleb Lareau Lab"
+      },
+      "evidence_url": "https://www.mskcc.org/research/ski/labs/caleb-lareau",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "msk-research-labs-irene-orlow",
+      "before": {
+        "lab_name": "View Lab"
+      },
+      "set": {
+        "lab_name": "The Irene Orlow Lab"
+      },
+      "evidence_url": "https://www.mskcc.org/research-areas/labs/irene-orlow",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "msk-research-labs-cristina-antonescu",
+      "before": {
+        "lab_name": "Antonsecu lab"
+      },
+      "set": {
+        "lab_name": "The Cristina Antonescu Lab"
+      },
+      "evidence_url": "https://www.mskcc.org/research-areas/labs/cristina-antonescu",
+      "checked_on": "2026-12-29"
+    }
+  ]
+}
