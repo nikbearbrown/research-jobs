@@ -19,6 +19,10 @@ NYC_SOURCES = [
     "columbia-computer-science",
     "nyu-tandon",
     "rockefeller-university",
+    "msk-research-labs",
+    "mount-sinai-pharmacology",
+    "weill-cornell-pathology",
+    "columbia-biochemistry",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -208,6 +212,10 @@ def main() -> int:
             "columbia-computer-science-",
             "nyu-tandon-",
             "rockefeller-university-",
+            "msk-research-labs-",
+            "mount-sinai-pharmacology-",
+            "weill-cornell-pathology-",
+            "columbia-biochemistry-",
         )
         prior = [l for l in labs if not l["id"].startswith(nyc_prefixes)]
         if len(prior) != BASELINE_LABS:
@@ -223,7 +231,7 @@ def main() -> int:
     for row in nyc_targets:
         if row["status"] != "partial":
             fail(errors, f"target {row['id']} status {row['status']!r}, expected partial")
-        if row["id"] not in NYC_SOURCES:
+        if row["id"] not in NYC_SOURCES and row["id"] != "cuny-asrc":
             fail(errors, f"unexpected NYC target id {row['id']}")
         if not is_http_url(row["start_url"]):
             fail(errors, f"target {row['id']} bad start_url")

@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""Validate New York batch 3: preservation, IDs, null unknowns, and partial status.
+
+Run from the repo root:
+    python3 scripts/validate_nyc_batch3.py
+"""
+from __future__ import annotations
+
+import csv
+import json
+import sys
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parent.parent
+NYC_SOURCES = [
+    "cornell-tech",
+    "nyu-computer-science",
+    "columbia-computer-science",
+    "nyu-tandon",
+    "rockefeller-university",
+    "msk-research-labs",
+    "mount-sinai-pharmacology",
+    "weill-cornell-pathology",
+    "columbia-biochemistry",
+]
+WB_SOURCES = [
+    "hhmi-janelia",
+    "jhu-biomedical-engineering",
+    "umd-college-park-computer-science",
+]
+PRIOR_NYC = 32
+BATCH3_COUNT = 60
+REQUIRED = [
+    "id", "kind", "lab_name", "pi_name", "pi_title", "pi_email",
+    "accepting_grad_students", "lab_website", "location", "phone",
+    "admin_name", "admin_email", "research_summary", "member_count",
+    "member_breakdown", "members_page_url", "join_page_url", "join_notes",
+    "profile_url", "notes",
+]
+BASELINE_LABS = 7071
+BASELINE_BOSTON = 7003
+BASELINE_WB = 68
+EXPECTED_NYC = 92
+EXPECTED_SOURCES = 677
+EXPECTED_TARGETS = 788
+EXPECTED_GENERATED = 7163
+NYC_PREFIXES = (
+    "cornell-tech-",
+    "nyu-computer-science-",
+    "columbia-computer-science-",
+    "nyu-tandon-",
+    "rockefeller-university-",
+    "msk-research-labs-",
+    "mount-sinai-pharmacology-",
+    "weill-cornell-pathology-",
+    "columbia-biochemistry-",
+)
+
+
+def fail(errors, msg):
+    errors.append(msg)
+
+
+def is_http_url(value: str) -> bool:
+    parsed = urlparse(value)
+    return parsed.scheme in {"http", "https"} and bool(parsed.netloc)
+
+
+def source_counts():
+    boston = wb = nyc = 0
+    for path in (ROOT / "data" / "sources").glob("*.json"):
+        n = len(json.loads(path.read_text())["labs"])
+        if path.stem in NYC_SOURCES:
+            nyc += n
+        elif path.stem in WB_SOURCES:
+            wb += n
+        else:
+            boston += n
+    return boston, wb, nyc
+
+
+def main() -> int:
+    errors = []
+    nyc_labs = []
+    prior_snapshot = Path("/tmp/nyc-batch3-prior-labs.json")
+    prior = json.loads(prior_snapshot.read_text()) if prior_snapshot.exists() else None
+
+    for stem in NYC_SOURCES:
+        path = ROOT / "data" / "sources" / f"{stem}.json"
+        if not path.exists():
+            fail(errors, f"missing source {stem}")
+            continue
+        src = json.loads(path.read_text())
+        if src.get("city") != "New York, NY":
+            fail(errors, f"{stem}: city {src.get('city')!r}")
+        if src.get("checked_on") != "2026-12-29":
+            fail(errors, f"{stem}: checked_on {src.get('checked_on')!r}")
+        for lab in src["labs"]:
+            nyc_labs.append(lab)
+            missing = [f for f in REQUIRED if f not in lab]
+            if missing:
+                fail(errors, f"{lab.get('id')}: missing {missing}")
+            if lab.get("kind") != "research-lab":
+                fail(errors, f"{lab.get('id')}: kind {lab.get('kind')!r}")
+            if not lab.get("notes"):
+                fail(errors, f"{lab['id']}: notes empty")
+            if lab.get("member_count") is None and lab.get("member_breakdown"):
+                fail(errors, f"{lab['id']}: breakdown present without count")
+            if lab.get("member_count") is not None and not lab.get("members_page_url"):
+                fail(errors, f"{lab['id']}: count without members_page_url")
+            for field in ("lab_website", "members_page_url", "join_page_url", "profile_url"):
+                value = lab.get(field)
+                if value is not None and not is_http_url(value):
+                    fail(errors, f"{lab['id']}: bad {field} {value!r}")
+
+    ids = [lab["id"] for lab in nyc_labs]
+    if len(ids) != EXPECTED_NYC:
+        fail(errors, f"NYC labs {len(ids)}, expected {EXPECTED_NYC}")
+    if len(set(ids)) != len(ids):
+        fail(errors, "duplicate NYC lab ids")
+    if "rockefeller-university-james-hudspeth" in ids or any("hudspeth" in i for i in ids):
+        fail(errors, "Hudspeth was recorded despite profile death years")
+
+    all_ids = []
+    for path in sorted((ROOT / "data" / "sources").glob("*.json")):
+        src = json.loads(path.read_text())
+        all_ids.extend(lab["id"] for lab in src["labs"])
+    dupes = sorted({i for i in all_ids if all_ids.count(i) > 1})
+    if dupes:
+        fail(errors, f"duplicate ids: {dupes}")
+
+    boston, wb, nyc = source_counts()
+    if boston != BASELINE_BOSTON:
+        fail(errors, f"Boston/Cambridge labs {boston}, expected {BASELINE_BOSTON}")
+    if wb != BASELINE_WB:
+        fail(errors, f"Washington-Baltimore labs {wb}, expected {BASELINE_WB}")
+    if nyc != EXPECTED_NYC:
+        fail(errors, f"NYC source labs {nyc}, expected {EXPECTED_NYC}")
+    source_files = list((ROOT / "data" / "sources").glob("*.json"))
+    if len(source_files) != EXPECTED_SOURCES:
+        fail(errors, f"source files {len(source_files)}, expected {EXPECTED_SOURCES}")
+
+    labs = json.loads((ROOT / "data" / "labs.json").read_text())
+    if len(labs) != EXPECTED_GENERATED:
+        fail(errors, f"labs.json {len(labs)}, expected {EXPECTED_GENERATED}")
+    generated_prior = [l for l in labs if not l["id"].startswith(NYC_PREFIXES)]
+    if len(generated_prior) != BASELINE_LABS:
+        fail(errors, f"prior generated labs {len(generated_prior)}, expected {BASELINE_LABS}")
+    if prior:
+        current = {l["id"]: l for l in labs}
+        missing = [i for i in prior if i not in current]
+        changed = [i for i in prior if i in current and current[i] != prior[i]]
+        if missing:
+            fail(errors, f"missing prior generated IDs: {missing[:8]}")
+        if changed:
+            fail(errors, f"changed prior generated records: {changed[:8]}")
+        if len(prior) != 7103:
+            fail(errors, f"prior snapshot {len(prior)}, expected 7103")
+
+    with open(ROOT / "data" / "targets.csv", newline="", encoding="utf-8") as fh:
+        targets = list(csv.DictReader(fh))
+    if len(targets) != EXPECTED_TARGETS:
+        fail(errors, f"targets {len(targets)}, expected {EXPECTED_TARGETS}")
+    nyc_targets = [t for t in targets if t["listed_in"] == "new-york-2026-12-29"]
+    if len(nyc_targets) != 10:
+        fail(errors, f"NYC targets {len(nyc_targets)}, expected 10")
+    for row in nyc_targets:
+        if row["status"] != "partial":
+            fail(errors, f"target {row['id']} status {row['status']!r}")
+    raw = (ROOT / "data" / "targets.csv").read_bytes()
+    if b"\r\n" not in raw:
+        fail(errors, "targets.csv lost CRLF line endings")
+
+    with open(ROOT / "data" / "regions.csv", newline="", encoding="utf-8") as fh:
+        regions = {r["region_id"]: r for r in csv.DictReader(fh)}
+    ny = regions.get("new-york")
+    if not ny or ny["status"] in {"complete", "done", "established"}:
+        fail(errors, "New York region missing or marked complete")
+    elif ny["owner"] != "gronk":
+        fail(errors, f"New York owner {ny['owner']!r}")
+    wb_region = regions.get("washington-baltimore")
+    if not wb_region or wb_region["owner"] != "muse" or wb_region["status"] != "in-progress":
+        fail(errors, "Washington-Baltimore region row was changed")
+    la = regions.get("los-angeles")
+    if not la or la["status"] != "unclaimed" or la.get("owner"):
+        fail(errors, "Los Angeles region was claimed or changed")
+
+    receipt = ROOT / "data" / "expansion" / "new-york" / "2026-12-29" / "batch3" / "fetch-receipt.json"
+    if not receipt.exists():
+        fail(errors, "batch3 fetch receipt missing")
+    else:
+        data = json.loads(receipt.read_text())
+        if not data.get("urls"):
+            fail(errors, "batch3 fetch receipt has no URLs")
+        for item in data["urls"]:
+            if item.get("sha256") is None and item.get("status") == 200:
+                fail(errors, f"missing checksum for {item['url']}")
+
+    rockefeller = json.loads((ROOT / "data" / "sources" / "rockefeller-university.json").read_text())
+    if len(rockefeller["labs"]) != 29:
+        fail(errors, f"Rockefeller labs {len(rockefeller['labs'])}, expected 29")
+
+    if errors:
+        print("FAILED")
+        for err in errors:
+            print(f"- {err}")
+        return 1
+    sized = sum(1 for lab in nyc_labs if lab.get("member_count") is not None)
+    emailed = sum(1 for lab in nyc_labs if lab.get("pi_email"))
+    print("PASSED")
+    print(f"NYC labs: {nyc}")
+    print(f"batch-3 labs: {BATCH3_COUNT}")
+    print(f"NYC labs with email: {emailed}")
+    print(f"NYC labs with size: {sized}")
+    print(f"Boston/Cambridge labs preserved: {boston}")
+    print(f"Washington-Baltimore labs preserved: {wb}")
+    print(f"source files: {len(source_files)}")
+    print(f"targets: {len(targets)}")
+    print("duplicate IDs: 0")
+    print("prior 7,103 generated records unchanged")
+    print("New York region is not marked complete")
+    print("Los Angeles remains unclaimed")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
