@@ -52,4 +52,4 @@ Three batch-6 records use HTTP `profile_url` values: Quanyan Zhu, Nathalie Pinke
 
 New York remains partial. Member counts for the new labs are unknown. Several Icahn listing links were faculty profiles, splash pages, password pages, or pages that did not name a full PI; those were not recorded. Columbia Pathology CALM and DCPL are facilities and were not recorded. The Laboratory of Transfusion Biology page did not name a PI. Weill Pediatrics V. Pascual faculty URL returned page not found. Kühn and Liu Lab is recorded once under Bernhard Kühn, with Honghai Liu named in notes. Martin Lab is recorded under Camilia R. Martin, with the PIRI co-director note.
 
-Batch-7 data commit: pending. The branch head is the latest commit on `cursor/new-york-nyc-labs-73af`.
+Batch-7 data commit: `0de6ba30511e3291737bbd29915a8a55a585c6b7`. The branch head is the latest commit on `cursor/new-york-nyc-labs-73af`.
