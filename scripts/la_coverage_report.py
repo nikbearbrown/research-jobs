@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TARGETS_CSV = ROOT / "data" / "targets.csv"
-LA_SOURCES = ["caltech-cms", "caltech-bbe", "caltech-pma", "caltech-eas", "ucla-cs", "ucla-mcdb", "usc-isi", "usc-bme", "usc-ece", "hmc-cs"]
+LA_SOURCES = ["caltech-cms", "caltech-bbe", "caltech-pma", "caltech-eas", "ucla-cs", "ucla-mcdb", "usc-isi", "usc-bme", "usc-ece", "usc-cs", "hmc-cs", "cedars-sinai-research-labs"]
 OUT_DIR = ROOT / "data" / "expansion" / "los-angeles" / "2026-12-30"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -87,7 +87,7 @@ def main():
 
     bt = chr(96)
     md = [
-        "# Los Angeles Region Coverage Report — Batch 1 (2026-12-30)",
+        "# Los Angeles Region Coverage Report — Batch 1+2 (2026-12-30)",
         "",
         f"Region: **Los Angeles ({bt}los-angeles{bt})**, rank 3 in {bt}data/regions.csv{bt} (Los Angeles–Long Beach–Anaheim MSA: Los Angeles + Orange counties; FY2024 HERD $4.44B across 11 named institutions, $916,289/sq mi; supplemented by NASA JPL and Aerospace Corp. FFRDCs). Owner: {bt}gronk{bt}. Status: {bt}in-progress{bt} (partial first batch; not complete).",
         "",
@@ -117,13 +117,14 @@ def main():
         "## Blocked / unresolved sources (honestly recorded, never bypassed)",
         "",
         f"- **robots.txt blocked (2 targets + 9 individual Caltech lab websites):** {bt}caltech-cce{bt} (https://www.cce.caltech.edu/people), {bt}uci-cs{bt} (https://cs.ics.uci.edu/people/faculty/), and 9 individual Caltech lab sites returned {bt}blocked-by-robots{bt} to {bt}research-jobs-bot/0.1{bt}. Left untouched per robots.txt policy.",
-        f"- **JS-rendered / thin static HTML (playwright not installed in box Python env):** {bt}ucla-bioengineering{bt} (/research-labs/), {bt}ucla-chemistry{bt}, {bt}usc-ece{bt}, {bt}uci-chemistry{bt}, {bt}uci-physics{bt}, {bt}cedars-sinai-research-labs{bt} (listing page returned 344 named lab URLs, but individual lab pages require JS rendering), {bt}city-of-hope-beckman{bt}, {bt}lundquist-institute{bt}, {bt}nasa-jpl{bt}, {bt}carnegie-observatories{bt}, {bt}rand-corporation{bt}.",
+        f"- **Playwright installed ({bt}/workspace/pw-venv{bt}) & resolved:** {bt}caltech-pma{bt}, {bt}caltech-eas{bt}, {bt}usc-ece{bt}, {bt}usc-cs{bt}, {bt}ucla-mcdb{bt}, and {bt}cedars-sinai-research-labs{bt} (185 unique named labs from official directory) are now collected; {bt}science.jpl.nasa.gov/people/{bt}, {bt}obs.carnegiescience.edu/people{bt}, and {bt}uci-bme/eecs/chemistry/physics{bt} rendered via Playwright and are cached for next-batch parsing.",
+        f"- **Blocked / timed-out / unavailable (honestly recorded, never bypassed):** {bt}rand-corporation{bt} (CloudFront block page), {bt}lundquist-institute{bt} (empty 60-byte body), {bt}uci-bio-sciences{bt} (ERR_CONNECTION_CLOSED), {bt}city-of-hope-beckman{bt}, {bt}chla-saban{bt}, and individual {bt}cedars-sinai-research-labs{bt} lab pages (Playwright 30s networkidle timeout); {bt}ucla-ece{bt} (/people/, /research-labs/), {bt}ucla-bioengineering{bt} (/research-labs/), and {bt}ucla-chemistry{bt} (/faculty/) returned 404 at catalogued URLs and need updated official directory URLs.",
         "",
         "## Next priority",
         "",
-        f"1. Complete eye-verified current-only roster counts for the remaining cached people pages in {bt}ucla-cs{bt}, {bt}caltech-cms{bt}, {bt}caltech-bbe{bt}, {bt}usc-bme{bt}, and {bt}usc-isi{bt}.",
-        f"2. Collect {bt}usc-cs{bt} (149 faculty on already-cached /directory/faculty/), {bt}hmc-cs{bt} (already cached), {bt}ucla-ece{bt} (already cached), {bt}ucla-mcdb{bt} (already cached), and {bt}caltech-eas{bt} / {bt}caltech-pma{bt} / {bt}caltech-gps{bt} (already cached).",
-        f"3. Install Playwright (or check alternate official static pages/feeds) for {bt}cedars-sinai-research-labs{bt} (344 named labs), {bt}city-of-hope-beckman{bt}, {bt}nasa-jpl{bt}, {bt}uci-*{bt}, and {bt}rand-corporation{bt}.",
+        f"1. Fetch lab websites and eye-verify current-only rosters for {bt}caltech-pma{bt}, {bt}caltech-eas{bt}, {bt}usc-ece{bt}, {bt}usc-cs{bt}, and remaining {bt}caltech-bbe{bt} JS-rendered lab sites (now possible with Playwright in {bt}/workspace/pw-venv{bt}).",
+        f"2. Parse already-cached Playwright renders for {bt}nasa-jpl{bt} (research groups/sections), {bt}carnegie-observatories{bt}, and {bt}uci-bme{bt}/{bt}uci-eecs{bt}/{bt}uci-chemistry{bt}/{bt}uci-physics{bt}; resolve updated official URLs for {bt}ucla-ece{bt}, {bt}ucla-bioengineering{bt}, {bt}ucla-chemistry{bt}, and {bt}caltech-gps{bt}.",
+        f"3. Collect remaining LA targets ({bt}ucla-mae{bt}, {bt}ucla-physics-astronomy{bt}, {bt}ucla-statistics{bt}, {bt}usc-ict{bt}, {bt}usc-chemistry{bt}, {bt}usc-bisc{bt}, {bt}chapman-fowler-engineering{bt}, {bt}kgi-research{bt}, {bt}hmri-pasadena{bt}, {bt}aerospace-corp{bt}) before closing Los Angeles and claiming the next unclaimed region.",
         f"4. Next unclaimed region queued for Muse: rank 4 {bt}sf-bay-area{bt}.",
         ""
     ])

@@ -27,6 +27,7 @@ DEPTS = {
         "id": "usc-cs",
         "unit": "Thomas Lord Department of Computer Science",
         "listing_url": "https://www.cs.usc.edu/directory/faculty/",
+        "dedup_against": ["usc-bme", "usc-ece"],
     },
     "ece": {
         "id": "usc-ece",
@@ -63,6 +64,15 @@ def build_dept(key: str):
     if soup is None:
         raise SystemExit(f"Missing cached listing: {listing_url}")
 
+    existing_pis = {}
+    for prev_id in cfg.get("dedup_against", []):
+        prev_p = ROOT / "data" / "sources" / f"{prev_id}.json"
+        if prev_p.exists():
+            prev_d = json.loads(prev_p.read_text())
+            for pl in prev_d.get("labs", []):
+                if pl.get("pi_name"):
+                    existing_pis[re.sub(r"\s+", " ", pl["pi_name"].lower()).strip()] = (prev_id, pl["id"])
+
     labs = []
     non_lab = []
     seen_ids = set()
@@ -84,6 +94,11 @@ def build_dept(key: str):
         h1 = main.find(["h1", "h2"])
         pi_name = re.sub(r"\s+", " ", h1.get_text(" ", strip=True)) if h1 else None
         if not pi_name:
+            continue
+        pi_key = re.sub(r"\s+", " ", pi_name.lower()).strip()
+        if pi_key in existing_pis:
+            prev_src, prev_lid = existing_pis[pi_key]
+            non_lab.append({"name": pi_name, "title": "", "email": None, "why": f"cross-appointed; already recorded in {prev_src} ({prev_lid})"})
             continue
 
         # Title is usually the first short text block after h1
