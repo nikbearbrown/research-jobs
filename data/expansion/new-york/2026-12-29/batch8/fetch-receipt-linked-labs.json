@@ -1,0 +1,175 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-30T00:49:55.169504+00:00",
+  "note": "Profile, lab-directory, and people-page fetches for NYU chemistry and physics, Columbia CS labs, Hunter, CSI, and remaining Tandon pages. Concise excerpts only.",
+  "urls": [
+    {
+      "url": "http://www.karasiklab.org/",
+      "status": "playwright-error: Page.goto: net::ERR_EMPTY_RESPONSE at http://www.karasiklab.org/\nCall log:\n  - navigating to \"http://www.karasiklab.org/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_EMPTY_RESPONSE at http://www.karasiklab.org/\nCall log:\n  - navigating to \"http://www.karasiklab.org/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.csi.cuny.edu/academics-and-research/departments-programs/psychology/gender-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "81a19f1dbf887647ee326c2e0f5fb3531faa448afd35698766345d4bcf2f258d",
+      "excerpt": "The Gender Lab | Psychology | College of Staten Island Website | Skip to main content | Search | Admissions & Aid | Admissions & Aid | See all | Find Your Fit | Explore CSI | Visit CSI | Paying for College | Financial Aid | Request Information"
+    },
+    {
+      "url": "https://csichildlab.wixsite.com/csichildlab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3176339a56c3f69e28785039bdf5d75075d4626bd559a96741ac52f6b8462956",
+      "excerpt": "Home | Csichildlab | top of page | This website was built on Wix. Create yours today. | Get Started | Lab:718-982-3770 | childlab | @csi.cuny.edu | Log In | COLLEGE OF STATEN ISLAND | CHILD DEVELOPMENT LAB | Home | Publications"
+    },
+    {
+      "url": "http://www.csibabylab.com/index.php",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e961e9ab83cf031ee97e37756962b2c5760d4f3eef9ce2def9caf34b6b8b9ffd",
+      "excerpt": "CSI Baby Lab | Home | Research | People | Publications | For Parents | For Students | Find Us | Our research at the College of Staten Island Cognitive Development Lab focuses on how young children learn about the world around them. We ask questions like “How do kids learn to recognize emotions?” and “How do kids remember new faces?”  Click | here | to learn more. | We are actively recruiting famil"
+    },
+    {
+      "url": "https://www.rayb.info/ariselab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "43207b2f9d7b0f36384ba2e43ae8c21aae76c12c3208f666f5d522e2bc4b4000",
+      "excerpt": "Home | ARiSE Lab | top of page | Baishakhi Ray | Teaching | PLT4115_Spring2023 | PLT4115_Fall2023 | PLT4115_Fall2024 | PLT4115_Fall2020 | PLT4115_Fall2021 | COMSE6998_Spring2021 | PLT4115 | PLT4115_FAQ"
+    },
+    {
+      "url": "https://saiqianzhang.com/Lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0e7f51fe5f691bddebba5f426ea0001dbc4853163690a70756b05aa62c978247",
+      "excerpt": "Lab | Home | Publications | SAI LAB | Course | Contacts | System and ai (sai) lab |  | Introduction | The | Systems and Artificial Intelligence (SAI) Lab | builds efficient AI systems and architectures for next-generation computing platforms. We focus on hardware/software co-design, AI acceleration, model optimization, and spatial computing, with the goal of enabling scalable, efficient, and huma"
+    },
+    {
+      "url": "https://pratyushasharma.github.io/lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "198bcacebf277fc62fda42a96c386fb1f357bd5dc52604dd7b38f8b10af4e88d",
+      "excerpt": "Lab | Pratyusha Sharma | LAB | TEACHING | RESEARCH | HOME | PhD Students | Hanqi Xiao | PhD Student | Vaggelis | Dorovatas | PhD Student | Roman Garipov"
+    },
+    {
+      "url": "https://cecilialeiqi.github.io/group.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dbc64ffdd4fa219af45c3badaa53d93539a545c2a744cf58790293ae6d78fb51",
+      "excerpt": "Group | Home | Main | Bio and CV | Contact | Group | DS-GA3001 | Research | Publication List | Github | Google Scholar | Group"
+    },
+    {
+      "url": "https://cims.nyu.edu/~andrewgw/group",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "59ae297f226b34ff6b2611271b5231d313a1a704a3048f7bf07e94eb35a00748",
+      "excerpt": "Andrew Gordon Wilson | Andrew | Gordon Wilson | CV | Bio | Papers | Talks | Group | Join | Teaching | Code | Group"
+    },
+    {
+      "url": "http://cims.nyu.edu/~bruna/group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "74f64d71cea2c22b7b9e023155abf41340782cce1ba2449433d9ef593597c920",
+      "excerpt": "Group :: Joan Bruna | Joan Bruna | menu | Bio | Book | CV | Group | Prospective Students | Publications | Talks | Teaching | Bio"
+    },
+    {
+      "url": "https://cims.nyu.edu/~kempe/group.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a84bcce6642b934ae600623ca4edd3e17399d452a05b798ab36ebd3d78ea3723",
+      "excerpt": "Group | Julia Kempe | Group | Home | Blog | Talks | Teaching | Current | PhDs | Jin Schofield | (2026 - , NYU Courant CS) | Niket Patel | (2025 - , NYU CDS)"
+    },
+    {
+      "url": "http://www.cs.nyu.edu/~mohri/group.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cb899696fbd6c63df480b7d9baba2dcd4994a9475d13f6fcdbab5a30bff36b1a",
+      "excerpt": "Mehryar Mohri - Research Group | Research Group@Courant | Anqi Mao | , Ph.D. student. | Yutao Zhong | , Ph.D. student. | Former Members | Cyril Allauzen | , Senior Research Scientist, Research Scientist at Google. | David Alvarez | , M.S., Ph.D. student at MIT, Postdoctoral Researcher, Microsoft. | Borja de Balle Pigem"
+    },
+    {
+      "url": "http://yann.lecun.com/ex/group/index.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "444c85346515e0d9c763fd9e0ea912aecdb16e25cc480e40ae1aec9cb540fc8c",
+      "excerpt": "Image Processing Research Department | Back to Yann's Page | Image Processing Research Dept | at AT&T Labs Research | From early 1996 to early 2002 I was head of the Image Processing Research Department | at | AT&T Labs-Research | . Despite my group's | name, much of our work and background was in machine learning, pattern recognition, | and computer vision as much as in image processing. | Member"
+    },
+    {
+      "url": "https://hhexiy.ai/group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9575a379903c0deb867f152882183a8201a47b02b83e64f9d589c5bdf0880558",
+      "excerpt": "Group - He He | He He | Publications | Group | Teaching | Awards | He He 何河 | Associate Professor at NYU | Follow | 605, 60 5th Ave | Email | Twitter"
+    },
+    {
+      "url": "http://engineering.nyu.edu/microbioengineering/group.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "74bf480c6d0ac4e63c853d3f4cfc6ccd850799ba15b4070473fbb855d67c62e7",
+      "excerpt": "Applied Micro-bioengineering Laboratory | Home | Group | Research | Publication | Teaching | AHA REU Fellowship | Opening | Funding | Contact | Biomechanics, Biosystems, and Bioengineering | Many exciting topics exist at the interface between biomedical science and micro/nanotechnology. Our research aims to develop and apply innovative micro/nanoscale technologies and integrated biosystems targeti"
+    },
+    {
+      "url": "https://kyunghyuncho.me/research-group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f0db44c0b449d7304e3c9a1d1c155a5bc801a8ffcbbd42a8581c0e14f27eec04",
+      "excerpt": "Research Group – Kyunghyun Cho | Skip to content | Kyunghyun Cho | Research Group | At NYU, I co-lead the | Computational Intelligence, Learning, Vision and Robotics (CILVR) | . I co-lead Machine Learning for Language (ML²) with He He, Tal Linzen, Eunsol Choi and Greg Durrett, and was a part of the B-Team led by | Krzysztof Geras | at NYU Radiology (Krzysztof left to start his own company in 2025)"
+    },
+    {
+      "url": "https://codec-lab.github.io/people",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f8ef39ac441db5da18fee182d4d671362717789aa30eae64173b4ed19c75b387",
+      "excerpt": "Page not found · GitHub Pages | 404 | File not found | The site configured at this address does not | contain the requested file. | If this is your site, make sure that the filename case matches the URL | as well as any file permissions. | For root URLs (like | http://example.com/ | ) you must provide an | index.html | file."
+    },
+    {
+      "url": "https://agenticlearning.ai/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "12016194f81294914717ed93f29e6b65dc487ed43e7476066df42b780aec060f",
+      "excerpt": "Agentic Learning AI Lab | search | home | research | people | contact | donate | system | People | Current Members | Mengye Ren | Assistant Professor"
+    },
+    {
+      "url": "https://wp.nyu.edu/detail/people/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "733f409dc6220417cd6bac1fdb7acde4bbd45a578cff69ad10e63e6d8cbe4d0d",
+      "excerpt": "People – DeTaIL Lab @ NYU | Skip to content | DeTaIL Lab @ NYU | Digital Trust and Information Law Lab | Menu | Home | People | Blog | People | Sunoo Park | Assistant Professor at the | NYU Courant School"
+    },
+    {
+      "url": "https://www.biomath.nyu.edu/?q=group-members",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ffbde1cf8cf484cbce8d06f1eaaba5dbfed120c6f093810df6bdf5f240f17a1b",
+      "excerpt": "Page not found | Schlick Group at NYU | Jump to navigation | Page not found | The requested page \"/?q=group-members\" could not be found."
+    },
+    {
+      "url": "https://steinhardt.nyu.edu/MARL",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b31b88bcedd1846c206dc0844c0a037f0727eb86e9d4197b0360b11c0d263d84",
+      "excerpt": "Music and Audio Research Laboratory | NYU Steinhardt | Skip to main content | Search | Open Main Menu | Close Main Menu | Search NYU Steinhardt | Search | Close Search | Music and Audio Research Laboratory | Home | Research | Toggle submenu for Research"
+    }
+  ]
+}

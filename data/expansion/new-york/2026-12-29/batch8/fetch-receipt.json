@@ -1,0 +1,1015 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-29T23:43:03.502823+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. wp.nyu.edu Crawl-delay 30 honored.",
+  "urls": [
+    {
+      "url": "https://cs.nyu.edu/dynamic/research/areas/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4579dcef0fa8f36571f7feaf1f5cccacbb641e33e0d062e1e4d4e79543b5a32a",
+      "excerpt": "NYU Computer Science Department | Research Areas | Computational Biology and Health | Computational Biology and Health uses mathematical, statistical, and machine learning techniques to solve problems arising in biological and biomedical research. Some of the focus areas include medical imaging, electronic health records, structural biology, and molecular biology.  Our research groups collaborate "
+    },
+    {
+      "url": "https://cs.nyu.edu/cryptosec",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7fc0faa9a210fc9042ae8f204857f07a0499e9c89c29c1e8666e1cc698236228",
+      "excerpt": "NYU Courant Crypto & Sec Group | NYU Crypto & Sec Group | Papers | Seminars | NYU Crypto & Sec Group | Here in the Crypto and Security Group at | NYU Courant | , we research all aspects of cryptography and security, from fundamental theory, definitions and security proofs, to novel cryptographic applications and protocol design. | For a sense of what we're working on, the latest papers posted by r"
+    },
+    {
+      "url": "https://cs.nyu.edu/cryptosec/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7fc0faa9a210fc9042ae8f204857f07a0499e9c89c29c1e8666e1cc698236228",
+      "excerpt": "NYU Courant Crypto & Sec Group | NYU Crypto & Sec Group | Papers | Seminars | NYU Crypto & Sec Group | Here in the Crypto and Security Group at | NYU Courant | , we research all aspects of cryptography and security, from fundamental theory, definitions and security proofs, to novel cryptographic applications and protocol design. | For a sense of what we're working on, the latest papers posted by r"
+    },
+    {
+      "url": "https://www.cs.nyu.edu/acsys/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d72736a6ca35131b115d93e5056385141b3a7ac51af936c6799c2dc60dcc53bd",
+      "excerpt": "Analysis of Computer Systems Group - New York University | Home | Research | Alumni | About | The Analysis of Computer Systems (ACSys) group works in formal methods, programming languages, and verification. The aim of ACSys is to study, understand, and advance the techniques of formal methods and logic to develop frameworks for proving correctness of software. | The long-term goal of ACSys is to i"
+    },
+    {
+      "url": "https://cs.nyu.edu/acsys/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d72736a6ca35131b115d93e5056385141b3a7ac51af936c6799c2dc60dcc53bd",
+      "excerpt": "Analysis of Computer Systems Group - New York University | Home | Research | Alumni | About | The Analysis of Computer Systems (ACSys) group works in formal methods, programming languages, and verification. The aim of ACSys is to study, understand, and advance the techniques of formal methods and logic to develop frameworks for proving correctness of software. | The long-term goal of ACSys is to i"
+    },
+    {
+      "url": "https://cs.nyu.edu/theory-group/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1de93e082503f5be9b80cf9bf3acaa3d2ed792bbc6804c2bffede27d7d5b50b6",
+      "excerpt": "Theoretical Computer Science at NYU | Theoretical Computer Science at NYU | Home | Seminars + Events | Current Courses | Join Us | We are the Theoretical Computer Science Group at New York University. Researchers in our group are interested in applying mathematical tools to a variety of disciplines in computer science, from security, to systems, to computational geometry, and beyond. Visit our ind"
+    },
+    {
+      "url": "https://wp.nyu.edu/cilvr/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7592f358a26937cf950949536dd31823c148d92f0fd132dafa750fd1c19e5107",
+      "excerpt": "CILVR at NYU | Skip to main content | CILVR at NYU | CILVR Home | About CILVR | People | Publications | Teaching | Sponsors | Carbon Neutral Lab | Seminar | Events"
+    },
+    {
+      "url": "https://wp.nyu.edu/ml2/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1f7f5c185549d5d66887ad24b5e90d294a4853dec4e35abdf2093a89b94e57a0",
+      "excerpt": "ML² – Machine Learning for Language at NYU | Skip to content | ML² | Machine Learning for Language at NYU | Menu | The Lab | People | Sam Bowman | Co-PI (on leave) | CDS, Linguistics & CS | Kyunghyun Cho | Co-PI"
+    },
+    {
+      "url": "https://cs.nyu.edu/home/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b054976af6711c89f4586f08a9d71d62a5fd5e5ab2839a3d4838c05f626e7c8b",
+      "excerpt": "Research Overview | NYU Computer Science | Skip to main content | NYU | | | COURANT | Computer Science | Toggle navigation | About | News & Events | Directions | Contacts | Research"
+    },
+    {
+      "url": "https://cims.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6bc590e8500bfe324a5d02a9d1b467709b6256ddaec7a3867fba8b7a32c5ed37",
+      "excerpt": "NYU Courant Institute School of Mathematics, Computing, and Data Science | Skip to main content | About | About | × | Overview & Mission | History of Courant | Our Departments | Computer Science | Data Science | Mathematics | Leadership"
+    },
+    {
+      "url": "https://math.nyu.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "df7bdf2d12ec9ef52bc5e86ab822ffd0c0c17667a7f7305c04084ede2a899e46",
+      "excerpt": "Home | Department of Mathematics | NYU Courant | Skip to main content | Home | About | Welcome | Contact Us | Employment | Directions | People | Faculty | Postdocs | Staff"
+    },
+    {
+      "url": "https://math.nyu.edu/dynamic/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3aaffb9245f67e9fa90b336b1124f8d83c9160db2c65f10002102850fa42aedb",
+      "excerpt": "Research Areas | Department of Mathematics | NYU Courant | Skip to main content | Toggle Menu | Home | About | Welcome | Contact Us | Employment | Directions | People | Faculty | Postdocs"
+    },
+    {
+      "url": "https://physics.nyu.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "6e1aeb3bfe1b5f794ffb2d35605debbf7c67b1c29e4fec7da33400775ab9ae42",
+      "excerpt": "Department of Physics | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://physics.nyu.edu/research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "298f3ef86411256563f0ca2906e5f1e31b02d63cf2db7160a5278f2174179147",
+      "excerpt": "File not found."
+    },
+    {
+      "url": "https://physics.nyu.edu/experimental.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "298f3ef86411256563f0ca2906e5f1e31b02d63cf2db7160a5278f2174179147",
+      "excerpt": "File not found."
+    },
+    {
+      "url": "https://physics.nyu.edu/theoretical.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "298f3ef86411256563f0ca2906e5f1e31b02d63cf2db7160a5278f2174179147",
+      "excerpt": "File not found."
+    },
+    {
+      "url": "https://www.physics.nyu.edu/research",
+      "status": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.physics.nyu.edu/research\nCall log:\n  - navigating to \"https://www.physics.nyu.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.physics.nyu.edu/research\nCall log:\n  - navigating to \"https://www.physics.nyu.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/departments/physics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "d6e70e84f31f4a055de5961451ae6c38b2a79675eaade8707681cb0f54f503d4",
+      "excerpt": "Department of Physics | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/departments/chemistry.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "d5085e86672028e81e5e224e9d66fe8a47805701ed5821e5e543ab564029e1aa",
+      "excerpt": "Department of Chemistry | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/departments/mathematics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ffc5c47b9692ce98454269df8748726e2816cf7f95e65933322d41b6bc0c5bfb",
+      "excerpt": "404 Not Found | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/departments/physics/research/research-groups.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ffc5c47b9692ce98454269df8748726e2816cf7f95e65933322d41b6bc0c5bfb",
+      "excerpt": "404 Not Found | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/departments/chemistry/research/research-groups.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ffc5c47b9692ce98454269df8748726e2816cf7f95e65933322d41b6bc0c5bfb",
+      "excerpt": "404 Not Found | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://cds.nyu.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://cds.nyu.edu/people/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/people/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/people/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://cds.nyu.edu/research-groups/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research-groups/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research-groups/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://engineering.nyu.edu/research/labs-and-groups",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b0b22a26d20c383ad5664de1132b44bd27bf910514f3423f7e9a16ed293b367e",
+      "excerpt": "Research Labs and Groups | NYU Tandon School of Engineering | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/people/faculty/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d766ea9d1737e875c7d181e66eaf1e2bb38ff6832519cd182ef875640038714b",
+      "excerpt": "Faculty by Name | Department of Computer Science, Columbia University | Faculty by Name – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/research/labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6cc45c9926df8f0e97c657ce2af944c0df2764796d081de1bcfd5fbaa1d9f9f",
+      "excerpt": "Labs | Department of Computer Science, Columbia University | Labs – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/wan-lab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "419d55b753c549467d69844cadc8117f56eceb36352ed783c85193fa663a4a11",
+      "excerpt": "Wan Lab | Department of Computer Science, Columbia University | Wan Lab – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | × | search | Toggle navigation | About | About the Department | Department Lectures | Events"
+    },
+    {
+      "url": "https://www.engineering.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.engineering.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.engineering.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.engineering.columbia.edu/faculty-research/research-labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.engineering.columbia.edu/faculty-research/research-labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.engineering.columbia.edu/faculty-research/research-labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.bme.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ee.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ee.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ee.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.me.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.me.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.me.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.cheme.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cheme.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cheme.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.civil.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.civil.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.civil.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.apam.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.apam.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.apam.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ieor.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ieor.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ieor.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.cs.columbia.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f881992f7669609c91a72cbe04dc821d687a89a8caa03fd39f33b2ee42960992",
+      "excerpt": "Department of Computer Science, Columbia University | Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://physics.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://physics.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://physics.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://physics.columbia.edu/content/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://physics.columbia.edu/content/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://physics.columbia.edu/content/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://physics.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://physics.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://physics.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.physics.columbia.edu/content/research-groups",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.physics.columbia.edu/content/research-groups\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.physics.columbia.edu/content/research-groups\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.chem.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.chem.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.chem.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.chem.columbia.edu/content/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "b29520f726a16a4f50b27e210ce913382b1a440c11f6db73920df62a39e97a6f",
+      "excerpt": "Just a moment... | www.chem.columbia.edu | Performing security verification | This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. | Verification successful. Waiting for www.chem.columbia.edu to respond | Ray ID: | a71cbae9d9cf2578 | Performance and Security by | Cloudflare | Privacy | --- other links found on "
+    },
+    {
+      "url": "https://www.math.columbia.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0f859e66a09f1e8455344ae3529ccc135b6639144377edf2ba8a934f7f270e69",
+      "excerpt": "Department of Mathematics at Columbia University - Welcome | Columbia Home | Search | Information | Visiting the Mathematics Department | Available Faculty Positions | Announcements | Reimbursement Guidelines | Mathematics Library | Computer FAQ | Cantor Lounge | Help Rooms"
+    },
+    {
+      "url": "https://www.math.columbia.edu/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9b7869b91daebe5d5170c6a98ef717342ab3c1f3791057dd856d97e79a25c42f",
+      "excerpt": "Department of Mathematics at Columbia University - | Columbia Home | Search | Information | Visiting the Mathematics Department | Available Faculty Positions | Announcements | Reimbursement Guidelines | Mathematics Library | Computer FAQ | Cantor Lounge | Help Rooms"
+    },
+    {
+      "url": "https://www.stat.columbia.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.stat.columbia.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.stat.columbia.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.stat.columbia.edu/research/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.stat.columbia.edu/research/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.stat.columbia.edu/research/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://datascience.columbia.edu/research/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://datascience.columbia.edu/research/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://datascience.columbia.edu/research/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.columbia.edu/content/research-centers",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbia.edu/content/research-centers\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.columbia.edu/content/research-centers\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ccny.cuny.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ccny.cuny.edu/engineering",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/engineering\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/engineering\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ccny.cuny.edu/engineering/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/engineering/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/engineering/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ccny.cuny.edu/cs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "d52abd9a9c7254bac0745b92fcb6487b3ecad23b4a253618429a2b6023882ddb",
+      "excerpt": "Just a moment... | www.ccny.cuny.edu | Performing security verification | This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. | Verification successful. Waiting for www.ccny.cuny.edu to respond | Why is this verification taking longer? | This verification can take longer due to an older computer or a slow inte"
+    },
+    {
+      "url": "https://www.ccny.cuny.edu/physics",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/physics\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/physics\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/csci",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1f2f0bf74fee233827e511c451303c5905a803ac668cc666d3146d7ac712afec",
+      "excerpt": "Department of Computer Science | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/physics",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3e1379d4401eceefc36ec94d28adde5e3bc3c67d110ff8ac1da4b9302f00a7c2",
+      "excerpt": "Physics and Astronomy | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.brooklyn.cuny.edu/web/academics/schools/naturalsciences/undergraduate/computerscience.php",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "88c9d285fbd6671b817ba68e8295584e2824517e54e6b29f0f07eb0011344de1",
+      "excerpt": "File Not Found | The page you’re looking for no longer exists or may have been moved. | To find the most up-to-date information, please use the appropriate link below: | Visitors: | Visit | https://www.brooklyn.edu | and use the search feature to locate the correct page. | Current Students: | Visit | https://students.brooklyn.edu/ | and use the search tool to find student-specific resources. | Fac"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/research/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "69d3f275a59dc4b160f0a308555c3e1954352daec30f0199059152b7f9a01cc4",
+      "excerpt": "Page not found | Academics Root | Skip to Content | </div> | Tech Support | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace"
+    },
+    {
+      "url": "https://www.lehman.edu/research/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f818ac2d216d0dfdf67420183c684e8616bd47914ae22926878588057bcab77e",
+      "excerpt": "ORACLE | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    },
+    {
+      "url": "https://www.csi.cuny.edu/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "2ce2e10d371f529d98abc1fd24a39f6d0cea5d53cb8339d9e77167616c8340ab",
+      "excerpt": "404 | | College of Staten Island Website | Skip to main content | Search | Admissions & Aid | Admissions & Aid | See all | Find Your Fit | Explore CSI | Visit CSI | Paying for College | Financial Aid | Request Information"
+    },
+    {
+      "url": "https://asrc.gc.cuny.edu/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://asrc.gc.cuny.edu/people/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/people/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/people/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://asrc.gc.cuny.edu/research-initiatives/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/research-initiatives/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/research-initiatives/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.gc.cuny.edu/computer-science",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "60f2176605f4a525a9586dd177a4c370cbc112cb6bb314f25a10f9fda8fd085c",
+      "excerpt": "Attention Required! | Cloudflare | Please enable cookies. | Sorry, you have been blocked | You are unable to access | gc.cuny.edu | Why have I been blocked? | This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phr"
+    },
+    {
+      "url": "https://www.gc.cuny.edu/physics",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ca09cbae95de04a3ab531275e1628621ec625080b2c5628e9f2beb2a9c772a8b",
+      "excerpt": "Attention Required! | Cloudflare | Please enable cookies. | Sorry, you have been blocked | You are unable to access | gc.cuny.edu | Why have I been blocked? | This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phr"
+    },
+    {
+      "url": "https://www.cuny.edu/research/",
+      "status": "blocked-by-robots",
+      "method": null,
+      "error": "blocked-by-robots",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.baruch.cuny.edu/research/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "04bae87c9362c19777c4826d572c82e190cd8e6da5fb25cd23b212a32e970b72",
+      "excerpt": "Page Not Found - Baruch College | Skip to content | Calendar | Directory | Library | President's Office | News Center | Technology | Donate | Baruch college | City University of New York | Menu"
+    },
+    {
+      "url": "https://www.citytech.cuny.edu/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "635af8f6011451a8dfccaa5f432cdc31fc07a63f2f4cbe028d3ac8f8772699a8",
+      "excerpt": "Research - City Tech | Skip navigation | × | {{active_alert.title}} | {{active_alert.message}} | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | × | {{active_alert.title}} | {{active_alert.message}} | More Info | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | ×"
+    },
+    {
+      "url": "https://tech.cornell.edu/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "edd153605a047617f8c0a857ab3c42be48d0a418ed12745586a46d52dca0a9f2",
+      "excerpt": "Cornell Tech - Research | Skip to Main Content | Academics | Master's Programs | Overview | Jacobs Technion-Cornell Dual MS Degrees – Connective Media Concentration | Jacobs Technion-Cornell Dual MS Degrees – Health Tech Concentration | Jacobs Technion-Cornell Dual MS Degrees – Urban Tech Concentration | Johnson Cornell Tech MBA | Johnson Cornell Tech MBA Future Tech Leaders Program | Master of En"
+    },
+    {
+      "url": "https://tech.cornell.edu/people/faculty/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a8ccd6a24b284c34cce713e8cb81ff5eac19f9377dad436b11b417158449d011",
+      "excerpt": "Cornell Tech - Faculty | Skip to Main Content | Academics | Master's Programs | Overview | Jacobs Technion-Cornell Dual MS Degrees – Connective Media Concentration | Jacobs Technion-Cornell Dual MS Degrees – Health Tech Concentration | Jacobs Technion-Cornell Dual MS Degrees – Urban Tech Concentration | Johnson Cornell Tech MBA | Johnson Cornell Tech MBA Future Tech Leaders Program | Master of Eng"
+    },
+    {
+      "url": "https://sites.google.com/nyu.edu/zamlab/home?authuser=0",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ca431d9f16381f9596ac89490b56f055ecfbcc9de87473d29ca7cdab36d0fb7a",
+      "excerpt": "Home | Search this site | Embedded Files | Skip to main content | Skip to navigation | Home | Research | News | Team | Publications | Join us | Contact us"
+    },
+    {
+      "url": "https://wp.nyu.edu/amm_lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bcfff03484dc1de317e28611f5a1cfcffa0eb60ccac6f913ec1b56d993107f67",
+      "excerpt": "AMMLab | Skip to main content | Skip to primary sidebar | AMMLab | AMMLab Home | Research Team | Research | Publications | ART GALLERY | Lab Resources | News | Contact Us"
+    },
+    {
+      "url": "https://wp.nyu.edu/built/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "40e2f89fb5584e9dbf07b1d83d7ece280caac9b912efc66ecba0c77f95b72e5d",
+      "excerpt": "BUILT @ NYU | Behavioral Urban Informatics, Logistics, and Transport Laboratory | Skip to content | BUILT @ NYU | Behavioral Urban Informatics, Logistics, and Transport Laboratory | Menu | About BUILT | People | Principal Investigator | Active Researchers | Visiting Scholars | Past Researchers | Research"
+    },
+    {
+      "url": "http://research.engineering.nyu.edu/~rlevicky/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "aff7010e0b3ff914bff2f8557dd5e9ec2ab066572e00932f110c1de706a9cb26",
+      "excerpt": "Biointerfacial and Diagnostics Lab | Home | Courses | Programs | Contact | We study how biomolecules organize and function at interfaces and how this behavior impacts applications, especially in biodiagnostics. Below are some examples from our work. | Nucleic Acid Diagnostics | Assemblies of nucleic acids on solid supports are integral to technologies that include biosensors, microarrays, and sequ"
+    },
+    {
+      "url": "http://engineering.nyu.edu//bilab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e1fa994dd81ca3c0b08f99aa3b4a8d1bf593d3528d3f4efa3cdf3c6ee26fd435",
+      "excerpt": "biLAB | Building Informatics and Visualization Lab | Toggle navigation | About | Research Team | Projects | Current Projects | Past Projects | Publications | Journals | Book Chapters | Conferences | News"
+    },
+    {
+      "url": "https://c2smart.engineering.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ec26f2cb9c6bdee998eb33609df9f206621472a5e4d6f1aa1d1145836e23b059",
+      "excerpt": "C2SMART - C2SMART Home | Skip to content | C2SMART Home | Connected Cities with Smart Transportation | Home | About Us | Mission | Who We Are | Leadership, Admin, & PIs | Affiliated Faculty & Researchers | Students | Our Research Labs and Affiliated Centers"
+    },
+    {
+      "url": "https://cai2r.net",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "db30a2617ba477d63f3eb37f4fdab4358daa40a4081f155a13958e1578c4a185",
+      "excerpt": "Center for Advanced Imaging Innovation and Research • Center for Advanced Imaging Innovation and Research | Skip to the content | CAI | 2 | R is a part of the | Center for Biomedical Imaging | in the | Department of Radiology | at NYU Langone Health.  For patient care, see | imaging services | . | Search"
+    },
+    {
+      "url": "http://catt.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "75f99c0db557d7d09d76df00bb200a292546f99f0ba93ec97c87600a14ca1dbd",
+      "excerpt": "CATT – Center for Advanced Technology in Communications | Skip to content | News | Seminars | Research | People | Leadership | History | Associates Program | Economic Impact | NYU Tandon's Shivendra Panwar Selected for Prestigious IEEE Distinguished Lectureship | Shivendra Panwar, a professor of electrical and computer engineering and director of NYU Tandon’s Center for Advanced Technology in Tele"
+    },
+    {
+      "url": "https://www.cdr.rfmh.org/research/ginsberg-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "70b6f18627104a775660a94fcfe46a096be79aa9bbf2fe726935880eba1936ee",
+      "excerpt": "Stephen D. Ginsberg, PhD laboratory | Center for Dementia Research | 845-398-5423 | cdrinfo@nki.rfmh.org | Twitter | Administration | Directory | Contact Us | About Us | Research | Seminars | News | Training / Careers"
+    },
+    {
+      "url": "https://healthdatasci.org/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "7f199e24d9419dca48635d71935e057b8411916571d8862673592a28ab670b30",
+      "excerpt": "403 - Forbidden | Access to this page is forbidden."
+    },
+    {
+      "url": "https://airesponsibly.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e721d26e666d06846513e8fcdedaf7c81b63bc31a4a263c97fd236933f2687c1",
+      "excerpt": "Welcome to the Center for Responsible AI at New York University | Toggle navigation | About | (current) | News & Events | News | Events | Press | Newsletters | People | Team | Visitors"
+    },
+    {
+      "url": "https://engineering.nyu.edu/research-innovation/centers/cusp",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8aefdcf8d58847d8538344f7add456144bdd4465e1799ce41dc66b34fda19106",
+      "excerpt": "Center for Urban Science + Progress | NYU Tandon School of | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://www.juanitahidalgo-lab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "54812f710c22247dada86cbd7e39670ba535a52e9e1d4b83290554caa5391dd4",
+      "excerpt": "NYU Hidalgo Lab | 0 | Skip to Content | NYU Hidalgo Lab | Home | Team | Research | Publications | Gallery/News | Contact | Open Menu | Close Menu"
+    },
+    {
+      "url": "http://engineering.nyu.edu/composites/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "88753ef9eaf661fc56d29c89f84f3993db8a8e451e4ea86633fe26084948badc",
+      "excerpt": "Intro | Skip to primary navigation | Skip to main content | Skip to primary sidebar | Composite Materials and Mechanics Laboratory | Innovation in Lightweight Materials | Home | Research | People | Dr. Nikhil Gupta | Dr. Dzung Luong | Dr. Rakesh Behera"
+    },
+    {
+      "url": "https://www.tsirigos.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a8265f58da4bb4059ddef8e215e9eb352dd3336bb97f477411db9acd47c0e960",
+      "excerpt": "Tsirigos lab | Computational Genomics & Precision Medicine | Tsirigos lab | Home | Our Lab | Research | Publications | Collaborators | Funding | Tools | Contact | Tsirigos lab | Advancing cancer research through computational biology and precision medicine"
+    },
+    {
+      "url": "http://crrl.poly.edu/",
+      "status": "playwright-error: Page.goto: net::ERR_EMPTY_RESPONSE at http://crrl.poly.edu/\nCall log:\n  - navigating to \"http://crrl.poly.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_EMPTY_RESPONSE at http://crrl.poly.edu/\nCall log:\n  - navigating to \"http://crrl.poly.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://cuspuo.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "506c66dc9e239847c1c6c493b4bfa0f18defcfc48459116ffe98b8244aeb3c44",
+      "excerpt": "UO - CUSP | CUSP Urban Observatory | Better cities through imaging | About | People | Research | Publications | Support | Contact | Twitter | Github | Email"
+    },
+    {
+      "url": "https://cybersafetyresearch.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "043e8abcec1657913f98e0331f7951f0af7b89db8b8a9077dc647415a3e9d48d",
+      "excerpt": "Cybersafety Research Center | Skip to main content | Close | Research | Policy | Resources | About Us | Cybersafety Research Center | Cybersafety Research Center (formerly Cybersecurity for Democracy) is a multi-university center for problem-driven research and research-driven policy. We conduct cutting-edge computer science research to better understand the distorting effects of algorithms and AI"
+    },
+    {
+      "url": "https://wp.nyu.edu/digitalhealthwork/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e046c90252b9b654625e3ca464cb7b9c892aaddd7defd32a7293936d509ce4ef",
+      "excerpt": "Digital Health Work | Skip to main content | Digital Health Work | About | People | Publications | Digital Health Work | The | Digital Health Work | initiative is an interdisciplinary research program at NYU that brings together technological, organizational and medical innovations toward a healthy and resilient society, and an inclusive healthcare workforce. | As the use of digital health technol"
+    },
+    {
+      "url": "https://ama-website.github.io/research/index.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "588bf81b8fbe11b1b824c9d2d83e3f83ffd66272ab9b774d8ca6c2a06f963885",
+      "excerpt": "Site not found · GitHub Pages | 404 | There isn't a GitHub Pages site here. | If you're trying to publish one, | read the full documentation | to learn how to set up | GitHub Pages | for your repository, organization, or user account. | GitHub Status | — | @githubstatus | --- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) ---"
+    },
+    {
+      "url": "https://fire.engineering.nyu.edu/home/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e3fa4a4e4be1fb4933321554728bfdb3ce5c164a51e1a1b4e150979d4695ebad",
+      "excerpt": "Home | Saving the lives of life savers | FireRescue Magazine: ALIVE training tool is a game changer | New York Times: Fire officials tackle challenges of high-rise blazes | ASME Magazine: Firefighters & scientists combat a lethal threat | Set a fire to stop a fire: Live fire tests by NYU & FDNY, 1975 | Poly teams up with FDNY to fight fire with engineering | Modern Fire Dynamics | Download & Insta"
+    },
+    {
+      "url": "https://www.floodnet.nyc",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "20382d30c7610c8bb601001bcb1d854abcf829521815ab64e5baaf5605fec240",
+      "excerpt": "Home | FloodNet NYC | top of page | FloodNet NYC | Note: Due to the recent snowstorm, FloodNet sensor readings likely reflect the presence of snow. | Home | About | Project Origins | Project Principles | Our Team | Project Partners | Press Coverage | Project Origins"
+    },
+    {
+      "url": "https://engineering.nyu.edu/game-design-future-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3dc2e8260a73e509c60cf27cd863e87a7bdf139b45c3c99d2a1ae8bcda57c284",
+      "excerpt": "NYC Game Design Future Lab | NYU Tandon School of Engineering | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://wp.nyu.edu/hsr/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5fd61d18a77e811f3035e261cae3810fb952f7ed05b4624e903ea3def292ad73",
+      "excerpt": "Geotechnical Impact Engineering Laboratories – NYU Tandon Geotechnical Impact Engineering Laboratories | Skip to primary navigation | Skip to main content | Home | Resources | Ballistic Ranges | PDV | Geotechnical Lab | Drop Weight Apparatus | Transparent Soils | CPT | Simulations"
+    },
+    {
+      "url": "https://engineering.nyu.edu/highspeed/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7956c27023271bd76f95b0b9214adb78c47630fe41d9599374d7ff8cb9a35658",
+      "excerpt": "High Speed Networking Lab | Skip to main content | High Speed Networking Lab | Search form | Search | Menu | Home | Research | Publications | People | Teaching | Contact"
+    },
+    {
+      "url": "https://wp.nyu.edu/idc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "155ad9a4beba6f70df93307a30e1f761c19620cfc1402435804fbeda6ab6ccfa",
+      "excerpt": "Institute of Design & Construction Innovation Hub | Skip to main navigation | Skip to main content | Skip to footer | Institute of Design & Construction Innovation Hub | Menu | Search for: | Home | About Us | People | Membership | News"
+    },
+    {
+      "url": "https://idmnyu.github.io/audiolab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "40717b337d647edc2bd7d3d43771951212d077be820d9fc3243cf89fc962c752",
+      "excerpt": "NYU Integrated Design & Media | audiolab | audiolab | assets for the IDM audio lab (2MTC, room 824) | View On GitHub | This project is maintained by | IDMNYU | NYU Integrated Design & Media | Audio Lab website and studio manual | Information about the IDM Audio Lab (2MTC, Room 824) | Last updated Fall, 2026. | Policies, Accessibility, and Contacts | The Synthesizers"
+    },
+    {
+      "url": "https://wp.nyu.edu/idmxrlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3cbb7254bcb7a6ca44f61935e86b786f13819999967b2515ee212ba4507a29cc",
+      "excerpt": "XR Lab – 👾  🤖  🧠  🥽  🌏  🎧  🎮 | Skip to content | XR Lab | 👾  🤖  🧠  🥽  🌏  🎧  🎮 | Menu | About | Contact Us | Access | Access to the XR Lab | Equipment | Resources | Workshops"
+    },
+    {
+      "url": "https://engineering.nyu.edu/research/centers/institute-engineering-health",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "70ee27ca0c69d4969e9e51cebf4a7946bdc684d927f99cdef9ad9ab16f8589aa",
+      "excerpt": "Institute for Engineering Health | NYU Tandon School of | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://longlab.med.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4c6aeb484d18c9d0c40c7ffd5735f6e514439fcf7c2dae8f87a35331ea1fbf47",
+      "excerpt": "Long Lab | NYU School of Medicine | research | group | publications | jobs | contact | Select Page | Images by | Julia Kuhl | | Website by | Branded Entertainer | |"
+    },
+    {
+      "url": "https://livinginterfaces.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a19fe52db482e1d656c1d30d5d04f4ca1b6d677132e76429c0478180832a725e",
+      "excerpt": "Hénaff Lab | henaff-lab | Projects | Topics | People | What's Happening | Teaching | Hénaff Lab | Projects | Topics | People | What’s Happening"
+    },
+    {
+      "url": "http://mechatronics.engineering.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8c822a5110a89679696117e5c7c8d6e5136011f28fc49badd051481095ee5165",
+      "excerpt": "Mechatronics, Controls, and Robotics Lab | NYU Tandon School of Engineering | toggle navigation | About | Background | Evolution of Mechatronics | Elements of Mechatronics | Rationale | Approaches | Lab | Laboratory Experiment Manual | Experiments | Equipment Manuals"
+    },
+    {
+      "url": "http://sites.nyuad.nyu.edu/mnbe-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5fb987caa39682f5a297184f24f53edeaa40fc2ae89aa9b1c6af8c2df8ab4a84",
+      "excerpt": "MNBE Lab | Micro and Nano Scale Lab | Home page | Research | Biomechanics | Biosensing | Bioinspiration | People | Publications | Facilities | Group Activities | Select Page | Our research aims to understand the concepts and mechanisms of complex bioscience challenges lying at the interface of biology, physics and engineering. We use advanced research techniques and technologies, ranging from micr"
+    },
+    {
+      "url": "http://www.mp3l.org/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "520b775c4fe3b4b437dc2b48c52a4574c0559e5163e127eef4cad33af7219af7",
+      "excerpt": "MP3L Home | <body> | <p>This page uses frames, but your browser doesn't support them.</p>"
+    },
+    {
+      "url": "https://wp.nyu.edu/sonyc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "39db23894114499d4d7c7c19248d7e9ab8fbade76ac20e1e15a64844cb4070e6",
+      "excerpt": "SONYC – Sounds of New York City | Skip to content | SONYC | Sounds of New York City | Menu | Home | News | Publications | People | Resources | Events | In the press"
+    },
+    {
+      "url": "https://nanobiox.nyu.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "7f199e24d9419dca48635d71935e057b8411916571d8862673592a28ab670b30",
+      "excerpt": "403 - Forbidden | Access to this page is forbidden."
+    },
+    {
+      "url": "https://engineering.nyu.edu/research/nanofab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "be8a2f2f82f05784f16859a3f295f019f626ddf117d002755d55d98eda49cd76",
+      "excerpt": "Nanofabrication Cleanroom | NYU Tandon School of Engineering | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://neural-circuits-and-algorithms.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "79329448d45c79cf2a4b6ba72bdf2a5334893f61cde5ff882ded61e8c009dbf0",
+      "excerpt": "Neural Circuits and Algorithms | CHKLOVSKII LAB | Toggle navigation | Blog | Careers | People | Publications | Neural Circuits and Algorithms | Flatiron Institute | , | Center for Computational Neuroscience | Our goal is to understand how the brain analyzes large and complex datasets streamed by sensory organs in order to aid efforts at building artificial neural systems and treating mental illnes"
+    },
+    {
+      "url": "https://www.nivs-lab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "76810a667c3c0d09dcb20d91a892674bc55f094ae3914c9d3e3eb08665399104",
+      "excerpt": "Research | NeuroImaging and Visual Science Laboratory | United States | top of page | NeuroImaging and Visual Science Laboratory | Spencer Center for Vision Research, Byers Eye Institute, Department of Ophthalmology, Stanford Medicine | Home | Research | Team | News | Publications | Volunteer | Job Openings | Gallery"
+    },
+    {
+      "url": "https://www.neuroinformaticslab.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b7e325295df1e5a43e55f666cc44d4b6140c4cf6e4c4edf2ea20960232c8ba82",
+      "excerpt": "Neuroinformatics lab | Skip to content | Menu | Main | Team | Publications | Funding | Job Openings | Neuroinformatics | CS-GY 9223 | Computer Vision | CS-GY 6643"
+    },
+    {
+      "url": "http://ability.nyu.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "77e1a126e39165ac777bf33391167a50f251a1d39a5ea0e48abc89a60bb4ab12",
+      "excerpt": "NYU Ability Project | Skip to content | NYU Ability Project | Menu | Education | Affiliated Programs | Classes | Vertically Integrated Projects | Our Work | Events | Press | Publications"
+    },
+    {
+      "url": "http://cyber.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a11e354c6bbe81e9d7257568220ad6958209c2dceed3d559787a599f6f7098eb",
+      "excerpt": "Home - NYU Center for Cyber Security | Our Team | Center for Cybersecurity | Research | Publications | Labs and Groups | Whitepapers & Reports | Impact | Academics | Degree Programs | Master of Science in Cybersecurity Risk and Strategy | Master of Science in Cybersecurity"
+    },
+    {
+      "url": "https://robotics.engineering.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3a7f09c40e9d119ae9711000b196c4a340772eae8a7507b06b23a9c6da96c5af",
+      "excerpt": "CREO | Search | About | News | Events | People | Research Groups | We are hiring! 🚀 | Share your expertise and explore exciting new Robotics & Embodied AI research together! | Join Us | 👋 Welcome to NYU CREO! | Take a look at what we're working on..."
+    },
+    {
+      "url": "https://quantuminstitute.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7d31e763f85ea7226bcfa447f9d1cfb885806ecf10626a9999a068043d786889",
+      "excerpt": "NYU Quantum | Quantum science and technology at NYU | Skip to main content | Learn more about the Office of Global Science and Technology | The Office of Global Science and Technology unites researchers across disciplines and global campuses to advance their fields, partnerships and impact. | Visit OGST | Science & Tech Opportunities | Materials & Technologies | Physics · Chemistry · Engineering |"
+    },
+    {
+      "url": "https://nyu-wireless.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8f098c1abb0489b8516c4f6435e19efb18fe528c2a38f12b877c56a7a49dd9fa",
+      "excerpt": "NYU WIRELESS | NYU Tandon | NYU Tandon | Home | Research | People | News | Publications & Software | Events | Join NYU WIRELESS | NYU Tandon School of Engineering | NYU WIRELESS | Next-generation wireless research, in partnership with industry"
+    },
+    {
+      "url": "https://www.osiris.cyber.nyu.edu/",
+      "status": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.osiris.cyber.nyu.edu/\nCall log:\n  - navigating to \"https://www.osiris.cyber.nyu.edu/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.osiris.cyber.nyu.edu/\nCall log:\n  - navigating to \"https://www.osiris.cyber.nyu.edu/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "http://engineering.nyu.edu/power/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a807f3035f36ed13b6ce843a62d52d82a861f67bc37f565c90743c5f2d25eaf6",
+      "excerpt": "Power Lab | Skip to main content | Power Lab | Search form | Search | Menu | People | Publications | Courses | Gallery | Contact Us | Wireless Power Transfer"
+    },
+    {
+      "url": "https://ken1kameigroup.org",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "df900aca8f3470ad6ecb98ac88aa5e7136367b6d41771ff0c1c1a3d4398359b2",
+      "excerpt": "Kamei Group at NYUAD | Toggle Navigation | Research | Body on a Chip | Artificial regulatory cell environments | Nano engineering for regenerative medicine | Gas biology | Saving endangered animals | Nano drug delivery | Members | Achievements | Publications"
+    },
+    {
+      "url": "https://med.nyu.edu/faculty/johnross-rizzo",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0352a7f7b52df42a98df029829b94d5d5d42ae141f537a80a8f57607f055e794",
+      "excerpt": "JohnRoss Rizzo | We use cookies and similar tools to give you the best website experience. By using our site, you accept our | websites privacy policy | . | . Opens in a new tab | Close | Skip to Main Content | Patient Care | NYU Grossman School of Medicine | NYU Grossman School of Medicine | NYU Grossman Long Island School of Medicine | Apply"
+    },
+    {
+      "url": "https://nyulangone.org/locations/smilow-comprehensive-prostate-cancer-center",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "41bde0c9d2082e814b1accc5be11b6f6a6d4d8ef7176daf9d2801b2536d8ea99",
+      "excerpt": "Smilow Comprehensive Prostate Cancer Center | NYU Langone Health | We use cookies and similar tools to give you the best website experience. By using our site, you accept our | Websites Privacy Policy | . | Close | If you need help accessing our website, call 855-698-9991 | Open accessibility Menu. Please wait while loading the accessibility menu. | Open Accessibility Menu | Accessibility Menu not"
+    },
+    {
+      "url": "https://engineering.nyu.edu/research/nyu-tandon-yard",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "274b0a1c9f278f30960ff3e6e506a87b1547f0a61005e546c863d1f32cf65457",
+      "excerpt": "NYU Tandon @ The Yard | NYU Tandon School of Engineering | Skip to Main Content | NYU Tandon Logo | NYU Tandon Logo | Undergraduate | Graduate | Digital Learning | Departments | Applied Physics | Biomedical Engineering | Center for Urban Science and Progress | Chemical and Biomolecular Engineering"
+    },
+    {
+      "url": "https://thegovlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a6416afe3847576607e5342b7533b981e5f9452dfa5693603220880374da761a",
+      "excerpt": "The GovLab | × | Home | About | Projects | Publications | Team | Global Advisory Council | Our Transparency | Job Board | Contact | menu"
+    },
+    {
+      "url": "https://ucomp.net/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "135a3f9c6069ca37ba89679509cc53af4ed72e5c3f20cd782d61ef4e77150048",
+      "excerpt": "Urban Complexity Lab | team | publications | collaborations | blogs | projects | Contact us | Complex Analytics For Simpler Urban Life | urban complexity lab | We promote potential of data science and complexity to broad audience and the students through teaching and public speaking. Our courses include Applied Data Science, Machine Learning, Network Analysis, Scientific Writing. | Publications | "
+    },
+    {
+      "url": "https://vida.engineering.nyu.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "828416ac3a96e4c5a1610c0fe17609e660412e201ca0ae0a1a3ef812da4ee2fd",
+      "excerpt": "VIDA - Visualization Imaging and Data Analysis Center | Home | Research | Publications | People | More | ▾ | Menu | BioSET: Biomarker-based Spatial co-Expression analysis in Tumor environments | BioSET is an open-source pipeline and web based multi-resolution volume renderer for finding biomarker interactions in 3D multiplexed IF images. | Visualizing data. | Amplifying understanding."
+    }
+  ]
+}

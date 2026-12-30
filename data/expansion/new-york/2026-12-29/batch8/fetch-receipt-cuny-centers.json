@@ -1,0 +1,39 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-30T00:53:39.547073+00:00",
+  "note": "Profile, lab-directory, and people-page fetches for NYU chemistry and physics, Columbia CS labs, Hunter, CSI, and remaining Tandon pages. Concise excerpts only.",
+  "urls": [
+    {
+      "url": "https://math.nyu.edu/dynamic/research/research-centers-labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ad8dbb0ae1237506bdaaf70e2ca3432ae6462f59b6d56bade6a4ac3537b40a35",
+      "excerpt": "Research Centers & Labs | Department of Mathematics | NYU Courant | Skip to main content | Toggle Menu | Home | About | Welcome | Contact Us | Employment | Directions | People | Faculty | Postdocs"
+    },
+    {
+      "url": "https://www.citytech.cuny.edu/centers-labs.aspx",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "89d07074f9216e8bb6fdef1334d9eb19c7ede62d93525f73231761c56888bae3",
+      "excerpt": "Page Not Found (404) - City Tech | Skip navigation | × | {{active_alert.title}} | {{active_alert.message}} | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | × | {{active_alert.title}} | {{active_alert.message}} | More Info | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | ×"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/ce",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a58947cd6199916a4406111a8e39364e794594d6d104eb04116e45708468b1d6",
+      "excerpt": "Centers | Centers and Institutes | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.lehman.edu/academics/business/bloomberg-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "127245b9add3d0b510c352f3973e459ab9706a1852a879d52305971cfbd2e5d4",
+      "excerpt": "Bloomberg Lab | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    }
+  ]
+}

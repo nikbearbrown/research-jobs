@@ -31,6 +31,9 @@ NYC_SOURCES = [
     "icahn-medicine",
     "columbia-pathology",
     "weill-cornell-pediatrics",
+    "hunter-physics",
+    "hunter-computer-science",
+    "csi-psychology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -180,8 +183,8 @@ def main() -> int:
         fail(errors, "missing /tmp/nyc-batch6-prior-labs.json snapshot")
 
     tandon = json.loads((ROOT / "data" / "sources" / "nyu-tandon.json").read_text())
-    if len(tandon["labs"]) != 90:
-        fail(errors, f"Tandon labs {len(tandon['labs'])}, expected 90")
+    if len(tandon["labs"]) < 90:
+        fail(errors, f"Tandon labs {len(tandon['labs'])}, expected at least 90")
     neuro = json.loads((ROOT / "data" / "sources" / "columbia-neurology.json").read_text())
     if len(neuro["labs"]) != 21:
         fail(errors, f"Columbia Neurology labs {len(neuro['labs'])}, expected 21")

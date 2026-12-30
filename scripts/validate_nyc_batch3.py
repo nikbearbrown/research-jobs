@@ -31,6 +31,9 @@ NYC_SOURCES = [
     "icahn-medicine",
     "columbia-pathology",
     "weill-cornell-pediatrics",
+    "hunter-physics",
+    "hunter-computer-science",
+    "csi-psychology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -71,6 +74,9 @@ NYC_PREFIXES = (
     "icahn-medicine-",
     "columbia-pathology-",
     "weill-cornell-pediatrics-",
+    "hunter-physics-",
+    "hunter-computer-science-",
+    "csi-psychology-",
 )
 
 
