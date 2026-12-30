@@ -1,0 +1,55 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:03:31.187481+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. Known blocked CCNY, Barnard, Columbia biology, Columbia engineering, and NYU chemistry and physics hosts were not re-probed.",
+  "urls": [
+    {
+      "url": "https://psychology.columbia.edu/content/lab-websites",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "0a2e0d8436be2d964cecca43b44008b233e119349137d33052fcad72291e28d8",
+      "excerpt": "Lab Websites | Department of Psychology | Skip to main content | Submit keywords | Search the site | Columbia University in the City of New York | Toggle search | Resources | Department of Psychology | Toggle search | Main navigation | About | People"
+    },
+    {
+      "url": "https://psychology.columbia.edu/content/lab-preview",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://psychology.columbia.edu/content/lab-preview\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://psychology.columbia.edu/content/lab-preview\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://cds.nyu.edu/research-groups/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research-groups/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research-groups/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/cs/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6d157624fd7efba60f71d5cc062c9d705610afe46e042345b792042624731714",
+      "excerpt": "Research | Computer Science | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://wp.nyu.edu/cess/people/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "008812d3bb2fe4e74583487c2c8257538934b7403549acd68510777048288e47",
+      "excerpt": "People | Center for Experimental Social Science | Center for Experimental Social Science | The Center for Experimental Social Science is an inter-disciplinary research center at New York University engaged in laboratory experimental work in the social sciences that combines high quality Economic Theory, Psychology, Political Science, and Neuroscience. | Search for: | Skip to content | Home | Exper"
+    },
+    {
+      "url": "https://wp.nyu.edu/crate/research-staff/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "434f90beed791616fb9490c95262780bdb57d1782b55c39b3aef9fb6297f4892",
+      "excerpt": "Research Staff – CRATE | Skip to content | Menu | About CRATE | Research Staff | Students | Visitors | News | Publications | Events | CRATE | Center for Research in Applied and Theoretical Econometrics"
+    }
+  ]
+}

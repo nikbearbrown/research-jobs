@@ -1,0 +1,55 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:27:05.484879+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://physiology.med.cornell.edu/people/ashley-laughney-phd/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "05b180f0ba2284f761833abf7d311f00fb91f2fd333621e58f7ed53dc69a9006",
+      "excerpt": "Ashley Laughney, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/boyuan-yan-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "56df0e3b1a8ef47b8729451d00e6e1074d2b1b7594b60e3f9ce0e120080e7a10",
+      "excerpt": "Boyuan Yan, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/khaled-machaca-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fbb651d25b2b7e1d61aada5b08bdea1a55af900c0871af5ef6a12689878c9851",
+      "excerpt": "Khaled Machaca, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/b-franklin-pugh-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2adae461b782e97ac431dd516fca17d9638cfdff17370d774db20a2eecb5cd65",
+      "excerpt": "B. Franklin Pugh Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/glen-prusky-m-sc-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1c460f5a8e9b569d970e0d1418f1aabd3a743ea579d7cd51d36ec48c1416e000",
+      "excerpt": "Glen Prusky, M.Sc., Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/doris-herzlinger-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a855b72ae0e20a1b73e0a417e868ba91c45829f51c4047b4b1a90485d1a0cf98",
+      "excerpt": "Doris Herzlinger, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    }
+  ]
+}

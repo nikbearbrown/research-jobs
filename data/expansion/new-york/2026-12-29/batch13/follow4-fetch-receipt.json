@@ -1,0 +1,87 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:20:45.750660+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://wp.nyu.edu/childlanguagelab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "7b366f36ea1ec72ef8fc487598c6221eff3a18ea5878ded32587857e6935645e",
+      "excerpt": "WordPress › Error | This site is no longer available."
+    },
+    {
+      "url": "https://wp.nyu.edu/nellab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7f78d82146c9ddc31517b7355d48c53af18d639475caf923908b0ead39197dea",
+      "excerpt": "Neuroscience of Language Lab at NYU | Skip to main navigation | Skip to main content | Skip to footer | Menu | Search for: | Home | New York | NYU MEG | Our System | Participate | Abu Dhabi"
+    },
+    {
+      "url": "https://wp.nyu.edu/peplab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6efb8b60acbfc177f82ccc451b33d530af7dcfcde77af582573a43f3ece9bb2c",
+      "excerpt": "The Phonetics & Experimental Phonology Laboratory | Department of Linguistics, New York University | Skip to content | The Phonetics & Experimental Phonology Laboratory | Department of Linguistics, New York University | Menu | Home | About | People | Resources | Events | Links | 10 Washington Place, Room 508"
+    },
+    {
+      "url": "https://wp.nyu.edu/sociolab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "687b17634245ee458d360d0392b7395649d3f430d1b13814b08406904a5e3e46",
+      "excerpt": "NYU Sociolinguistics Lab | Skip to content | NYU Sociolinguistics Lab | Menu | About | News | Events | Recent Work | People | Links | NYU at NWAV | About"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/guttmanlab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b51964b7e883ffba33a8c49e1bc138a69e099ebe44cdbc953e5cdc1aa935234e",
+      "excerpt": "Home - Laboratory of Inflammatory Skin Diseases | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Research | Publications | Select Page | Our Mission | The Laboratory of Inflammatory Skin Diseases has major focus on atopic dermatitis, also known as eczema, alopecia areata, and other inflammatory skin diseases. The lab has made paradigm-shifting discoveries on the i"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/hongzhenhulab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fa3d8fc1b06f471a299099f6de2d666ef76b30125d78097eca43a114be720dc0",
+      "excerpt": "Home - Hu Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Research | Publications | Contact Us | Select Page | Our Research | Our research focuses on understanding the initiation of sensory experiences, such as pain and itch, at the barrier surfaces of the skin and visceral organs. Additionally, we investigate how these signals, both from external and "
+    },
+    {
+      "url": "https://www.meradlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "66d4b64670034db4b0a3078bd81883c67e110a92410de37b3d422bcc5db3421d",
+      "excerpt": "Merad Lab | 0 | Skip to Content | Merad Lab | Research | Overview | Pathophysiology | Fundamentals | Early clinical trials | Team | All Members | Principal Investigator"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/jun-wang-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6570344f2419c524228fbdfe439ea9d0eff8e876470e270e2e3a3305fbdd8381",
+      "excerpt": "Laboratory of Translational Medicine for Neurodegenerative and Psychiatric Disorders | Menu | Skip to content | Menu | Home | Project Research | Publications | Team | Laboratory of Translational Medicine for Neurodegenerative and Psychiatric Disorders | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "https://chandwanilab.org/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bc39636c9feb26874a457315405f709c261486c345737acd4a94315813fea91f",
+      "excerpt": "People — The Chandwani Laboratory | About | Research | Publications | People | Alumni | Funding | Contact | Menu | About | Research | Publications"
+    },
+    {
+      "url": "https://www.yeoresearchlab.org/labmembers",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "322749cb5f3179be9dbf60330545c08305ea89eeb5f2667d019b7b37e3d15c3c",
+      "excerpt": "Lab Members — Yeo Lab | 0 | Skip to Content | Yeo Lab | Home | Research | Health Equity & Outcomes | Health Tech & App Development | Surgeon Retention & Education | Team | Lab Members | Lab Alumni"
+    }
+  ]
+}

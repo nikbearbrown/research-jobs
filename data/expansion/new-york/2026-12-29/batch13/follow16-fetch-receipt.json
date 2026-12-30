@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:28:22.829267+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://www.publichealth.columbia.edu/research-labs/innovation-methods-learning-health-system-im4lhs",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3d6e060958a3f025d1b0bb1c0739e9b86de916dddf56b9ce676daf6cefbbae27",
+      "excerpt": "Innovation and Methods for Learning Health System (IM4LHS) | Columbia University Mailman School of Public Health | Skip to content | Columbia University Irving Medical Center | Columbia University Mailman School of Public Health | About Us | Academics | Research | People | Become a Student | Info For | Search | Biostatistics"
+    },
+    {
+      "url": "https://www.publichealth.columbia.edu/profile/wenpin-hou-phd",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "66fcbdd9e4d91e05b86d56145394c16aa58f35613199c5120a28f787a3d2056d",
+      "excerpt": "Wenpin Hou, PhD | Columbia University Mailman School of Public Health | Skip to content | Columbia University Irving Medical Center | Columbia University Mailman School of Public Health | Apply | Contact | Giving | Search | About Us | About Us | Our Vision & Mission | Columbia Mailman Difference"
+    }
+  ]
+}

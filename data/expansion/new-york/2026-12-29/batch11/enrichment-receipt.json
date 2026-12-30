@@ -1,0 +1,530 @@
+{
+  "checked_on": "2026-12-30",
+  "purpose": "Evidence-only enrichment suggestions for 20 existing NYC lab sites. Existing source records were not modified.",
+  "baseline_generated_records_unchanged": true,
+  "audited": 20,
+  "suggested_member_counts": 7,
+  "suggested_join_routes": 8,
+  "records": [
+    {
+      "id": "brooklyn-college-biology-paul-forlano",
+      "pi_name": "Paul Forlano",
+      "lab_name": "Forlano Lab",
+      "lab_website": "http://forlanolab.com",
+      "fetch_status": 200,
+      "sha256": "88f59193e1fc73274d373ad1de16251c196173cad7ef24f968aa36aeddeb8def",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": 11,
+        "member_breakdown": "1 PI, 1 Ph.D. student, 1 post-bac, 8 undergraduates",
+        "members_page_url": "https://forlanolab.com/?page_id=19",
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab Members page checked 2026-12-30 lists Paul Forlano as Principal Investigator and a Current Lab Members section with 10 names, then Lab Alumni. Suggested member_count 11. Student gmail addresses were not recorded. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-biology-amy-e-ikui",
+      "pi_name": "Amy E. Ikui",
+      "lab_name": "Ikui Lab",
+      "lab_website": "https://amyikuilab.com/",
+      "fetch_status": 200,
+      "sha256": "7f199e24d9419dca48635d71935e057b8411916571d8862673592a28ab670b30",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "https://amyikuilab.com/ returned 403 Forbidden on 2026-12-30. Not bypassed. No roster, join page, or count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-biology-tony-wilson",
+      "pi_name": "Tony Wilson",
+      "lab_name": "Wilson Lab",
+      "lab_website": "https://evolution.blog.brooklyn.edu/",
+      "fetch_status": 200,
+      "sha256": "8d769c6917fbb931369738d63261be5dae72bb4ac29bf29e3a286ae35b302d20",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": 12,
+        "member_breakdown": "1 PI, 1 research associate, 10 research students",
+        "members_page_url": "https://evolution.blog.brooklyn.edu/people/research-staff/",
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Wilson Laboratory pages checked 2026-12-30 list Tony Wilson, one research staff member, and 10 research students. Lab Alumni is a separate page and was excluded. Suggested member_count 12. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-health-nutrition-may-cheung",
+      "pi_name": "May Cheung",
+      "lab_name": "Sensory Nutrition Lab",
+      "lab_website": "https://www.SensoryNutritionBC.org",
+      "fetch_status": 200,
+      "sha256": "06fd0d5f19ad92865afb187c23883d700d872413c59171e165e36fd3832f0f70",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": 2,
+        "member_breakdown": "1 PI, 1 laboratory coordinator",
+        "members_page_url": "https://www.sensorynutritionbc.org/who-we-are",
+        "join_page_url": "https://www.sensorynutritionbc.org/who-we-are",
+        "join_notes": "Team page checked 2026-12-30 says the lab is looking for student interns and links an Apply button. This is a recruiting statement, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "notes": "Our Team page checked 2026-12-30 lists May M Cheung as Principal Investigator and Janel Clovis as Laboratory Coordinator, then Former Members. Suggested member_count 2. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-psychology-matthew-crump",
+      "pi_name": "Matthew Crump",
+      "lab_name": "Computational Cognition Lab",
+      "lab_website": "https://www.crumplab.com/",
+      "fetch_status": 200,
+      "sha256": "912689b3efec72fb18fe8146ff94b4b2abaa24594ca032f2cf6e664ef26f35d8",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": "https://www.crumplab.com/Opportunities.html",
+        "join_notes": "Join page checked 2026-12-30 says limited openings until 2027 because Dr. Crump is serving as Department Chair. This is a recruiting statement, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "notes": "People page checked 2026-12-30 names Matthew Crump and separates former lab members, but the current lab-member list did not show names, so suggested member_count stays null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-biochemistry-andrea-califano",
+      "pi_name": "Andrea Califano",
+      "lab_name": "Systems Biology Lab",
+      "lab_website": "http://califano.c2b2.columbia.edu",
+      "fetch_status": 200,
+      "sha256": "dce3ab70c3bddc7102413ea09006c380290ba6e56c25634ce98886990006e013",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": "http://califano.c2b2.columbia.edu/openings",
+        "join_notes": "Openings page checked 2026-12-30 says the lab is hiring postdoctoral research scientists and associate research scientists. This is a recruiting statement, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "notes": "People page was read on 2026-12-30. A current-only count was not locked from that page, so suggested member_count stays null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-biochemistry-eric-greene",
+      "pi_name": "Eric C. Greene",
+      "lab_name": "Greene Lab",
+      "lab_website": "http://www.thegreenelab.com",
+      "fetch_status": 200,
+      "sha256": "298c64381464496731eee85ef539cac821e8132a2c71bbc1d1631fe183eec01c",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": "http://www.thegreenelab.com/positions",
+        "join_notes": "Positions page checked 2026-12-30 asks interested applicants to contact Eric Greene. This is a recruiting statement, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "notes": "People page was read on 2026-12-30. A current-only count was not locked, so suggested member_count stays null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-biochemistry-iva-greenwald",
+      "pi_name": "Iva Greenwald",
+      "lab_name": "Greenwald Lab",
+      "lab_website": "http://www.greenwaldlab.org",
+      "fetch_status": 200,
+      "sha256": "f29a5ffc6afc8c663057192742bbfa32908224b3370efa30c05f7761d122d67c",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": false
+      },
+      "suggested": {
+        "member_count": 6,
+        "member_breakdown": "1 PI, 1 senior laboratory technician, 2 associate research scientists, 1 postdoc, 1 graduate student",
+        "members_page_url": "http://www.greenwaldlab.org/people.html",
+        "join_page_url": null,
+        "join_notes": "People page checked 2026-12-30 says No longer accepting Ph.D. students. This is a recruiting statement, not a verified dated vacancy.",
+        "accepting_grad_students": false
+      },
+      "notes": "People page checked 2026-12-30 lists Iva Greenwald and five other current members and does not mix in an alumni list. Suggested member_count 6. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-biochemistry-barry-honig",
+      "pi_name": "Barry Honig",
+      "lab_name": "Laboratory of Molecular Biophysics",
+      "lab_website": "http://honig.c2b2.columbia.edu",
+      "fetch_status": 200,
+      "sha256": "546b9fbec23bf0d0b398104426669873dc1458f5853c00611c3aa4d09c07cfb7",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab site checked 2026-12-30. No current-only roster count or lab-specific join route was locked from the pages read. Suggested fields stay null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-biochemistry-laura-landweber",
+      "pi_name": "Laura Landweber",
+      "lab_name": "Landweber Lab",
+      "lab_website": "https://www.biochem.cuimc.columbia.edu/research/research-labs/landweber-lab",
+      "fetch_status": 200,
+      "sha256": "8a7e570b9d9cf1d710fa3c2102e406c98d483dfaa2ec0591d749e93d271e3da5",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": 13,
+        "member_breakdown": null,
+        "members_page_url": "https://www.biochem.cuimc.columbia.edu/research/research-labs/landweber-lab/members",
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Members page checked 2026-12-30 lists Laura Landweber and 12 other members. Former Members is a separate link. Suggested member_count 13. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-biochemistry-samuel-sternberg",
+      "pi_name": "Samuel Sternberg",
+      "lab_name": "Sternberg Lab",
+      "lab_website": "https://www.sternberglab.org/",
+      "fetch_status": 200,
+      "sha256": "6f0c8a4c5424dec53e72e82d4ad325950abe895898238943ac6a4bce256dfc57",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": 29,
+        "member_breakdown": null,
+        "members_page_url": "https://www.sternberglab.org/lab-members",
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab Members page checked 2026-12-30 is headed Current Lab Personnel and lists 29 people, including rotation and visiting students. Lab Alumni is a separate page. Suggested member_count 29. Gmail addresses on the page were not recorded. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-zishen-wan",
+      "pi_name": "Zishen Wan",
+      "lab_name": "Wan Lab",
+      "lab_website": "https://wan-research-group.github.io/",
+      "fetch_status": 200,
+      "sha256": "9fdd05c5f6df534e2deab4c60b1e8232f9ebff224f9e2b4459db1b02de6bcdbd",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": "https://wan-research-group.github.io/join.html",
+        "join_notes": "Join page states 2-3 fully funded PhD positions for Fall 2027, applications due December 2026, and asks applicants to apply to Columbia CS or EE and mention Prof. Zishen Wan. This is a recruiting statement, not an independently verified vacancy census.",
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": "https://wan-research-group.github.io/join.html",
+        "join_notes": "Join page checked 2026-12-30 describes what the Wan Lab looks for in students. This is a recruiting statement, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "notes": "No roster count was suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-david-knowles",
+      "pi_name": "David Knowles",
+      "lab_name": "Knowles Lab",
+      "lab_website": "https://daklab.github.io/",
+      "fetch_status": 200,
+      "sha256": "f6f6821c5bc71278a2cdf76ed6f97eb2b1456c72117c63f052b82aef241f169d",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab site checked 2026-12-30. No current-only roster count or lab-specific join route was locked from the pages read. Suggested fields stay null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-lydia-b-chilton",
+      "pi_name": "Lydia B. Chilton",
+      "lab_name": "Computational Design Lab",
+      "lab_website": "https://www.cs.columbia.edu/~chilton",
+      "fetch_status": 200,
+      "sha256": "f96348c107a2092e92840aeb0a4f26aede6f5f5db5797c51e4b83d28922c24b1",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab site checked 2026-12-30. No current-only roster count or lab-specific join route was locked from the pages read. Suggested fields stay null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-gail-e-kaiser",
+      "pi_name": "Gail E. Kaiser",
+      "lab_name": "Programming Systems Lab",
+      "lab_website": "http://www.cs.columbia.edu/~kaiser",
+      "fetch_status": 200,
+      "sha256": "b689109ff0847a9d72b507dae3e1a11c7ab84aa849e21f77c56c5cb5a127205a",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab site checked 2026-12-30. No current-only roster count or lab-specific join route was locked from the pages read. Suggested fields stay null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-martha-a-kim",
+      "pi_name": "Martha A. Kim",
+      "lab_name": "ARCADE Lab",
+      "lab_website": "http://www.cs.columbia.edu/~martha/",
+      "fetch_status": 200,
+      "sha256": "126687e2874bef5bf92a18691deb92acf58a626b6e249e131547b1dcbc57cce1",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": "Faculty page checked 2026-12-29 says the ARCADE Lab is looking for qualified PhD students. This is a recruiting statement, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab site checked 2026-12-30. No current-only roster count or lab-specific join route was locked from the pages read. Suggested fields stay null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-tal-g-malkin",
+      "pi_name": "Tal G. Malkin",
+      "lab_name": "Cryptography Lab",
+      "lab_website": "http://www.cs.columbia.edu/~tal",
+      "fetch_status": 200,
+      "sha256": "cc89a97033651e2e7ff7b3dfb7f0ed0134f5a27111fb2cf712bd50445c504aea",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": "http://www.cs.columbia.edu/~tal/prospective.html",
+        "join_notes": "Prospective-student page checked 2026-12-30 is titled information for prospective students. This is a join route, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "notes": "No roster count was suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-shree-k-nayar",
+      "pi_name": "Shree K. Nayar",
+      "lab_name": "Columbia Imaging and Vision Laboratory (CAVE)",
+      "lab_website": "http://www.cs.columbia.edu/~nayar/",
+      "fetch_status": 200,
+      "sha256": "42d8a69ea426256997508eccb085728751883fdb9994ba00d6349a169af7e03c",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Lab site checked 2026-12-30. No current-only roster count or lab-specific join route was locked from the pages read. Suggested fields stay null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-itsik-g-pe-er",
+      "pi_name": "Itsik G. Pe'er",
+      "lab_name": "Pe'er Lab",
+      "lab_website": "http://www.cs.columbia.edu/~itsik",
+      "fetch_status": 200,
+      "sha256": "37833762d3583e26d5397fc8b073dda5b68a8a012f1e04fcf7f3bbffe8ea0a9f",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": "http://www.cs.columbia.edu/~itsik/join-columbia.html",
+        "join_notes": "Join page checked 2026-12-30 is for Columbia and Barnard students. This is a join route, not a verified dated vacancy.",
+        "accepting_grad_students": null
+      },
+      "notes": "Homepage People section was seen. A current-only count was not locked, so suggested member_count stays null. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "columbia-computer-science-baishakhi-ray",
+      "pi_name": "Baishakhi Ray",
+      "lab_name": "ARiSE Lab",
+      "lab_website": "https://www.rayb.info/ariselab",
+      "fetch_status": 200,
+      "sha256": "43207b2f9d7b0f36384ba2e43ae8c21aae76c12c3208f666f5d522e2bc4b4000",
+      "before": {
+        "member_count": null,
+        "member_breakdown": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "suggested": {
+        "member_count": 7,
+        "member_breakdown": "1 lab director, 5 PhD students, 1 postdoc",
+        "members_page_url": "https://www.rayb.info/personnel",
+        "join_page_url": null,
+        "join_notes": null,
+        "accepting_grad_students": null
+      },
+      "notes": "Personnel page checked 2026-12-30 lists Baishakhi Ray as Lab Director, 5 PhD students, and 1 postdoc, then Alumni. Suggested member_count 7. The lab gmail address was not recorded. This suggestion was not applied.",
+      "applied": false
+    }
+  ]
+}

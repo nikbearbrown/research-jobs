@@ -1,0 +1,470 @@
+{
+  "checked_on": "2026-12-30",
+  "purpose": "Evidence-only cross-check of 20 existing Washington-Baltimore baseline records. Existing source records were not modified. No new Washington-Baltimore rows were added.",
+  "baseline_generated_records_unchanged": true,
+  "audited": 20,
+  "suggested_member_counts": 0,
+  "suggested_join_routes": 4,
+  "records": [
+    {
+      "id": "hhmi-janelia-ann-hermundstad",
+      "pi_name": "Ann Hermundstad",
+      "lab_name": "Hermundstad Lab",
+      "organization": "HHMI Janelia",
+      "audit_url": "https://www.janelia.org/lab/hermundstad-lab",
+      "fetch_status": 200,
+      "sha256": "729c7549ea34bb9e1f74d4aace9f705311d4ac60d746ed79e716c7fb839fb796",
+      "before": {
+        "member_count": null,
+        "join_page_url": "https://www.janelia.org/sites/default/files/Labs/Hermundstad%20Lab/postdocAd_AMH.pdf",
+        "join_notes": "General join statement (not dated): lab page says looking for exceptional postdocs and grad students; linked official postdoc ad PDF says postdocs wanted, with PI email.",
+        "lab_website": "https://www.janelia.org/lab/hermundstad-lab",
+        "profile_url": "https://www.janelia.org/lab/hermundstad-lab"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": "https://www.janelia.org/lab/hermundstad-lab",
+        "join_notes": "Lab page checked 2026-12-30 says the lab is looking for postdocs and graduate students. Not treated as a verified current vacancy."
+      },
+      "notes": "Official Janelia lab page checked 2026-12-30 names Hermundstad Lab and says the lab is looking for postdocs and graduate students. Lab Members heading is present, but member names did not render in the fetched HTML, so no count is suggested. Recruiting statement is not treated as a verified vacancy. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "hhmi-janelia-carsen-stringer",
+      "pi_name": "Carsen Stringer",
+      "lab_name": "Stringer Lab",
+      "organization": "HHMI Janelia",
+      "audit_url": "https://www.janelia.org/lab/stringer-lab",
+      "fetch_status": 200,
+      "sha256": "4553127eacea7df91182d23cd7b097016c3eb7804ad44e9ca321c42e49c31959",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": "https://www.janelia.org/lab/stringer-lab",
+        "profile_url": "https://www.janelia.org/lab/stringer-lab"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": "Lab page checked 2026-12-30 says the lab is not currently hiring."
+      },
+      "notes": "Official Janelia lab page checked 2026-12-30 names Stringer Lab and says the lab is not currently hiring. Lab Members heading is present, but member names did not render, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "hhmi-janelia-eric-betzig",
+      "pi_name": "Eric Betzig",
+      "lab_name": "Betzig Lab",
+      "organization": "HHMI Janelia",
+      "audit_url": "https://www.janelia.org/lab/betzig-lab",
+      "fetch_status": 200,
+      "sha256": "c4ded56ad5bd940237081c0a1f441cbfc902db7cb4012ab4ae941dd33e517821",
+      "before": {
+        "member_count": null,
+        "join_page_url": "https://www.janelia.org/lab/betzig-lab",
+        "join_notes": "General join statement (not dated): welcomes inquiries from PhD physical scientists interested in postdoctoral, research specialist or senior scientist positions in bioimaging technology development/application.",
+        "lab_website": "https://www.janelia.org/lab/betzig-lab",
+        "profile_url": "https://www.janelia.org/lab/betzig-lab"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Janelia lab page checked 2026-12-30 names Betzig Lab. Lab Members heading is present, but member names did not render, so no count or join route is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "hhmi-janelia-gerald-rubin",
+      "pi_name": "Gerald Rubin",
+      "lab_name": "Rubin Lab",
+      "organization": "HHMI Janelia",
+      "audit_url": "https://www.janelia.org/lab/rubin-lab",
+      "fetch_status": 200,
+      "sha256": "458d85475f05e4bddeba24c66c55b32b5e09f633bb302d57a853383f621916be",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": "https://www.janelia.org/lab/rubin-lab",
+        "profile_url": "https://www.janelia.org/lab/rubin-lab"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Janelia lab page checked 2026-12-30 names Rubin Lab and shows Lab Alumni separately. Current member names did not render, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "hhmi-janelia-harald-hess",
+      "pi_name": "Harald Hess",
+      "lab_name": "Hess Lab",
+      "organization": "HHMI Janelia",
+      "audit_url": "https://www.janelia.org/lab/hess-lab",
+      "fetch_status": 200,
+      "sha256": "a81d4f8d50e9db03a17df8d3445f67be681d83fd350130615cac615405b94d30",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": "Lab page invites contact for collaboration; no dated opening or general join/careers statement recorded.",
+        "lab_website": "https://www.janelia.org/lab/hess-lab",
+        "profile_url": "https://www.janelia.org/lab/hess-lab"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Janelia lab page checked 2026-12-30 names Hess Lab. Member names did not render, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "hhmi-janelia-hari-shroff",
+      "pi_name": "Hari Shroff",
+      "lab_name": "Shroff Lab",
+      "organization": "HHMI Janelia",
+      "audit_url": "https://www.janelia.org/lab/shroff-lab",
+      "fetch_status": 200,
+      "sha256": "37128ea6f61f8332729716c4c88ba890c7810404a9a3e57f180ccbcb113ac5c3",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": "https://www.janelia.org/lab/shroff-lab",
+        "profile_url": "https://www.janelia.org/lab/shroff-lab"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Janelia lab page checked 2026-12-30 names Shroff Lab. Member names did not render, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "hhmi-janelia-jennifer-lippincott-schwartz",
+      "pi_name": "Jennifer Lippincott-Schwartz",
+      "lab_name": "Lippincott-Schwartz Lab",
+      "organization": "HHMI Janelia",
+      "audit_url": "https://www.janelia.org/lab/lippincott-schwartz-lab",
+      "fetch_status": 200,
+      "sha256": "a7a7fbb422a88706ae06c7f542acf4a9e610452c568d8772373d68ad8328f5bc",
+      "before": {
+        "member_count": null,
+        "join_page_url": "https://www.janelia.org/lab/lippincott-schwartz-lab",
+        "join_notes": "General join statement (not dated): opportunities for postdoctoral researchers, PhD students through Johns Hopkins/Janelia graduate program or graduate research fellowship, and undergraduates through Janelia summer program; email inquiries to PI.",
+        "lab_website": "https://www.janelia.org/lab/lippincott-schwartz-lab",
+        "profile_url": "https://www.janelia.org/people/jennifer-lippincott-schwartz"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Janelia lab page checked 2026-12-30 names Lippincott-Schwartz Lab. Member names did not render, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "jhu-biomedical-engineering-adam-charles",
+      "pi_name": "Adam Charles",
+      "lab_name": null,
+      "organization": "Johns Hopkins University",
+      "audit_url": "https://engineering.jhu.edu/faculty/adam-charles/",
+      "fetch_status": 200,
+      "sha256": "4d1495046897e746bf416a30aeb983ee294d554bb1726434016fee41c959c765",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "profile_url": "https://engineering.jhu.edu/faculty/adam-charles/"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Johns Hopkins engineering profile checked 2026-12-30 names Adam Charles. The profile is a faculty page and does not show a current lab roster or an explicit join route. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "jhu-biomedical-engineering-alexis-battle",
+      "pi_name": "Alexis Battle",
+      "lab_name": "Battle Lab",
+      "organization": "Johns Hopkins University",
+      "audit_url": "https://engineering.jhu.edu/faculty/alexis-battle/",
+      "fetch_status": "timeout",
+      "sha256": null,
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "profile_url": "https://engineering.jhu.edu/faculty/alexis-battle/"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official profile https://engineering.jhu.edu/faculty/alexis-battle/ timed out on 2026-12-30 and was not retried. No freshness, roster, or join suggestion is made. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "jhu-biomedical-engineering-feilim-mac-gabhann",
+      "pi_name": "Feilim Mac Gabhann",
+      "lab_name": "Computational Design of Therapeutics Lab",
+      "organization": "Johns Hopkins University",
+      "audit_url": "https://engineering.jhu.edu/faculty/feilim-mac-gabhann/",
+      "fetch_status": 200,
+      "sha256": "261d4e3b011e7864d09b0823e0fdb4313619cfe3bc2203a469bb9363cebd9970",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "profile_url": "https://engineering.jhu.edu/faculty/feilim-mac-gabhann/"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Johns Hopkins engineering profile checked 2026-12-30 names Feilim Mac Gabhann. The profile does not show a current lab roster or an explicit join route. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "jhu-biomedical-engineering-jennifer-elisseeff",
+      "pi_name": "Jennifer Elisseeff",
+      "lab_name": "Elisseeff Lab",
+      "organization": "Johns Hopkins University",
+      "audit_url": "https://elisseefflab.jhu.edu/principal-investigator/",
+      "fetch_status": 200,
+      "sha256": "6023b1fbe02a2daa9e5d6cfea1979c5ee2a20db2a9ba8302c185b41c7781a7c7",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": "https://elisseefflab.jhu.edu/principal-investigator/",
+        "profile_url": "https://engineering.jhu.edu/chembe/faculty/jennifer-elisseeff/"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Elisseeff Lab PI page checked 2026-12-30 names the Elisseeff Lab and links a People page. The PI page itself does not list a current roster, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "jhu-biomedical-engineering-jordan-green",
+      "pi_name": "Jordan Green",
+      "lab_name": "Biomaterials and Drug Delivery Laboratory",
+      "organization": "Johns Hopkins University",
+      "audit_url": "https://www.bme.jhu.edu/people/faculty/jordan-j-green/",
+      "fetch_status": 200,
+      "sha256": "acb3aa474993f1f006d26efbaaa2c6c5dd58ccee2375fafb70db83543f60b800",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "profile_url": "https://www.bme.jhu.edu/people/faculty/jordan-j-green/"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Johns Hopkins BME faculty page checked 2026-12-30 names Jordan J. Green. The page does not show a current lab roster or an explicit lab join route. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "jhu-biomedical-engineering-kathleen-cullen",
+      "pi_name": "Kathleen Cullen",
+      "lab_name": "Cullen Lab (Systems Neuroscience and Neuroengineering Laboratory)",
+      "organization": "Johns Hopkins University",
+      "audit_url": "https://thecullenlab.org/research/",
+      "fetch_status": 200,
+      "sha256": "c611b92dbe90a40823d200215edf26abc5f1fb2942772632c2a0f3b1829f7ddc",
+      "before": {
+        "member_count": null,
+        "join_page_url": "https://thecullenlab.org/opportunities/",
+        "join_notes": "Opportunities page lists postdoctoral fellowships and states rotation students always welcome; undergraduates sought.",
+        "lab_website": "https://thecullenlab.org/research/",
+        "profile_url": "https://engineering.jhu.edu/faculty/kathleen-cullen/"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Cullen Lab research page checked 2026-12-30 names the Cullen Lab and Dr. Cullen, and links a People page. The research page does not list a current roster, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "jhu-biomedical-engineering-michael-beer",
+      "pi_name": "Michael Beer",
+      "lab_name": "Beer Lab",
+      "organization": "Johns Hopkins University",
+      "audit_url": "https://engineering.jhu.edu/faculty/michael-beer/",
+      "fetch_status": 200,
+      "sha256": "39bcbdeabe3b6b23c6736933cfe31d9802aea1d623785a2846229fd4dc0f44a7",
+      "before": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "profile_url": "https://engineering.jhu.edu/faculty/michael-beer/"
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official Johns Hopkins engineering profile checked 2026-12-30 names Michael Beer. The profile does not show a current lab roster or an explicit join route. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "umd-college-park-computer-science-abhinav-bhatele",
+      "pi_name": "Abhinav Bhatele",
+      "lab_name": "Parallel Software and Systems Group (PSSG)",
+      "organization": "University of Maryland, College Park",
+      "audit_url": "https://pssg.cs.umd.edu/research",
+      "fetch_status": 200,
+      "sha256": "a049d74d76f3b4a552b3670b8d8b8ae86fcc784fcfe412e7d3eaca2b3aff818e",
+      "before": {
+        "member_count": null,
+        "join_page_url": "https://www.cs.umd.edu/~bhatele/",
+        "join_notes": "Homepage invites self-driven CS undergraduate/graduate students interested in research to email him mentioning PSSG research topics; explicitly tells professional master's (e.g. MAGE) students not to email about GA/RA/TA positions.",
+        "lab_website": "https://pssg.cs.umd.edu/research",
+        "profile_url": null
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official PSSG research page checked 2026-12-30 names the Parallel Software and Systems Group and links a Team page. The research page does not list a current roster, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "umd-college-park-computer-science-alan-zaoxing-liu",
+      "pi_name": "Alan Zaoxing Liu",
+      "lab_name": "FROOT Lab",
+      "organization": "University of Maryland, College Park",
+      "audit_url": "https://zaoxing.github.io/",
+      "fetch_status": 200,
+      "sha256": "9a3690abb9c25d2790232e62cf6a0769486850425d652a96bed996b412a78547",
+      "before": {
+        "member_count": null,
+        "join_page_url": "https://zaoxing.github.io/",
+        "join_notes": "Homepage says he is looking for self-motivated interns to build distributed cloud and AI systems; that is an intern call, not a stated graduate-student opening, so accepting_grad_students is null.",
+        "lab_website": "https://zaoxing.github.io/",
+        "profile_url": null
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official homepage checked 2026-12-30 names Alan Liu and the FROOT Lab. The homepage does not list a current roster or an explicit join route. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "umd-college-park-computer-science-furong-huang",
+      "pi_name": "Furong Huang",
+      "lab_name": "Furong Lab",
+      "organization": "University of Maryland, College Park",
+      "audit_url": "https://furong-huang.com/",
+      "fetch_status": 200,
+      "sha256": "33f4376f8d10e975545815736716702100b888621e946fc361fdd5c53351251c",
+      "before": {
+        "member_count": 15,
+        "join_page_url": "https://furong-huang.com/join/",
+        "join_notes": "Join page says the lab is hiring PhD students for Fall 2027; apply through UMD CS, with an optional research-fit inquiry form.",
+        "lab_website": "https://furong-huang.com",
+        "profile_url": null
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": "https://furong-huang.com/join/",
+        "join_notes": "Homepage checked 2026-12-30 links a Join page. The join page itself was not fetched in this audit."
+      },
+      "notes": "Official homepage checked 2026-12-30 names Furong Huang and links People and Join pages. The homepage does not itself list a current roster, so no count is suggested. The Join link is a join route suggestion only. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "umd-college-park-computer-science-huaishu-peng",
+      "pi_name": "Huaishu Peng",
+      "lab_name": "Small Artifacts Lab (SMART Lab)",
+      "organization": "University of Maryland, College Park",
+      "audit_url": "https://smartlab.cs.umd.edu",
+      "fetch_status": 200,
+      "sha256": "96a7ad0d380df7ea311d1cde8e3835b854e3e21d679e49ebade6e9aaa3aebac8",
+      "before": {
+        "member_count": 8,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": "https://smartlab.cs.umd.edu",
+        "profile_url": null
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official SMART Lab homepage checked 2026-12-30 names the Small Artifacts Lab and links a People page. The homepage does not list a current roster, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "umd-college-park-computer-science-ritwik-gupta",
+      "pi_name": "Ritwik Gupta",
+      "lab_name": "Resilient AI and Grounded Sensing (RAGS) Lab",
+      "organization": "University of Maryland, College Park",
+      "audit_url": "https://ragslab.ai",
+      "fetch_status": 200,
+      "sha256": "6fcfd7cacf797ef62a64aebc9bf96c62f506470ee303f710d05cc8222255cbb9",
+      "before": {
+        "member_count": 7,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": "https://ragslab.ai",
+        "profile_url": null
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "notes": "Official RAGS Lab homepage checked 2026-12-30 names the Resilient AI and Grounded Sensing Lab and links People and Collaborate pages. The homepage does not list a current roster, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    },
+    {
+      "id": "umd-college-park-computer-science-rob-patro",
+      "pi_name": "Rob Patro",
+      "lab_name": "COMBINE Lab",
+      "organization": "University of Maryland, College Park",
+      "audit_url": "https://combine-lab.github.io/",
+      "fetch_status": 200,
+      "sha256": "78874ca67a1ec4c1db691c7d8ca22013c548b40be9900564d874891de251b6df",
+      "before": {
+        "member_count": null,
+        "join_page_url": "https://combine-lab.github.io/",
+        "join_notes": "Lab homepage prospective-students section says the lab generally works with students already at UMD whose interests align, expects new members to learn Rust, and invites strong fits to contact Rob; no explicit current opening stated, so accepting_grad_students is null.",
+        "lab_website": "https://combine-lab.github.io/",
+        "profile_url": null
+      },
+      "suggested": {
+        "member_count": null,
+        "join_page_url": "https://combine-lab.github.io/",
+        "join_notes": "Homepage checked 2026-12-30 has a For Prospective Students section. Not treated as a verified current vacancy."
+      },
+      "notes": "Official COMBINE-lab homepage checked 2026-12-30 names COMBINE-lab and includes a For Prospective Students section. That section is a join-route suggestion and is not treated as a verified vacancy. The homepage does not list a current roster, so no count is suggested. This suggestion was not applied.",
+      "applied": false
+    }
+  ]
+}

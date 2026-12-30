@@ -1,0 +1,159 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:34:49.362906+00:00",
+  "note": "Linked official lab or faculty-lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://as.nyu.edu/departments/psychology/research/research-labs---centers/research-labs.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "79f0c9c71f5a0c358870aedf8930a26105621a4a1841b799e46b4a8f4daaf8bd",
+      "excerpt": "Research Labs | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/11078/jonathan-lai",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d6d7bb320397fc361371d5b6a7942ca6891d2f7da66f4ac2259ac670a75fec42",
+      "excerpt": "Jonathan R. Lai, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/52/denis-rousseau",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e760a3995792382c94718c57e30de002a53a33715e2c85779da7e7185e834e55",
+      "excerpt": "Denis L. Rousseau, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/236/hernando-sosa",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d2ec69a0e4a86e7338ca92d87d820da8c19e80b74e33b0897bec8755c7c7e1bc",
+      "excerpt": "Hernando J. Sosa, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/11523/arne-gennerich",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f5e018958bc38e7d2342355357858bdd94e8ca48a26ced1eaeb021dbaa58273c",
+      "excerpt": "Arne Gennerich, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/17244/seiya-kitamura",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "64d97a8b7d4b16ada8de5bc2f74fa4e8bdf1caae5ecc2a3bac20ee1c477abb10",
+      "excerpt": "Seiya Kitamura, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/17365/juan-maianti",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f56f15cc91bc5329399da643b43699fbeb86369185f04db6c21c4fe7fa453a48",
+      "excerpt": "Juan P. Maianti, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/11980/david-shechter",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "75f521bad01dd4dac298be584c56bc1d78de3c83cb729dbc0f88de75cc3418ff",
+      "excerpt": "David Shechter, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/16080/simone-sidoli",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cb2b91ca672d98ff979c9c16c50a11182275a92b85019fe73a12163ac25559af",
+      "excerpt": "Simone Sidoli, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/cell-biology/research/themes-topics/stem-cell-development",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "503e1f85fa217e2f5cf227ca873171acc477d4d775376a64125c1846e5e826de",
+      "excerpt": "Stem Cell & Development | Department of Cell Biology | Albert Einstein College of Medicine | Cell Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/cell-biology/research/themes-topics/cancer-biology-therapeutics",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "753b845fe24181279ecf0fee55dcdd96184b8f2b4eee78173b38cd592e42b64c",
+      "excerpt": "Cancer Biology & Therapeutics | Department of Cell Biology | Albert Einstein College of Medicine | Cell Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/cell-biology/research/research-themes-topics/genome-maintenance-rna-biology",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "52e448c4c5f7a1774e7c912d87d3a2305b6a0f9de5f9511dac4eae38d3b637d6",
+      "excerpt": "Genome Maintenance & RNA Biology | Department of Cell Biology | Albert Einstein College of Medicine | Cell Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/cell-biology/research/themes-topics/immunology-virology",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4fd15fadf427cebc3030339d725079b505cb531576eb9b28b1a3d80e90bc2115",
+      "excerpt": "Immunology and Virology | Department of Cell Biology | Albert Einstein College of Medicine | Cell Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/cell-biology/research/themes-topics/glycobiology-intracellular-trafficking",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a8fd82ac366147a67035c8357f6697edcb845be5be3af1b66c017659c59afd6a",
+      "excerpt": "Glycobiology & Intracellular Trafficking | Department of Cell Biology | Albert Einstein College of Medicine | Cell Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/blenkinsoplab/personnel/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "01757aaf52afaa9ff992acae5136dbdc5d2ac422a2d2794137d2f81740903aef",
+      "excerpt": "Our Team | Blenkinsop Laboratory | Menu | Skip to content | Menu | Home | Career opportunities | News and Events | Research | Publications | Our Team | Contact Us | Blenkinsop Laboratory"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/kathiriyalab/meet-the-team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c610475dd1f4ba4b99b71307bb66a09f1f96db0977baaf2db3c913957b44be55",
+      "excerpt": "Meet the team - | Home | Meet the team | Research | Publication | Gallery | Opportunities | Select Page | Jaymin Kathiriya, PhD | Prinicpal Investigator | Jaymin is an Assistant Professor in the Departments of Medicine and Cell, Developmental, and Regenerative Biology at the Icahn School of Medicine at Mount Sinai. He is a member of the Black Family Stem Cell Institute, Institute for Airway Scienc"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/maylab/meet-our-team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bd4f7a06ba0a739c845934eca0f8a7bd2cf94cad24830e44a0fe5cecc6e12a48",
+      "excerpt": "Meet Our Team - May Lab | May Lab | Home | Meet Our Team | Career Opportunities | Contact Us | Select Page | Meet Our Team | ©2026 Icahn School of Medicine at Mount Sinai | Privacy Policy | | | Terms and Conditions"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/rendl-lab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1e4e52599cf14f70124206c0f1101f252bfb4c1de01f2932e5b4009c8e82817a",
+      "excerpt": "TEAM | Rendl Lab | Rendl Lab | HOME | RESEARCH | PUBLICATIONS | TEAM | ALUMNI | PHOTOS | CONTACT | Select Page | Our Lab | Michael Rendl, MD"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/yinglab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dd0987acaff30469401a82075c6e023fbaf0c68dc2ea20ccdc49796836f94780",
+      "excerpt": "Team - Ying Laboratory | Facebook | X | Ying Laboratory | Research | Lab News | Who we are | Publications | Lab Photos | Join us | Select Page | Zhe Ying, PhD"
+    }
+  ]
+}

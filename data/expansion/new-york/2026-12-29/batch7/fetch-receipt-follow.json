@@ -1,0 +1,1287 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-29T22:56:41.895122+00:00",
+  "note": "Follow-up fetch of official lab pages and additional directory URLs. Concise excerpts only.",
+  "urls": [
+    {
+      "url": "https://www.pathology.columbia.edu/research-labs",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "18c81ef3fbe9049fb16897614269f33b7b677c262c89b166be2d352b6363e81b",
+      "excerpt": "Research Labs | Pathology | Skip to content | Columbia University Irving Medical Center | Pathology | Faculty Directory | News | Events | Contact Us | Search | About Us | About Us | Faculty Directory"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/research/laboratories",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5da208668b45ea7120a9d0eaa46fda13746b5ac1ece04a9f4e7c60e0048a311a",
+      "excerpt": "Laboratories | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments/pharmacological-sciences/laboratories",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9eb7937a472e5e763d0eb1046abae4affb450bd0bbc5f098f11419b291370558",
+      "excerpt": "Pharmacology Research Labs |  Icahn School of Medicine | Toggle navigation | Search | Get Started | Find Faculty | Learn about Educational Programs | Apply for an Educational Program | Learn about our Research | Find Resources for Investigators | Sign up for CME | Learn about Residency/Fellowship | Make a Gift"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/aaronsonlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e2b0318462ce99ead564fbbc1498fb6c69d7b4ec34caf3e7b4616063d9bdbdc4",
+      "excerpt": "Aaronson Lab | Menu | Skip to content | Menu | Home | Projects | Publications | Team | Aaronson Lab | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/arriagalab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0471d8f9f3d5583015a6954e2426c9e47dd088f0dc79b10edaa5bc34a5df74ec",
+      "excerpt": "Home - Arriaga Lab Home | Menu | Skip to content | Menu | Home | Our Research | Members | Publications | Funding | Arriaga Lab | icahn.mssm.edu | /"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/badolab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "33fad73f7bfad254589579d7235782956471cf0127dbe419f3be893823c73421",
+      "excerpt": "Home - Bado Laboratory | Facebook | X | Icahn School of Medicine | Find a Researcher | Research Portal | Bado Laboratory | Home | Research | Publications | Team | Awards"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/bernsteinlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5eb18c375f5e79bd8190821ad98776a8acd2d7f946dbd28a4508f2a2c788abbd",
+      "excerpt": "Home - Bernstein Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Research | Publications | Team | Lab Events | Select Page | Chromatin is the complex of DNA and its intimately associated proteins -with histones constituting the major component. This template is an attractive candidate for shaping the features of a cell’s epigenetic landscape. Disruption of a "
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/anne-bowcock-lab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f5216e394ee386d0d4bf73105aeb57f0623111d5ce28e26a1ff5f679123d0b19",
+      "excerpt": "WordPress › Error | There has been a critical error on this website. | Learn more about troubleshooting WordPress. | --- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) --- | 'Learn more about troubleshooting WordPress.' -> https://wordpress.org/documentation/article/faq-troubleshooting/"
+    },
+    {
+      "url": "https://www.mountsinai.org/profiles/steven-j-burakoff",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "573907640b8c1640067f17e1dc4e222086de01dea72e17ba5a3b850f25843dd8",
+      "excerpt": "Steven J Burakoff | Mount Sinai - New York | Open Mobile Menu | Search | 1-800-MD-SINAI | MyMountSinai® (MyChart) | Pay My Bill | 1-800-MD-SINAI | Find a Doctor | Our Locations | Patient Care | About Us | Search"
+    },
+    {
+      "url": "https://www.chowell-lab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "22f98215122da6bad89748f9b5af8e5462ed14a143b3ee871873526910db5252",
+      "excerpt": "Home - Chowell Lab | Home | Research | Our Team | Publications | Home | Research | Our Team | Publications | Home | Research | Our Team"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/dominguezlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0b1c6654097c6fdd2a4ad42480a642a2814953773474e04ee1280614ffc3cca5",
+      "excerpt": "Dominguez-Sola Laboratory | Menu | Skip to content | Menu | Home | About Us | Investigator | Contact Us | Projects | Publications | Team | Lab Life"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/ferraride-andrade-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "637cbefe7dac2fec6a2e095c741eb0afd10e86e8fd8ffd62fa6ad2afbb895c41",
+      "excerpt": "Ferrari de Andrade Laboratory | Menu | Skip to content | Menu | Home | Research Projects | Our Team | Publications | Funding | Contact | Lab Fun | The Ferrari de Andrade Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/fisherlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5bd0480b0a88a3f9e4ee51b168029e01f782de00bb6284c8271249834a890b09",
+      "excerpt": "Fisher Laboratory | Menu | Skip to content | Menu | Home | Projects | Publications | Team | Fisher Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/sacha-gnjatic",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4a8e9dd22a617647b22d14edec66e122412ffc59e3b2d88d55f1bb3d9986c590",
+      "excerpt": "Sacha Gnjatic | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/ernesto-guccione-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7e8e64c1b25a2c60e63f1fac01918fdd88612caa0109e87cb73b66a142c77e8c",
+      "excerpt": "Ernesto Guccione Laboratory | Menu | Skip to content | Menu | Home | Publications | Ernesto Guccione Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog | Search | Menu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/horowitzlab/amir-horowitz/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ce393c95303e4fe07d6013623a85860dba842e82f5612aa937bea9f10c494336",
+      "excerpt": "Amir Horowitz, PhD | Horowitz Laboratory | Menu | Skip to content | Menu | Home | Projects | Genetic and Environmental Determinants of NK cell and T cell Functions in Kidney Transplantation | HLA-E and NKG2A as a novel immune checkpoint axis to improve treatment for non-muscle invasive bladder cancer | Team | Publications | Horowitz Laboratory | icahn.mssm.edu"
+    },
+    {
+      "url": "https://www.izzolab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0cc0b115d2aa52b1851e6a75c8352be2e3788a52f3c0ec2e71caa0d24b2e4c47",
+      "excerpt": "IzzoLab | 0 | Laboratory of Clonal Evolution and Molecular Epigenetics of Cancer | We are dedicated to uncovering the fundamental biological mechanisms that drive | hematological cancer | onset, therapy resistance, and progression. | Our research focuses on two key challenges: | clonal evolution | , the changes of frequency of genetically distinct malignant cells, and | epigenetic plasticity | , w"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/jinlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "868879f1baf9d82a474e21e05808d6423437679659766aaaa916e978f8521d4e",
+      "excerpt": "Research at Jian Jin Laboratory | Menu | Skip to content | Menu | Home | Jin Lab News | Research | Publications | Our Small Molecules | HMT Inhibitors | PROTACs | GPCR ligands"
+    },
+    {
+      "url": "https://kamphorstlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "91a2e38622147975904c329be6b66ecc190238713c57b204a33626cd88e69128",
+      "excerpt": "Kamphorst Lab | 0 | Skip to Content | Kamphorst Lab | Home | Science | Our Team | Publications | Contact | Home | Open Menu | Close Menu"
+    },
+    {
+      "url": "https://www.laganalab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "50173653811a5e1ceed463d402684358554585c46588f395fd4a3ffe4988fdbf",
+      "excerpt": "Laganà Lab | Toggle navigation | about | (current) | publications | projects | people | ctrl k | Laganà Lab | Icahn School of Medicine at Mount Sinai | Icahn School of Medicine at Mount Sinai | 1470 Madison Avenue, Rm 5-107"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/james-j-manfredi",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "433c485eabc1270934081b05ba8f7d290fa59314b3a29e8bee8284b240909464",
+      "excerpt": "James J Manfredi | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://icahn.mssm.edu/research/labs/merad-laboratory",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bf65f224257f67241c0701e0d031c3df64be855c5a07c4cdf8a8a9a2dad8d209",
+      "excerpt": "Home Page | Menu | Skip to content | Menu | Home | Merad Laboratory | Search | Menu | Skip to content | Home | Click to Enter | Powered by"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/mulhollandlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5f43ca129362bd98c9f558771fffba742a5db8f00b065c9b499b430e9e9155a5",
+      "excerpt": "The Mulholland Lab | Menu | Skip to content | Menu | Home | Publications | Research | Mulholland Lab | icahn.mssm.edu | / | Inside Mount Sinai Blog | Search"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/oconnelllab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2cac8a5380672542cf65f3621bf317029155c780fcaa0d6b9f1f0a39819e9b59",
+      "excerpt": "| O'Connell Laboratory | Menu | Skip to content | Menu | Home | Projects | Publications | Team | O'Connell Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/panlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a06436a6eb263703f73ddb91b7f8191d0947b97fb3deb25384d4597933bbe702",
+      "excerpt": "Pan Laboratory | Menu | Skip to content | Menu | Home | Projects | Publications | Team | Pan Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/papapetroulab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "959f63aa7fcd91c0280136a1a854671775745595157b9c29298f599b8e65674b",
+      "excerpt": "Home - Papapetrou Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Research | Funding | Publications | Team | Opportunities | Select Page | Learning about blood cancers from human induced | pluripotent stem cells"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/parsonslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4f49ec19702da572412a64d36430eb2f3e70ca5af0a125b622f5930939ac1f0d",
+      "excerpt": "Parsons Laboratory | Menu | Skip to content | Menu | Home | Projects | Team | Parsons Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog | Menu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/pflegerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3406010deeca683838ac49483f7a1affab8cf18191335743b9bcf6b5e297187d",
+      "excerpt": "Pfleger Laboratory | Menu | Skip to content | Menu | Home | Projects | Publications | Pfleger Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog | Search"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/poulikakoslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e72ab71d481d583c440889df17c3263c4e2e95a1f75a001fae709c4d5f4864ef",
+      "excerpt": "Poulikakos Lab | Poulikakos Laboratory | Menu | Skip to content | Menu | Home | Projects | Publications | Team | Opportunities | Poulikakos Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "https://www.pulestonlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "df40bb69dc9d79b2af4085ca72f3f9553862e3d3d64430d9745816f2dbe71aae",
+      "excerpt": "Puleston Lab — Cancer, Immunology, Metabolism | Skip to content | PULEST | N | Lab | Cancer · Immunology · Metabolism | Research | Team | Publications | News | Research | Team"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/skobe/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c062c122c1fe743c2342e913aa60dce101b37edebdd2aa2278e068e3d2e3f66b",
+      "excerpt": "Skobe Laboratory | Facebook | X | Skobe Laboratory | Home | Projects | Publications | Team | Opportunities | Select Page | Home | Lymphatics and Cancer"
+    },
+    {
+      "url": "https://www.vabretlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3ba78c99b4a065882ab4dd00d43948e3db271e54a091de369019ae81f17f5392",
+      "excerpt": "Vabret Lab | Transposable Elements, Cancer & Aging | 0 | Skip to Content | Home | Research | Research overview | Designing Next-Gen Vaccines | Targeting Inflammation & Aging | Boosting Chemotherapy Through Immunity | Publications | Team | Lab Members"
+    },
+    {
+      "url": "https://wagenblastlab.com/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://wagenblastlab.com/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://wagenblastlab.com/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/yulab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6ef8b81e022792d9cc145ace0f2924f51ceefaeb83a3ba878a16df3d9d486d78",
+      "excerpt": "Yu Laboratory | Menu | Skip to content | Menu | Home | Projects | Publications | Yu Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog | Search"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/ableslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d6d99b5daf842df7a1a3fa1776e505a0dd715add8737fa9e73ed3d4dc6514469",
+      "excerpt": "The Ables Lab | The Ables Lab | Research | Funding and Awards | Projects | Team | Job Opportunities | Select Page | Ables Laboratory | Lab of Metabolic Psychiatry | Research | The goal of our research is to better understand the effects of chronic metabolic diseases, such as diabetes, on brain function. People with diabetes have double the rate of mental illness compared to those who don’t have di"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/akbarian-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1d7a2af4148d4d43db131ca0f9e387c430c3f4f55f69a7c79467e6dee2d242a4",
+      "excerpt": "Akbarian Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/bachilab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "678d5bbe4194390d8318c4314c246896421e44b009bff68fe83efb97e7156b98",
+      "excerpt": "Home - Bachi Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Research | Publications | Select Page | Early Life Adversity | How do biomarkers of early life adversity play lifelong roles in disease trajectory? | Psychosocial factors | What are the impacts of adverse and protective psychosocial factors on brain structure and function?"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/bernerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5bab245459ee692fed45086044bbcaab5c9eae12233400fd5c946c505ee1a618",
+      "excerpt": "Home - Berner Laboratory | Berner Laboratory | Research | Projects | Team | Collaborators | Funding | Participate | Jobs | News | Select Page | Berner Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/breenlab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7c79eca72fc21beb21fb5f7efb37b2ac52c642ee0404340b4e76c5a6027400f3",
+      "excerpt": "Breen Lab | Breen Lab | Home | Team | Research | Publications | Resources | Open Positions | Contact | Select Page | Breen Laboratory | Human Brain Genetics · RNA Biology · Precision Therapeutics"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/buxbaum-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f750359fe54b6bb7de552aaee656b52bd8e840eac8794a2a37a4b3484f221a40",
+      "excerpt": "Buxbaum Laboratory | Facebook | X | Icahn School of Medicine | Find a Researcher | Research Portal | Buxbaum Laboratory | Research | Current Projects | Team | Publications | News"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/charneylab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "18c6c37d13941ab40f551abce08e33449eb0d9ebeab9127d1a87055eadfb4fca",
+      "excerpt": "Charney Laboratory | Laboratory of Brain and Data Sciences | Research | Current Projects | Meet Our Team | Select Page | Charney Laboratory | We are fully staffed through 2026. Please check back in later this year for new opportunities! | The Brain and Data Sciences Lab | (Charney Lab) is known for using multiple types of genomic data to dissect the clinical features of schizophrenia and bipolar d"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/derubeislab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "06a3440d65b45f86ce889f039789fca4028196bfe186fdea53b6f6638fd21434",
+      "excerpt": "De Rubeis Lab | De Rubeis Lab | Research | Current Projects | Team | Publications | Current Openings | Funding | News and Events | Select Page | De Rubeis lab | We are interested in understanding the developmental defects resulting from disruptive mutations in novel high-risk genes identified from our ongoing large-scale genomic studies in autism (ASD) and intellectual disability (ID). We take a g"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/dewittelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "773ac41093156854d1451b0614cd22636e64c7d53311cf2c1edb9b7e239b739c",
+      "excerpt": "De Witte Laboratory | De Witte Laboratory | Research | Projects | Meet the Team | Select Page | De Witte Laboratory | Research | In the De Witte Lab we aim to understand how the immune system contributes to the development of psychiatric disorders, including schizophrenia, bipolar disorder, depression and autism. Although it is clear that these disorders are different from classical neuroinflammat"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/dracheva/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0baf3bbe01eb232b5677f9fd4bba5b2b57e23194bf00298462b9c60a9571b81f",
+      "excerpt": "Dracheva Laboratory | Dracheva Laboratory | Dracheva Laboratory | Our Research | Funding and Awards | Current Projects | Our Team | Publications | Select Page | Dracheva Laboratory | Our Research | We study cell-type-specific epigenetic regulation in the human brain in brain disorders, development, and evolution. | Stella Dracheva, PhD, Director"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/ferlandlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ff2991c8414260f292e2064dd0c0a3f0c5e65a4297ae9928151b76eebdcbba70",
+      "excerpt": "Home - Ferland Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Research | Team | Publications | Select Page | Ferland Lab | Cognition and Addiction Neuroscience | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/foss-feig-lab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "a2c8ece5bb29215499bdaabad27acb498b12abaabf277514e65b4b4c8ea0a972",
+      "excerpt": "Foss-Feig Laboratory | Foss-Feig Laboratory | Research | Publications | Team | Participate | Current Openings | News | Select Page | Research | Publications | Team"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/frangoulab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5532d64a53d5e50a845066e1edae9e00060573fadf03b476dd20bb27bbbc40fe",
+      "excerpt": "Frangou Laboratory | Frangou Laboratory | Research | Team | Projects | Publications | Select Page | Frangou Laboratory | Clinical Neuroimaging Studies (CNS) | Our Research | The Frangou Lab studies brain pathways and mechanisms associated with psychopathology across the lifespan and their association with the environmental and genetic context.  The lab has a dual focus on risk and resilience aimin"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/galynkerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "60b0b1de97b6c18e818cb61740901d331aad3c09db7eae6c0dedf3f4d47b7eac",
+      "excerpt": "Home | Galynker Lab | Galynker Lab | Home | Funding & Awards | Research Studies | Publications | Team | Resources | In the Media | Select Page | WELCOME TO THE MOUNT SINAI SUICIDE PREVENTION RESEARCH LAB | Directed by Dr. Igor Galynker, the Suicide Prevention Research Lab at Mount Sinai conducts clinical research focused on understanding the Suicide Crisis Syndrome (SCS): a negative cognitive-affe"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/goosenslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a48ff5a1b2604e321a08422cf2d3e1da1f48993360fcc2d1b309d3155ebc94f1",
+      "excerpt": "Goosens Lab for Biological Systems in Stress and Disease | Facebook | X | Icahn School of Medicine | Find a Researcher | Research Portal | Goosens Lab for Biological Systems in Stress and Disease | Home | Team | Select Page | Laboratory for Biological Systems in Stress and Disease | The Laboratory for Biological Systems in Stress and Disease studies the systems-level biology of emotional memory an"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/harony-nicolaslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "140fe21749fd49654f0a1d047b5770db846453ade84d08c4420f4d3f64e18b2b",
+      "excerpt": "The Harony-Nicolas Lab | The Harony-Nicolas Lab | Research | Team | Publications | Funding | Positions | Gallery | Select Page | Harony-Nicolas Lab | Research | Studies in our lab are focused on understanding the mechanisms by which autism-associated mutations lead to the manifestation of behavioral deficits. We specifically ask how these mutations affect brain networks that subserve social behavi"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/erin-hazlett-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "14b374ea38fba6847feb7847144ccf30883a13d0b58ea60a0a2b7e38596bd42a",
+      "excerpt": "Welcome | Our Research | Current Projects | Publications | Laboratory Members | Participant Recruitment | Journal Covers | Select Page | Hazlett Laboratory | Cognitive Psychophysiology Lab | Department of Psychiatry | Cognitive Psychophysiology Lab"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/hildebrandtlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d95122cc0a40261f917659423952f317ad6b45404edd8c9361073c86e9a39025",
+      "excerpt": "Hildebrandt Laboratory | Hildebrandt Laboratory | About Us | Research | Publications | Our Team | Contact Us | Select Page | Hildebrandt Laboratory | Welcome to the Hildebrandt Lab | The Hildebrandt Lab is dedicated to research of the neurobiology and treatment of eating, weight, and body image disturbance across the age spectrum. We use a mixture of neuroimaging, psychophysiology, neurocognitive,"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/hurd-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "138108b02d60eac6edd690884b05e95fbe22754cebd5191ae4361c2d1f0e8192",
+      "excerpt": "Hurd Lab | Neuroscience Labs - Icahn School of Medicine# | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/karkilab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9fa028e77b17c37ce4e26fc7d20f5216cf9fc0b0d9d34d4a4c60324e3d7cb709",
+      "excerpt": "Karki-Rajbhandari Lab | Karki-Rajbhandari Laboratory | Home | Research Areas | Team | News | Publications | Laboratory for Interoception and Metabolism Research | The BrainBody Lab investigates the continuous, dynamic interaction between the brain and the body. While traditional neuroscience has focused primarily on the brain, emerging evidence shows that physiological states—from metabolism to br"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/kimhy-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bef69503d85088963505abc4e486f9c44826de8d8b410e48df37625a793941c8",
+      "excerpt": "Home | Kimhy Laboratory | Kimhy Laboratory | Research | Director | Team | Postdoctoral Training | Studies | Funding | Publications | Join Our Team! | In the Media | Select Page"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/kosticlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d4ee93d5f85c6ebb3c8b91917af4db78bb7941702317822b7e0c405263a1df55",
+      "excerpt": "- Kostic Laboratory | Research | Funding and Awards | Projects | Collaborations | Team | News | Jobs | The Kostic Lab | Our Research | The Kostic Lab focuses on drug discovery and development in autism spectrum disorder (ASD). The lab’s main goals are to identify potential drug candidates for treatment of ASD by designing experimental strategies for testing in neuronal cell systems and animal mode"
+    },
+    {
+      "url": "https://www.bytesofminds.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3180e290ceff998fc2bbf27ab04664a6cc6b4e64e5699aeab9cb31d52f3a7c7e",
+      "excerpt": "Lin Lab - Bytes of Minds Lab | The Bytes of Minds Lab works on Neuro-AI and computational psychiatry: foundation | models for speech, language and behavior, neural interfaces, and clinical | AI that runs in production. | Led by Baihan Lin, professor at Mount Sinai; previously Google X, IBM Research, | Amazon and Microsoft Research. | Bytes of Minds Lab (translational Neuro-AI and computational psy"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/mahjanilab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a50de6d5e90858a0885297278871b9905f95b9b3afd59c59798f84a41952e0f2",
+      "excerpt": "Home - Mahjani Laboratory | Mahjani Laboratory | Research Projects | Team | Funding & Awards | Publications | Open Positions | Select Page | Developmental Psychiatric Genomics | (Statistical and Computational Genomics Laboratory) | Our Research | Mental disorders are multifactorial, emerging from complex interactions between biological and environmental factors. To understand these conditions, it "
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/morishitalab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "83a419c7a4ef04098b8a48f782f304eb4a7b9a52956458ef9e27a781c6ff0917",
+      "excerpt": "The Morishita Lab | The Morishita Lab | Research Interest | Open Positions | Biography | Publications | Team | Select Page | Morishita Laboratory | Lab of Perceptual, Cognitive & Social Development | Tweets by | morishih"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/morrislab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "deae1b1f785e802dff7fe1eaa0624007c1afe59f71147fe3f262ae9edf079c7f",
+      "excerpt": "Morris Laboratory | Morris Laboratory | Research | Projects | Funding & Awards | Team | Select Page | Morris Laboratory | The Cognitive and High-resolution Imaging in Psychiatry (CHIP) Lab | The Cognitive and High-resolution Imaging in Psychiatry (CHIP) lab | The Cognitive and High-resolution Imaging in Psychiatry (CHIP) lab was established in 2019 and has two major research streams. | The first s"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/mullinslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b289fa29bba7c0d570b313a2ee73f7f57dc62349b1a3bd32fc715d1bdcf08322",
+      "excerpt": "Mullins Lab - Mullins Lab | Research Summary | Current Projects | Team | Publications | Funding | Awards | Positions | Select Page | Mullins Lab | Psychiatric Genomics | Research Summary"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/nestler-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0b252bfed653e19373c1191549eb54fd6bc133b08fbbb4af62f4273e0e5980cb",
+      "excerpt": "Nestler Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/newcornlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "72edb8dab746d26d23d44e0a6bcb56341cf91f7be2a7490c896e1dd473efd0ca",
+      "excerpt": "Our Team | Icahn School of Medicine | Find a Researcher | Research Portal | Clinical Practice | Talks, Awards, Events | Contact | Announcements and Blog Postings | Select Page | Our Team | Jeffrey Newcorn – Psychiatry | Mount Sinai – New York | Professor Department of Psychiatry, Medical Director Division of ADHD, Learning Disabilities, and Related Disorders"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/parvazlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8918d8a39491d7fa17be6192870652ecd02fcc5cb456918e3fd98fce7a961ece",
+      "excerpt": "Parvaz Lab | Parvaz Lab | About | Team | Research | Participate | Publications | News & Updates | MAPlab | Select Page | Welcome to the MAP Lab! | Parvaz Laboratory"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/perez-rodriguez-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "84f03aa9e3406268a955447f49e646a8e62618e4819f5a4428f0bffa9e6eaa42",
+      "excerpt": "Perez-Rodriguez Laboratory | Perez-Rodriguez Laboratory | Research | Current Projects | Funding & Awards | Publications | Team | Select Page | Perez-Rodriguez Laboratory | Affective and Cognitive Therapeutics (ACT) | Our Research | Our research program investigates cognition, emotion processing and social functioning in serious mental illness, such as psychotic disorders and trauma-related disorde"
+    },
+    {
+      "url": "https://sinclaboratory.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e2994cb98439da9ca4c6b5ee1ab288178bfd9e59da48e92a6654b6427b85a9db",
+      "excerpt": "Home | SINC LAB | SOCIAL INTERACTION & | NEURAL COMPUTATION LAB | Info | Work | Team | News | Connect | We examine the neural, cognitive, and computational basis of social connection and interaction | The | Social Interaction & Neural Computation Laboratory | (PI:"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/robakis-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b534bd29230386f520692c97cb08bada21bdd80ea4808e648f053ef827befe3f",
+      "excerpt": "Robakis Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/rommel-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d16fb655c6e9a148bcaa3e2f52370f4dfe2edc23097960d0084930d804818953",
+      "excerpt": "Home - Rommel Lab | Rommel Lab | Home | Research | Funding | Contact | Generation C | About | Gen C Roadmap | FAQs | Follow Up Study (Generation C) | PEEPs"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/roussos-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "65f1bc268af35a903b32c88b4c334fb836f0cae6bb55b1e88f4ee704e238cca2",
+      "excerpt": "Home | The Roussos Lab | The Roussos Lab | Home | Projects | Publications | Lab Members | Resources | Biography | Awards & Honors | Funding | Open Positions | Contact Us"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/russo-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7630a1c3918f6f91721a0336d108524dd48fb66bae704f0575fbb5904a0d2728",
+      "excerpt": "Russo Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/schaefer-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3638ef9f6faaaa30a20bb394753b6e0ac2e7472b9214796b080759d6bd9cf522",
+      "excerpt": "Schaefer Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/schiller-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c951fe7b301b24695895a7691e8855bc70a7115d26146e70b30ec6a0fde03769",
+      "excerpt": "Schiller Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/siperlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ec1720f791121f9400a58ab3997cd8c6a574ece2d141a556ef5a742c08525521",
+      "excerpt": "Siper Laboratory | Siper Laboratory | Research | Funding & Awards | Current Projects | Publications | Team | Select Page | Siper Laboratory | Our Research | The Siper Lab | focuses on comprehensive characterization of children, adolescents and adults with neurodevelopmental disorders with a focus on sensory processing and biomarker discovery. Our long-term goal is to develop objective and reliable"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/sweis/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9fdb4436fc32533dd4dc43a2cdbfcb78d20ccc89bea1fcb70c88ae3c8c291d5d",
+      "excerpt": "Home - Sweis Laboratory | brian.sweis@mountsinai.org | Home | News | Research | Team | Publications | PI | Philosophy | Funding | Contact | Select Page"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/szeszkolab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6de1fbae382b66fec97054ac24b5c20f48efc15a15b06ae6879449f2d420daa7",
+      "excerpt": "Szeszko Laboratory - | About Our Research | Grants and Awards | Publications | Laboratory Members | Education Opportunities | Participant Recruitment | Location | Select Page | Szeszko Laboratory | Psychiatry Neuroimaging | Neural Circuitry"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/voloudakislab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "908077bbc8975e048dc096ac830f1e89f24113184b26977616f9876b3eae4ec2",
+      "excerpt": "Voloudakis Laboratory | Facebook | X | Icahn School of Medicine | Find a Researcher | Research Portal | Voloudakis Laboratory | Home | News | Voloudakis Laboratory | Select Page | Voloudakis Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/waterslab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c93465f68879d9e687e42545808bc02b720b17fc249cbbdd85c6e6c9baeea681",
+      "excerpt": "Home - Waters Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | About Us | Team | Clinic | Publications | Select Page | Psychophysiology and Neuromodulation | As the electrophysiology core at the Nash Family Center for Advanced Circuit Therapeutics, we use the tools of human neuroscience to advance treatment with deep brain stimulation. | Neurotechnology and Be"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/yehudalab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "235d6d8599c31c678601a318fd51c58bb421bf24c0c597e0d1eb81116d4f9fa9",
+      "excerpt": "About Us - Traumatic Stress and Psychedelic Clinical Research | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | About Us | Research | Publications | Team | Select Page | Traumatic Stress & Psychedelic Clinical Research | We conduct innovative clinical research to understand and treat trauma’s psychological and biological impacts, with a focus on PTSD, resilience, epigenetics, an"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments/medicine/research-office/medicine/genitourinary-cancer",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "fa8447993a793d9db0f8b2f8744e6df0e08aae6f9de44ce627cc71018b14fe4d",
+      "excerpt": "Page Not Found | Page Cannot be Found (404) | The page you are looking for may have been removed, had its name changed, or is temporarily unavailable. | Please try the following: | Retype the page address, making sure that it is spelled correctly. | Return to the | Icahn School of Medicine of Mount Sinai home page | and look for links to the information you want. | Return to the previous page and "
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/aberglab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8159cb601b86c8709df39c9cb0f0f5e6b2b9881ae8b7e701dc6be2fc6943e027",
+      "excerpt": "Aberg Lab | Menu | Skip to content | Menu | Home | Research | Clinical Trials | Grants | Meet the Team | Publications | Affiliations | Aberg Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/abul-husnlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5f7338a529770e48e9649284fb4e5c224286bf450b51a0e775f27611f9b0fe40",
+      "excerpt": "Home | Abul-Husn Laboratory | Abul-Husn Laboratory | Home | Lab Members | Publications | Funding | Press Room | Contact Us | Positions | Select Page | The Abul-Husn Laboratory | The Abul-Husn lab evaluates the impact of human genetic variation in large clinical care cohorts, and translates genomic research into clinical care for diverse populations."
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/aguirre-ghisolab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "7bca430dff3a6c8c03cbc145c08954b26929b5131cdba97787a92ef8f04f1dd1",
+      "excerpt": "Page not found – Laboratories – Icahn School of Medicine at Mount Sinai | Home | Select Page | Home | No Results Found | The page you requested could not be found. Try refining your search, or use the navigation above to locate the post. | Like Us on Facebook | Follow Us on Twitter | Tweets by @IcahnMountSinai | Facebook | X | ©2026 Icahn School of Medicine at Mount Sinai"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/akarlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5dd534e9c8324f8d3658e7627f7a205bd6aa22be24c94366f3f43df0d6c1bcda",
+      "excerpt": "Akar Laboratory | Menu | Skip to content | Menu | Home | Meet the Team | Research | Areas of Interest | Ongoing Research Projects | Collaborators | Grants & Funding | Publications"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/alexandropouloslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9b4f3d6794836423695bab03a488c3834403216ff9cc324494ae78a60d697d27",
+      "excerpt": "Alexandropoulos Laboratory | Menu | Skip to content | Menu | Home | Research | Thymus | Liver | Gut | Meet the Team | Publications | Affiliations"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/bansallab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3c79373a9eb9a809c73d4616494eb158a2e847df6548d2bfb9b514c646408083",
+      "excerpt": "Home - Bansal Lab | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Research | Publications | Affiliations | Select Page | Dr. Bansal lab | Our work relies heavily on the use of primary human liver cells derived from both non-HIV infected and HIV-infected patients undergoing liver resection or transplant and is complemented using relevant cell lines. | Welcome to t"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/bhardwajlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "80a29e85f01fc1e23772be7ceb7bb0551b93ac9ec55e1047c91c0ffb05ab5f1a",
+      "excerpt": "THE BHARDWAJ LAB | Menu | Skip to content | Menu | Home | About Nina Bhardwaj MD PhD | Meet the Team | RESEARCH | Natural Killer cell dysfunction in human solid tumors | Myeloid cell-mediated resistance to immune checkpoint blockade | NK and T cell dysfunction in HPV-related malignancies | T cell responses to Tumor antigens"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/margarethbaron-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "74b767f71c189cd9f1573b4bc528670446bc0dc4f72f898b9f4377e197caee02",
+      "excerpt": "Margaret Baron Lab | Facebook | X | Margaret Baron Lab | Home | About Us | Background Information | Awards and Honors | Affiliations | Research | Meet the Team | Research Opportunities"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/beckerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e88abfb18f0c8c87b3c197ff31694db212c52f4c7e5fe02f5c8b12e810a33daf",
+      "excerpt": "Becker Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Publications | Affiliations | Becker Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/bchenlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6fde630a5df3a42a0a3c281802a9f1dd1b48cb3a7a322cd98e9b98db9815e559",
+      "excerpt": "Benjamin Chen Laboratory | Menu | Skip to content | Menu | Overview | Projects | Team | Publications | Videos | Affiliations | Benjamin Chen Laboratory | icahn.mssm.edu"
+    },
+    {
+      "url": "http://icahn.mssm.edu/research/labs/bioinformatics-zhang-laboratory",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5cf26e4d2add95ed0d403e96a0a67f3e9dc8b987d80a41f8f26dd89f3303e6ca",
+      "excerpt": "Zhang Laboratory | Menu | Skip to content | Menu | Home | Research | Applications | Resources | Services | Projects and Grants | Publications | Meet the Team"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/bishuang-cai-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ddab3e4a04c750572406faf36697fba363ae16d8f98f0fadd4d6fff7e949b7f5",
+      "excerpt": "Bishuang Cai Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Recent Publications | News | Bishuang Cai Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/bouvierlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7f58895e98d025c47c3923c98435de387b8474ca3d3858251ab60260f6bf766b",
+      "excerpt": "Bouvier Lab | Menu | Skip to content | Menu | | Home | |   About us | | Research | |   People | |  Nicole M. Bouvier, M.D. | |   Publications | | Outreach | Bouvier Lab"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/andrea-branch-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c2b1dd92f43a1018ba50a5fe0383eed851d61bde398165796cd256f0f582b91b",
+      "excerpt": "Home - Andrea Branch Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Research | Publications | Select Page | Branch Lab Home | Welcome to Dr. Andrea Branch’s lab. We are in the Department of Liver Diseases of the Icahn School of Medicine at Mount Sinai. | Branch Lab Home | Welcome to Dr. Andrea Branch’s lab. We are in the Department of Liver Diseases o"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/brodylab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6ad846348d5e9bb3fa8fa5859eb9bcf898a90d9fe68e7c1454af2a06608fbe8",
+      "excerpt": "Brody Lab | Home | About Us | Contact Us | Publications | Research | Team | Select Page | Brody Laboratory (Joshua Brody, MD) | in situ vaccination for lymphoma | Fox 5 WNYW interview | Sanjay Gupta MD interview"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/buettnerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8ded529f1c82163ea6e33cb1ac82436314a7f63312a07769ac262e8d2fdc8790",
+      "excerpt": "Buettner Laboratory | Menu | Skip to content | Menu | Home | About Us | Research and Grants | Recent Studies | Recognitions | Publications | Meet the Team | Affiliations"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/campbell-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2c26041db0829aa90c8f255463e43f14deb09fbc6a745b3bfed7d9f6c2584032",
+      "excerpt": "Campbell Laboratory | Menu | Skip to content | Menu | Home | Research | Grants | Clinical Trials | Meet the Team | Publications | Affiliations | Campbell Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/ctrulab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "46015219b170523498b2cbe7cba367e7ebde949bc4bf100891a2e569a3357261",
+      "excerpt": "Clinical and Translational Research Unit | Menu | Skip to content | Menu | Home | Our Team | Program Leadership | Affiliated Faculty | Staff | Trainees | Projects | Publications"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/cohenlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "67bf50e2a171ec374ee3d8212c04f8be56fab65bde1d5cd5e414790dc1d1c1b1",
+      "excerpt": "Cohen Laboratory of Novel Biotherapies | Menu | Skip to content | Menu | Home | Research | Grants | Clinical Trials | Mouse Protocols | Meet the Team | Current Openings | Publications"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/cravdedilab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "768e3b06c67e67a0b93949c5e1149987396f8565ae290a7e01aaa456551dcf99",
+      "excerpt": "Page not found – Laboratories – Icahn School of Medicine at Mount Sinai | Home | Select Page | Home | No Results Found | The page you requested could not be found. Try refining your search, or use the navigation above to locate the post. | Like Us on Facebook | Follow Us on Twitter | Tweets by @IcahnMountSinai | Facebook | X | ©2026 Icahn School of Medicine at Mount Sinai"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/cunningham-rundles-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b847045f6a86cf9190385a27aa9971b415364e9f7cdcd021f161bc67118e461e",
+      "excerpt": "Cunningham Rundles Lab | Cunningham Rundles Lab | Password | Remember Me | --- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) --- | 'Cunningham Rundles Lab' -> https://labs.icahn.mssm.edu/cunningham-rundles-lab/"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/daehnlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a494add056107b36c684ed571e986c69b381ca8cfb1eb75d767aec1282b1b251",
+      "excerpt": "Daehn Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Publications | Funding | Media | Affiliations | Daehn Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/davieslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "46600604a0cc9c7d6713271d67581dcb438cfa46e02ddc446e3469c41135cdc4",
+      "excerpt": "Davies Laboratory | Menu | Skip to content | Menu | Home | Meet the Team | Past  Lab Members | Collaborators | Research | Grants | Publications | Posters"
+    },
+    {
+      "url": "http://faithlab.mssm.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f35a8eb185ec66d7f8dd8175362bed461c43896667b73cdb281be27cb407389b",
+      "excerpt": "Faith Laboratory in the Icahn School of Medicine at Mount Sinai | Home | Publications | People | Resources and Facilities | Contact | Welcome | We are developing and applying experimental and computational tools understand gut microbiota microbiota structure and function to develop live defined microbial therapeutics. | Areas of interest to the laboratory include: | understanding the influence of "
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/federmanlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "343c7d55e923d728c7c86d6a36d3fcdb3ccfbf723bd1f7b4eada0916ce3917ae",
+      "excerpt": "Federman Laboratory | Menu | Skip to content | Menu | Home | Research | Grant Funding | Meet the Team | Publications | Recognitions and Awards | Affiliations | Federman Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/ferraralab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b996833b1edbab87bd3d6e144be76a8ee23b19fe5dc03bebd877ca49a9d102d7",
+      "excerpt": "Home - Ferrara Bone Marrow Transplantation Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Leadership | Team | Publications | Contact Us | Select Page | Welcome to the MAGIC Consortium & Ferrara Lab! | Projects | The current projects in the Ferrara Laboratory investigate graft versus host disease (GVHD) using two different approaches: Biomarkers of GVHD and M"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/fribourglab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1195a4fa72b83eb9c8cf7c1820a7a3ac2122f3ab9053add33c03eb76b87f45cc",
+      "excerpt": "Fribourg-Casajuana Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Affiliations | Fribourg-Casajuana Laboratory | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/friedmanlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0140a98dff3dde9654511d6a92718900a14672aac865c62abf9edce1499ac6f2",
+      "excerpt": "Friedman Laboratory | Menu | Skip to content | Menu | Home | About Us | Current Projects | Meet the Team | Recognition and Achievements | Representative Publications | Conference Schedule | Facilities"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/gallagherlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4fb39ddd0f97e9c1e7291d9fa89d4aedc354d4bec4f48714f749ac0e0cab390c",
+      "excerpt": "Welcome the Gallagher Lab - Gallagher Lab | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Welcome | Grants | Publications | Team | Affiliations | Select Page | Welcome to the Gallagher Lab | The Gallagher research team includes translational researchers focused on resolving real-world clinical challenges using cutting-edge scientific techniques, and clinician-researchers who i"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/garciaocana-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "63ec5df93455d5a1f1adb0eaa246c2a09f4aa4250b290bf54873840c7a3f5e18",
+      "excerpt": "Garcia-Ocana Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Publications | Funding | Affiliations | Garcia-Ocana Laboratory | icahn.mssm.edu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/germainlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3699f9262b2a98b474fe8a3cf4d807c36aa8c7cf12158302ee650c1da395c273",
+      "excerpt": "Germain Lab | Menu | Skip to content | Menu | Home | Research | Mitochondrial Unfolded Protein Response | Proteasome activity mapping reveals sex and tissue specific differences in proteostasis | Pregnancy and Breast Cancer | Developing Novel Strategies to Improve Endocrine Therapy of Breast Cancer: Bench to Clinic | The Team | Principal Investigator"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/ginzburglab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dd77d329d3729cf8694012974909d942a8793e396bf77a2fada8fc5fc7a1245b",
+      "excerpt": "Ginzburg Laboratory | Menu | Skip to content | Menu | Home | Research | Funding | Publications | Meet the Team | Opportunities | Affiliations | Ginzburg Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/gulkolab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f36414b3e1c72f8c78758f027c96bb6476249743defa2d87b6438bb92cd4857e",
+      "excerpt": "Gulko Laboratory | Menu | Skip to content | Menu | Home | About Us | Research | Grants | Recent Publications | Meet the Team | Affiliations | Current Openings"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/helab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "89e9b422f26fd01110c29de3766320d73ee3ebb719d73b416ff6a729b8ef5507",
+      "excerpt": "He Laboratory | Menu | Skip to content | Menu | Home | About Us | Research | Clinical Trials | Grants | Meet the Team | Publications | Affiliations"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/heegerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "157425fc70efb27710cecaeab4136eb760f565d6c32bd9e35ee970651a60ab07",
+      "excerpt": "Heeger Lab | Menu | Skip to content | Menu | Home | About Us | Calendar | Publications | Related Resources | Research | Team | Heeger Lab"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/hioelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1c393e4b71152fb3934e35939a834b529cf4f42d4eff6be095e4c3256cdae475",
+      "excerpt": "Hioe Laboratory | Menu | Skip to content | Menu | Home | About Us | Research | Grants | Meet the Team | Publications | Affiliations | Memberships and Editorial Positions"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/hooklab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cc7ca70f0fae3f2d0383c4ab1a6113bb51333420c953614673c961c8599f7a94",
+      "excerpt": "Hook Laboratory | Menu | Skip to content | Menu | Home | Research | Publications | Affiliations | Current Openings | Hook Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "http://www.hoshida-lab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f3039fc674ee2daac7366b9122cf5de51bd428258fb3df4ad354e54eb1626cea",
+      "excerpt": "HOSHIDA LAB - HOME | HOME | MEMBERS | PUBLICATIONS | CONTACT | POSITIONS | ​​ | HOSHIDA LAB | Liver Tumor Translational Research Program | Precision medicine approaches for management of chronic liver diseases | We are multidisciplinary team of clinicians and scientists, focusing on liver cancer risk-predictive molecular biomarkers specific to clinical contexts (ex. geographic region, liver diseas"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/irielab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a74bd146ce74a9dd76d12900c15b7db175eadcb71fc403d7c7587a0be2f690b8",
+      "excerpt": "Irie Laboratory | Menu | Skip to content | Menu | Home | Research | Grants | Clinical Trials | Publications | Awards | Meet the Team | Affiliations"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/ishikawalab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "25330436fc30234be808a1e54156bfd6388f8a5867636a1fa3429f30e979ccf7",
+      "excerpt": "Ishikawa Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Mission | Animal models | News! | Publications | Book Chapters"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/kaufmanlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "65156efa0dab727eec0a7733fe811f674a4399215a3aa5908a702c52404ce439",
+      "excerpt": "Kaufman Laboratory | Menu | Skip to content | Menu | Home | Research | Meet Our Team | Publications | Affiliations | Kaufman Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/kholab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f1976c9f4eb95bb2a923a90060857d825d6039882010974de5f8b503b4d8a82b",
+      "excerpt": "Kho Laboratory | Menu | Skip to content | Menu | Home | Research | Grants | Meet the Team | Publications | Affiliations | Kho Laboratory | icahn.mssm.edu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/kovaciclab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "792954546b684b10db5ff72875a4b40fba72a644e52e43893acce2f3c3d23e9f",
+      "excerpt": "Kovacic Laboratory | Menu | Skip to content | Menu | Home | About Us | Projects | Publications | Meet the Team | Affiliations | Kovacic Laboratory | icahn.mssm.edu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/lebechelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f5703ab8a535f5988ab898210e441ec51c57c55c86e46e7ff6a19aff6529238c",
+      "excerpt": "The Lebeche Laboratory | Menu | Skip to content | Menu | Home | About Us | Research | Meet the Team | Publications | Affiliations | Contact Us | The Lebeche Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/leroithlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e65e1d77196c83f3331f3108dca763134c367871aa510bb49c96017f62e578af",
+      "excerpt": "LeRoith Laboratory | Menu | Skip to content | Menu | Home | Grants | Publications | Meet the Team | Affiliations | LeRoith Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/levinelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a161be38edfaab27f41103c0fc4c1fb7e06bf77880fc7bb1d636cfef56e9697d",
+      "excerpt": "Levine-Kirschenbaum Prostate Cancer Translational Research Laboratory | Menu | Skip to content | Menu | Home | About Us | Meet the Team | Calendar | Publications | Affiliations | Related Resources | Levine-Kirschenbaum Prostate Cancer Translational Research Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/liralab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "af7e8248c1ed16999a91165f16b1034ac078fabc1c213db767206745d3d6373a",
+      "excerpt": "Home | Menu | Skip to content | Menu | Home | Our Research | Grants | Publications | Meet the Team | Current Openings | Affiliations | Lira Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/llovetlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a55527ec1bb9ad14f89d926e757d0ad3b54059472ea147ab42c8d8295e891cde",
+      "excerpt": "Llovet Lab | Menu | Skip to content | Menu | HOME | ACHIEVEMENTS AND PUBLICATIONS | LIVER CANCER CONSORTIUM | MEET THE TEAM | AFFILIATIONS | Llovet Lab | icahn.mssm.edu | /"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/lucaslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9586f30ef1932e4befbf9a066d6a80ed94b050c508b5d1af6ea3bdd4f3e2acd0",
+      "excerpt": "Lucas Laboratory | Menu | Skip to content | Menu | Home | Research | Research Categories | Meet the Team | Publications | Awards | Affiliations | Lucas Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/mehandrulab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0b3f7c24495a78aa8bfaa04a7be1b56e3c60c9443495233d67a17466f49874c7",
+      "excerpt": "Mehandru Lab | Menu | Skip to content | Menu | Home | Meet the Team | Selected Publications | Alumni | Mehandru Lab | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/meradlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "53052def1c4aa92aa3ae37ce50cf2d6039a6026688ec4b0b26e3bed621a56b22",
+      "excerpt": "Home Page | Menu | Skip to content | Menu | Home | Merad Laboratory | Search | Menu | Skip to content | Home | Click to Enter | Powered by"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/migliacciolab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "4e363efb5922a25187cd864a69023ef5eae9f1cab22167791b80e320493f4da3",
+      "excerpt": "Page not found – Laboratories – Icahn School of Medicine at Mount Sinai | Home | Select Page | Home | No Results Found | The page you requested could not be found. Try refining your search, or use the navigation above to locate the post. | Like Us on Facebook | Follow Us on Twitter | Tweets by @IcahnMountSinai | Facebook | X | ©2026 Icahn School of Medicine at Mount Sinai"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/millerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6f5d7d9caba0a93b401e5bfe0b84e81214883fe5f84d5ebbabcdcf17abec0535",
+      "excerpt": "Miller Laboratory | Menu | Skip to content | Menu | Home | About Us | Research | Grants | Past Research | Meet the Team | In the News | Publications"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/murphylab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b3831937b7b000fcb8dc65a64e87c0b4128c2ecdbcafe5ab0546f0ad08d528e7",
+      "excerpt": "Murphy Laboratory | Menu | Skip to content | Menu | Home | About Us | Research | Grants | Clinical Trials | Meet the Team | Publications | Awards and Honors"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/potashlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "21c87f8f98db7b215cd3e4cdcb1f51ea964414e677214ef38a71c4ffd313e5db",
+      "excerpt": "Potash Laboratory | Menu | Skip to content | Menu | Home | Research | Publications | Meet the Team | Affiliations | Potash Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/powell-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "076e52978a6449431f41f36f7607769aca4585084a24ce1217d7c38608851992",
+      "excerpt": "Charles Powell Laboratory | Menu | Skip to content | Menu | Home | About Us | Affiliations | Calendar | Clinical Trials | Grants | Lab Life | Meet the Team"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/rebecca-powell-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e995232178d848f010fdd25a1f351875030e45f1e13eddffdbe05fdaf639fd26",
+      "excerpt": "The Mount Sinai Human Milk Lab - PI: Rebecca L. Powell, PhD, CLC | Menu | Skip to content | Menu | Our research | The Mount Sinai Human Milk Lab | icahn.mssm.edu | / | Inside Mount Sinai Blog | Menu | Skip to content | Our research"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/scottlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "52f4bec5724dd31675a9db6b7a7db0d72520ba7da094ab92c75d7429258d5de9",
+      "excerpt": "Scott Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Publications | Affiliations | Scott Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/shihlaboratory/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "c69ce343a2fb29108caea6a63e86061b55ac1545c4685d5e8b886a0b98eeb980",
+      "excerpt": "Page not found – Laboratories – Icahn School of Medicine at Mount Sinai | Home | Select Page | Home | No Results Found | The page you requested could not be found. Try refining your search, or use the navigation above to locate the post. | Like Us on Facebook | Follow Us on Twitter | Tweets by @IcahnMountSinai | Facebook | X | ©2026 Icahn School of Medicine at Mount Sinai"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/sialab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f940ac45a3fde6d70f3cb96b68f2939ae361db734195abc67e9a52e5e383b3bc",
+      "excerpt": "Sia Laboratory | Menu | Skip to content | Menu | Home | Research Themes | Investigator | Meet the Team | Recent Publications | Affiliations | Current Openings | Sia Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/sidilab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9113ae3c2fb111c7160976f9f52ba448e9c277c69cbb69db289ccc31d0b29f09",
+      "excerpt": "Sidi Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Publications | Affiliations | Sidi Laboratory | icahn.mssm.edu | /"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/sigellab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "63784bfad4c7d36ef867ff70b1b4c1804a29135159501a75e6fddc5bf8a28922",
+      "excerpt": "Welcome to the Sigel Laboratory - Keith Sigel Lab | Menu | Skip to content | Menu | Home | Research | Meet the Team | Affiliations | Keith Sigel Lab | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/stanleylab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "57fe69cfbd85a9918dae798629e655a5c1c12e34a6d257877380bf04a4b08fc3",
+      "excerpt": "Stanley Laboratory | Facebook | X | Icahn School of Medicine | Find a Researcher | Stanley Laboratory | Home | Meet the Team | Publications | News | Select Page | Welcome to the Stanley Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/stewartlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a4344b685579df60ff5e8b55282cd80d912950febccbcfe7d6d4d94f1eba0b47",
+      "excerpt": "Stewart Laboratory | Menu | Skip to content | Menu | Home | About Us | Research | Grants | Clinical Trials | Meet the Team | Publications | Affiliations"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/swartzlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f5a4ccddfb303a7131e240545cccc4cbb38f943812a3a656a43665c99299b105",
+      "excerpt": "Home - Swartz Laboratory | Icahn School of Medicine at Mount Sinai | Home | Research | People | Publications | Join Us | Select Page | Understanding inflammation in people with HIV | We study why inflammation persists in people living with HIV on effective treatment and how to protect their long-term health. | Explore our research | What we study"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/swirskilab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ba0991af6a75ddd77fbca7250bbb062eebc720b7c96d033171a2d5f4c5ce074f",
+      "excerpt": "Swirski Lab Team - Swirski Lab | Menu | Skip to content | Menu | Home | Lab Fun | Research | Effects of diet on hematopoiesis and inflammation | Sleep-instructed adaptive immune responses in cardiovascular disease | Stress and Cardiovascular Disease | Stress-induced modulation of B cell function in Cardiovascular Disease | Infection and Cardiovascular Disease"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/vasavadalab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1f0e53f6c9714e6a1645d623935f0998894ebdf2d540bf03283b4b322eed004c",
+      "excerpt": "Research Portal |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/villanueva-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "11d01138dfd79805bd7a807cc4a36429fa118f743db5677e0d368fb93f3d6d3d",
+      "excerpt": "Villanueva Lab | Menu | Skip to content | Menu | HOME | ABOUT LIVER CANCER | RESEARCH THEMES | TEAM | PUBLICATIONS | JOB OPENINGS | Villanueva Lab | icahn.mssm.edu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/volskylab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "67babec5a6141e0c0ab40e563546fe0d2866d021dc122d1d0127a37f18fcf459",
+      "excerpt": "Volsky Laboratory | Menu | Skip to content | Menu | Home | Research | Grants | Meet the Team | Publications | Affiliations | Volsky Laboratory | icahn.mssm.edu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/watanabelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6c8dfeeba69dfdb9189f98f07e6fd33e408f85c3baa7be73d0712547f8eebd68",
+      "excerpt": "Watanabe Laboratory | Menu | Skip to content | Menu | Home | Research | Meet the Team | Projects | Publications | Affiliations | Grant Supports | Job Opportunities"
+    },
+    {
+      "url": "http://icahn.mssm.edu/research/labs/weber-laboratory",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0f39a99d35006c31bd54a6d19a11b19c365a0571e250383c52ab2538f0c7ab9e",
+      "excerpt": "Weber Laboratory | Menu | Skip to content | Menu | Research Overview | Research Projects | Team | Publications | Groundwork for Gene Therapy | Contact Info | Weber Laboratory | icahn.mssm.edu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/wisniveskylab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a2e8385c9e05930ed667ea3f2cf764417a592f6d5b5407c5c1e45ac6c8484206",
+      "excerpt": "Wisnivesky Laboratory | Menu | Skip to content | Menu | Home | Research | Current Grant Funding | Meet the Team | Publications | Recognitions and Awards | Affiliations | Wisnivesky Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/zangilab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d71a8d079e5572af65dc7e7cae9e8ede5446f94638b1d7f9cf41e99c9bbb9395",
+      "excerpt": "Home - Zangi Lab | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Current Projects | Publications | Team | Select Page | Welcome to the Zangi Lab | Dr. Lior Zangi’s Laboratory was established in 2014 on the 7th Floor of the Hess Building. The Zangi lab’s research is centralized around Modified mRNA (modRNA) is an attractive and novel in vivo gene delivery method that all"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/zolla-paznerlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7665214705392dfdcb2ffc6a50de8a41cc01ba4d6638f4b8b0cbe71e2341d49f",
+      "excerpt": "Zolla-Pazner Laboratory | Menu | Skip to content | Menu | Home | About Us | Research History | Graduate and Postdoctoral Studies | Early Work | Grants and Memberships | Research Projects | Areas of Interest"
+    },
+    {
+      "url": "https://foudalab.weill.cornell.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a3c06eb20a07b17a9ebfddc1b6d72be85a41665057fe540a30fa4c73e75011bf",
+      "excerpt": "Fouda Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://kuhnandliulab.weill.cornell.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1199ef3b047a1c887a770ce653f060c259c84e52f0b27964005ca68e81c1aa94",
+      "excerpt": "Kühn & Liu Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://lydenlab.weill.cornell.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3d7f008fff31a68883ab5d74ed940b9d9b5e64679e62447be287445577321b0c",
+      "excerpt": "Lyden Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://piri.weill.cornell.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b515c3775ad0a1bee1fa2738d9b40275e9b6fb7a6ce9056135d6dd144fcfd797",
+      "excerpt": "The Perinatal Intergenerational Research Institute (PIRI) at Weill Cornell Medicine | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://www.permarlabwcm.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "18202893046efdb8839c6cf4d3e5dd75c2332eba1fedbd366c9a84e68bd153ba",
+      "excerpt": "Permar Lab | 0 | Skip to Content | Permar Lab | Our Team | Contact | Research | Our Research | Funding | Publications | Lab Happenings | Social Events"
+    },
+    {
+      "url": "https://rothlab.weill.cornell.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0a18b5e43588da7f2235ec4ba3c6aefd9ff73b970054c514a80b99c5f9604ce7",
+      "excerpt": "Roth Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://zeng-lab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bafec73b668fadab6b2479123d73026a1b834241f4a51761eab7947a1b44b218",
+      "excerpt": "Melody Zeng Lab | 0 | Skip to Content | Home | Research | People | Publications | News | Funding | Join Us | CONTACT | Open Menu"
+    }
+  ]
+}

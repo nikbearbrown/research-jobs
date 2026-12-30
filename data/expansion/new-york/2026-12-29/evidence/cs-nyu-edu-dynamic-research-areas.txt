@@ -1,0 +1,433 @@
+NYU Computer Science Department
+Research Areas
+Computational Biology and Health
+Computational Biology and Health uses mathematical, statistical, and machine learning techniques to solve problems arising in biological and biomedical research. Some of the focus areas include medical imaging, electronic health records, structural biology, and molecular biology.  Our research groups collaborate with a number of other departments and schools inside NYU, including Biology, Chemistry, Neuroscience, and the School of Medicine.
+Faculty
+Sumit Chopra
+Rumi Chunara
+Rob Fergus
+Juliana Freire
+Eran Halperin
+Robert Krueger
+Romain Lopez
+Bhubaneswar Mishra
+Onur Mutlu
+Rajesh Ranganath
+Oded Regev
+Tamar Schlick
+Dennis Shasha
+Hao Su
+Lakshminarayanan Subramanian
+Erdem Varol
+Computing Systems (Architecture, Networking, Operating & Distributed Systems)
+Systems and networking research explores how to structure the basic software running on individual computers and how to coordinate between different computers. Significant challenges include how to support increasing numbers of processors in modern computer systems, leverage the many embedded and mobile computing devices, creating lightweight virtualization technologies, and build services that scale to a global audience.
+Faculty
+Justin Cappos
+Jinyang Li
+Onur Mutlu
+Aurojit Panda
+Theodore Rappaport
+Brandon Reagen
+Dennis Shasha
+Anirudh Sivaraman
+Lakshminarayanan Subramanian
+Michael Walfish
+Weiyang "Frank" Wang
+Sai Qian Zhang
+Research groups
+Systems Research Group
+Center for Technology and Economics Development
+NYU Wireless
+Courses and Seminars
+CSCI-GA.3250 Honors Operating Systems
+CSCI-GA.2621 Distributed Systems
+CSCI-GA.2620 Networks and Mobile Systems
+Cryptography
+Faculty
+Marshall Ball
+Nir Bitansky
+Joseph Bonneau
+Benedikt Bünz
+Yevgeniy Dodis
+Fermi Ma
+Tony Metger
+Sunoo Park
+Oded Regev
+Research groups
+NYU Crypto & Sec Group
+Seminars
+NYU Cryptography and Security Seminar
+Data Management and Mining
+Faculty
+Martin Farach-Colton
+Juliana Freire
+Onur Mutlu
+Dennis Shasha
+Julia Stoyanovich
+Torsten Suel
+Formal Methods, Verification, and Programming Languages
+The long-term goal of the formal methods group is to increase the reliability of hardware and software systems by providing tools and techniques for the analysis of these systems. In formal analysis, a mathematical model of a system is developed, which can then be used to prove properties of the system or to discover bugs in the system when the proof fails. The activities and interests of the formal methods group cover a broad spectrum, from the study of mathematical foundations in programming languages and logic, to the implementation of verification tools and the application of these tools for proving the correctness of computer systems.
+Faculty
+Patrick Cousot
+Thibault Dardinier
+Evan Johnson
+Joseph Tassarotti
+Sam Westrick
+Thomas Wies
+Research groups
+Analysis of Computer Systems Group
+Courses and Seminars
+Formal Methods Seminar
+CSCI-GA.3110 Honors Programming Languages
+Graphics, Vision, User Interfaces, and Games
+Researchers in Computer Graphics work on computational and mathematical techniques for creating and manipulating computer representations of real and virtual objects and making images of such objects. The main directions of computer graphics research at NYU include animation, geometric modeling, physically-based simulation and computational photography.
+The area of Computer Vision is concerned with algorithms and theory necessary to extract information from visual data (images, video, range scans, stereo images, 3D MRI and CAT scan data etc). There is a growing overlap between computer vision and graphics research, as the data acquired from images and video is increasingly used in computer graphics applications.
+Within games research, topics include AI for game-playing, adaptive non-player characters, player modeling, and procedural generation of game content.
+Faculty
+Rosanna Bellini
+Chen Feng
+Rob Fergus
+David Fouhey
+Juliana Freire
+Davi Geiger
+Gizem Kayar
+Robert Krueger
+Yann LeCun
+Daniele Panozzo
+Kenneth Perlin
+Mengye Ren
+Claudio Silva
+Hao Su
+Qi Sun
+Jimin Tan
+Julian Togelius
+Paul Torrens
+Ed K Wong
+Saining Xie
+Denis Zorin
+Research groups
+Future Reality Lab
+Geometric Computing Lab
+CILVR Lab (Computational Intelligence, Learning, Vision, and Robotics)
+Game Innovation Lab
+Courses and Seminars
+CSCI-GA.2270 Computer Graphics
+CSCI-GA.2271 Computer Vision
+CSCI-GA.2565 Machine Learning
+Machine Learning
+Machine learning is concerned with developing of mathematical foundations and algorithm design needed for computers to learn, that is, to adapt their responses based on information extracted from data. For example, learning algorithms may allow a robot to navigate an unknown environment, improving its performance as it acquires more and more data, or a voice-controlled system to improve its recognition of a person's speech after analysis of a sufficient number of samples. Machine learning techniques draw on many fundamental areas from statistics to theoretical computer science, and are used in a broad variety applications: robotics, speech analysis, health care, finance, computer games, handwriting recognition to name just a few.
+Faculty
+Hasan Aljabbouli
+Anasse Bari
+Juan Pablo Bello
+Emily Black
+Joan Bruna
+Kyunghyun Cho
+Sumit Chopra
+Rumi Chunara
+Greg Durrett
+Rob Fergus
+David Fouhey
+Juliana Freire
+Davi Geiger
+Eran Halperin
+Chinmay Hegde
+Pavel Izmailov
+Gautam Kamath
+Yann LeCun
+Qi Lei
+Romain Lopez
+Mehryar Mohri
+Daniel Neill
+Juan Perdomo Silva
+Lerrel Pinto
+Foster Provost
+Rajesh Ranganath
+Mengye Ren
+Benjamin Riviere
+Pratyusha Sharma
+Claudio Silva
+Hao Su
+Matus Telgarsky
+Julian Togelius
+Weiyang "Frank" Wang
+Andrew Gordon Wilson
+Saining Xie
+Sherry Yang
+Matthew Zeidenberg
+Sai Qian Zhang
+Research groups
+Center for Data Science
+CILVR Lab (Computational Intelligence, Learning, Vision, and Robotics)
+Courses and Seminars
+CSCI-UA.0473 Introduction to Machine Learning
+CSCI-GA.2569 Inference and Representation
+CSCI-GA.2565 Machine Learning
+CSCI-GA.2572 Deep Learning
+Natural Language, Speech Processing, and Knowledge Representation
+The amount of text which is available in electronic form is growing at an explosive rate. In addition to the web, large quantities of text are being collected for medical, legal, commercial, and scientific applications. But the tools for getting the information we need out of this text are still quite primitive. Our research groups in natural language processing are building systems to extract specific information from large text collections, and to present it in the user's preferred language. A closely related area, speech processing, deals with coding, synthesis and extraction of information from speech signals.
+Natural language processing has a long history at NYU. The Linguistic String Project was one of the pioneers in natural language processing research in the United States. The Proteus Project focuses on automatically learning the linguistic knowledge needed for information extraction and machine translation. It has developed extraction systems in English and Japanese, and a series of language-independent translation models. It also conducts a wide range of basic research, and develops large-scale dictionaries and other resources for natural language processing.
+Faculty
+Samuel Bowman
+Kyunghyun Cho
+Eunsol Choi
+Ernest Davis
+Greg Durrett
+He He
+Adam Meyers
+Mehryar Mohri
+Hao Su
+Research groups
+The Proteus Project
+Machine Learning for Language (ML²) Group
+Courses and Seminars
+CSCI-GA.2590 Natural Language Processing
+Responsible AI
+Faculty
+Emily Black
+Juan Perdomo Silva
+Julia Stoyanovich
+Scientific Computing and Scientific Machine Learning
+Computational models and numerical simulations of complex physical systems are fundamental for advancing science and engineering. Key challenges from a computational and mathematical perspective are making reliable predictions about physical phenomena and engineering processes at scale and solving tasks such as parameter estimation, controlling systems, and quantifying uncertainties for, ultimately, guiding decision-making. New data-centric challenges of simulating ever larger realistic physical systems are arising such as learning models of physical systems from data and predicting system behavior far out in the tails of data distributions where typically the scientifically most interesting events happen. These are increasingly addressed with scientific machine learning, a new discipline at the intersection of traditional scientific computing techniques and machine learning. Many faculty at Courant, both in the Computer Science and Mathematics Departments, have strong interests in scientific computing and scientific machine learning, in general methods and analysis, in specific application areas, and in high-performance computing and open-source software.
+Faculty
+Juan de Pablo
+David Fouhey
+Leslie Greengard
+Christopher Musco
+Michael Overton
+Daniele Panozzo
+Florian Schaefer
+Georg Stadler
+Paul Torrens
+Mohamed Zahran
+Denis Zorin
+Research groups
+Center for Data Science
+Courses and Seminars
+Computational Mathematics and Scientific Computing Seminar
+Applied Math / Applied Math Lab Seminar
+Math and Data (MAD) Seminar
+Security and Privacy
+How can we design a protocol or system to be secure and private? How can we do that when the adversaries are not only ruthless about deploying any attack that works but also continually "improving"? How can we make sure that the mathematical notions of security and privacy, as well as the practical properties of systems, meet the needs of many stakeholders, including usability and efficiency concerns, economic incentives, and legal or regulatory requirements? The security research group at Courant develops rigorous solutions to these problems, studying attacks, and building systems with provable security models and assumptions. T
+he systems we build are often widely deployed in practice.
+Particular areas of interest include applied cryptography, probabilistic and zero-knowledge proofs, cryptocurrencies and decentralized systems, software supply chain security, virtualization, and law and policy.
+Faculty
+Rosanna Bellini
+Joseph Bonneau
+Benedikt Bünz
+Justin Cappos
+Nicola Dell
+Rachel Greenstadt
+Evan Johnson
+Damon McCoy
+Nasir Memon
+Onur Mutlu
+Sunoo Park
+Brandon Reagen
+Michael Walfish
+Theory and Algorithms
+Three key issues for an algorithm are: Is it correct? How efficient is it? Can one do better? Our strong and diverse group seeks provable answers to these questions. It focuses on problems and questions in the following areas: complexity theory, cryptography, computational geometry, computational algebra, randomness (in algorithm design and average case analysis) and algorithmic game theory.
+Faculty
+Boris Aronov
+Ainesh Bakshi
+Marshall Ball
+Aaron Bernstein
+Nir Bitansky
+Yi-Jen Chiang
+Richard Cole
+Yevgeniy Dodis
+Martin Farach-Colton
+Anupam Gupta
+Lisa Hellerstein
+Sanjeev Khanna
+Subhash Khot
+Allen Liu
+Fermi Ma
+Tony Metger
+Mehryar Mohri
+Christopher Musco
+Juan Perdomo Silva
+Oded Regev
+Alan Siegel
+Chee Yap
+Research groups
+Algorithms and Theory Group
+Courses and Seminars
+Cryptography Seminar
+Theory Seminar
+TCS+ Online Theory Seminar
+Geometry Seminar
+Theory Day
+Visualization
+Faculty
+Yi-Jen Chiang
+Juliana Freire
+Robert Krueger
+Claudio Silva
+Computer Science Department at New York University
+Warren Weaver Hall, Room 305
+251 Mercer Street, New York, NY 10012
+Contact Us
+New York University is committed to maintaining an environment that encourages and
+fosters respect for individual values and appropriate conduct among all persons.
+In all University spaces—physical and digital—programming, activities, and events
+are carried out in accordance with applicable law as well as University policy,
+which includes but is not limited to its
+Non-Discrimination and Anti-Harassment Policy
+.
+NYU Courant Institute of
+Mathematical Sciences
+NYU Graduate School of Arts &
+Science
+NYU College of Arts &
+Science
+Accessibility
+
+--- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) ---
+'Sumit Chopra' -> https://www.spchopra.net/
+'Rumi Chunara' -> https://engineering.nyu.edu/faculty/rumi-chunara
+'Rob Fergus' -> http://cs.nyu.edu/~fergus/
+'Juliana Freire' -> https://engineering.nyu.edu/faculty/juliana-freire
+'Eran Halperin' -> https://tinyurl.com/4ub7hv6p
+'Robert Krueger' -> https://engineering.nyu.edu/faculty/robert-krueger
+'Romain Lopez' -> https://romain-lopez.github.io/
+'Bhubaneswar Mishra' -> http://cs.nyu.edu/cs/faculty/mishra/
+'Onur Mutlu' -> https://onurmutlu.org/
+'Rajesh Ranganath' -> https://cims.nyu.edu/~rajeshr/
+'Oded Regev' -> http://www.cims.nyu.edu/~regev/
+'Tamar Schlick' -> https://as.nyu.edu/faculty/tamar-schlick.html
+'Dennis Shasha' -> http://cs.nyu.edu/cs/faculty/shasha/
+'Hao Su' -> https://haosu-robotics.github.io/
+'Lakshminarayanan Subramanian' -> http://cs.nyu.edu/~lakshmi/
+'Erdem Varol' -> https://engineering.nyu.edu/faculty/erdem-varol
+'Justin Cappos' -> https://engineering.nyu.edu/faculty/justin-cappos
+'Jinyang Li' -> http://cs.nyu.edu/~jinyang/
+'Aurojit Panda' -> https://cs.nyu.edu/~apanda/
+'Theodore Rappaport' -> https://wireless.engineering.nyu.edu/tedrappaport/
+'Brandon Reagen' -> https://brandonreagen.com/
+'Anirudh Sivaraman' -> https://cs.nyu.edu/~anirudh/
+'Michael Walfish' -> http://www.cs.nyu.edu/~mwalfish/
+'Weiyang "Frank" Wang' -> https://flasew.github.io/
+'Sai Qian Zhang' -> https://saiqianzhang.com/
+'Systems Research Group' -> http://news.cs.nyu.edu
+'Center for Technology and Economics Development' -> http://www.nyucted.org
+'NYU Wireless' -> https://wireless.engineering.nyu.edu/
+'CSCI-GA.3250 Honors Operating Systems' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga3250
+'CSCI-GA.2621 Distributed Systems' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2621
+'CSCI-GA.2620 Networks and Mobile Systems' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2620
+'Marshall Ball' -> https://cs.nyu.edu/~mmb586/index.html
+'Nir Bitansky' -> https://sites.google.com/site/nirbitansky/
+'Joseph Bonneau' -> http://jbonneau.com/
+'Benedikt Bünz' -> http://bue.nz
+'Yevgeniy Dodis' -> http://cs.nyu.edu/~dodis/
+'Fermi Ma' -> https://fermima.com/
+'Tony Metger' -> https://tonymetger.com/
+'Sunoo Park' -> https://sunoopark.com
+'NYU Crypto & Sec Group' -> https://cs.nyu.edu/cryptosec
+'NYU Cryptography and Security Seminar' -> https://cs.nyu.edu/cryptosec/crg/
+'Martin Farach-Colton' -> https://engineering.nyu.edu/faculty/martin-farach-colton
+'Julia Stoyanovich' -> https://engineering.nyu.edu/faculty/julia-stoyanovich
+'Torsten Suel' -> https://engineering.nyu.edu/faculty/torsten-suel
+'Patrick Cousot' -> http://cs.nyu.edu/~pcousot/
+'Thibault Dardinier' -> https://dardinier.me/
+'Joseph Tassarotti' -> https://cs.nyu.edu/~jt4767/
+'Sam Westrick' -> http://samwestrick.com
+'Thomas Wies' -> http://cs.nyu.edu/wies/
+'Analysis of Computer Systems Group' -> http://www.cs.nyu.edu/acsys/
+'CSCI-GA.3110 Honors Programming Languages' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga3110
+'Rosanna Bellini' -> https://engineering.nyu.edu/faculty/rosanna-bellini
+'Chen Feng' -> http://ai4ce.github.io
+'David Fouhey' -> https://cs.nyu.edu/~fouhey/
+'Davi Geiger' -> http://cs.nyu.edu/cs/faculty/geiger/
+'Gizem Kayar' -> https://wp.nyu.edu/courantinstituteofmathematicalsciences-gizemk/
+'Yann LeCun' -> http://yann.lecun.com
+'Daniele Panozzo' -> http://cs.nyu.edu/~panozzo/
+'Kenneth Perlin' -> http://cs.nyu.edu/~perlin/
+'Mengye Ren' -> https://mengyeren.com/
+'Claudio Silva' -> https://engineering.nyu.edu/faculty/claudio-silva
+'Qi Sun' -> https://qisun.me/
+'Jimin Tan' -> https://med.nyu.edu/faculty/jimin-tan
+'Julian Togelius' -> https://engineering.nyu.edu/faculty/julian-togelius
+'Paul Torrens' -> https://engineering.nyu.edu/faculty/paul-torrens
+'Ed K Wong' -> https://engineering.nyu.edu/faculty/edward-wong
+'Saining Xie' -> http://www.sainingxie.com/
+'Denis Zorin' -> http://cs.nyu.edu/~dzorin/
+'Future Reality Lab' -> https://frl.nyu.edu/
+'Geometric Computing Lab' -> https://cims.nyu.edu/gcl/
+'CILVR Lab (Computational Intelligence, Learning, Vision, and Robotics)' -> https://wp.nyu.edu/cilvr/
+'Game Innovation Lab' -> https://game.engineering.nyu.edu
+'CSCI-GA.2270 Computer Graphics' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2270
+'CSCI-GA.2271 Computer Vision' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2271
+'CSCI-GA.2565 Machine Learning' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2565
+'Hasan Aljabbouli' -> https://cs.nyu.edu/~ha2285/
+'Anasse Bari' -> http://cs.nyu.edu/~abari/
+'Juan Pablo Bello' -> https://engineering.nyu.edu/faculty/juan-pablo-bello
+'Emily Black' -> https://engineering.nyu.edu/faculty/emily-black
+'Joan Bruna' -> http://cims.nyu.edu/~bruna
+'Kyunghyun Cho' -> http://kyunghyuncho.me/
+'Greg Durrett' -> https://gregdurrett.github.io/
+'Chinmay Hegde' -> https://engineering.nyu.edu/faculty/chinmay-hegde
+'Pavel Izmailov' -> https://engineering.nyu.edu/faculty/pavel-izmailov
+'Gautam Kamath' -> http://www.gautamkamath.com/#http:// http://www.gautamkamath.com/
+'Qi Lei' -> https://cecilialeiqi.github.io/
+'Mehryar Mohri' -> http://cs.nyu.edu/cs/faculty/mohri/
+'Daniel Neill' -> http://www.cs.nyu.edu/%7Eneill
+'Juan Perdomo Silva' -> http://jcperdomo.org/
+'Lerrel Pinto' -> https://cs.nyu.edu/lerrel
+'Foster Provost' -> https://www.stern.nyu.edu/faculty/bio/foster-provost
+'Benjamin Riviere' -> https://sites.google.com/view/riviere-robot-lab/people
+'Pratyusha Sharma' -> https://pratyushasharma.github.io
+'Matus Telgarsky' -> https://cims.nyu.edu/~matus/
+'Andrew Gordon Wilson' -> https://cims.nyu.edu/~andrewgw
+'Sherry Yang' -> https://sherryy.github.io/.
+'Matthew Zeidenberg' -> https://www.mattzeidenberg.com/
+'Center for Data Science' -> http://cds.nyu.edu
+'CSCI-UA.0473 Introduction to Machine Learning' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ua0473
+'CSCI-GA.2569 Inference and Representation' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2569
+'CSCI-GA.2572 Deep Learning' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2572
+'Samuel Bowman' -> https://sleepinyourhat.github.io/
+'Eunsol Choi' -> https://eunsol.github.io/
+'Ernest Davis' -> http://cs.nyu.edu/cs/faculty/davise/
+'He He' -> https://hhexiy.github.io/
+'Adam Meyers' -> http://nlp.cs.nyu.edu/people/meyers.html
+'The Proteus Project' -> http://nlp.cs.nyu.edu/index.shtml
+'Machine Learning for Language (ML²) Group' -> https://wp.nyu.edu/ml2/
+'CSCI-GA.2590 Natural Language Processing' -> https://cs.nyu.edu/dynamic/courses/catalog/#csci-ga2590
+'Juan de Pablo' -> https://engineering.nyu.edu/faculty/juan-de-pablo
+'Leslie Greengard' -> http://math.nyu.edu/faculty/greengar/index.html
+'Christopher Musco' -> https://engineering.nyu.edu/faculty/christopher-musco
+'Michael Overton' -> http://cs.nyu.edu/cs/faculty/overton/
+'Florian Schaefer' -> https://f-t-s.github.io/
+'Georg Stadler' -> https://math.nyu.edu/~stadler/
+'Mohamed Zahran' -> http://www.mzahran.com
+'Computational Mathematics and Scientific Computing Seminar' -> https://cims.nyu.edu/dynamic/calendars/seminars/computational-mathematics-and-scientific-computing-seminar/
+'Applied Math / Applied Math Lab Seminar' -> http://cims.nyu.edu/ams/
+'Math and Data (MAD) Seminar' -> https://mad.cds.nyu.edu/seminar/
+'Nicola Dell' -> https://nixdell.com/
+'Rachel Greenstadt' -> https://engineering.nyu.edu/faculty/rachel-greenstadt
+'Damon McCoy' -> https://engineering.nyu.edu/faculty/damon-mccoy
+'Nasir Memon' -> https://engineering.nyu.edu/faculty/nasir-memon
+'Boris Aronov' -> https://engineering.nyu.edu/faculty/boris-aronov
+'Ainesh Bakshi' -> https://engineering.nyu.edu/faculty/ainesh-bakshi
+'Aaron Bernstein' -> https://engineering.nyu.edu/faculty/aaron-bernstein
+'Yi-Jen Chiang' -> https://engineering.nyu.edu/faculty/yi-jen-chiang
+'Richard Cole' -> http://cs.nyu.edu/cs/faculty/cole/
+'Anupam Gupta' -> https://cs.nyu.edu/~anupamg/
+'Lisa Hellerstein' -> https://engineering.nyu.edu/faculty/lisa-hellerstein
+'Sanjeev Khanna' -> https://sanjeevkhanna.org/
+'Subhash Khot' -> http://cs.nyu.edu/~khot/
+'Allen Liu' -> https://aliu42.github.io/
+'Alan Siegel' -> http://cs.nyu.edu/cs/faculty/siegel/
+'Chee Yap' -> https://cs.nyu.edu/~yap/
+'Algorithms and Theory Group' -> https://cs.nyu.edu/theory-group/
+'Cryptography Seminar' -> http://www.cs.nyu.edu/crg
+'Theory Seminar' -> https://cs.nyu.edu/theory-group/seminar.html
+'TCS+ Online Theory Seminar' -> https://sites.google.com/site/plustcs/
+'Geometry Seminar' -> http://math.nyu.edu/seminars/geometry_seminar.html
+'Theory Day' -> https://cs.nyu.edu/home/research/theory-day.html
+'Contact Us' -> https://cs.nyu.edu/home/about/contacts.html
+'Non-Discrimination and Anti-Harassment Policy' -> https://www.nyu.edu/about/policies-guidelines-compliance/equal-opportunity/
+'NYU Courant Institute of\n                    Mathematical Sciences' -> http://cims.nyu.edu/
+'NYU Graduate School of Arts &\n                    Science' -> http://gsas.nyu.edu/
+'NYU College of Arts &\n                    Science' -> http://cas.nyu.edu/
+'Accessibility' -> http://www.nyu.edu/accessibility

@@ -1,0 +1,31 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:24:20.072652+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://dermatology.weill.cornell.edu/research/laboratory-investigation",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "60f0636186b881a7eb6fc822665dedb2f09ee62ac5024a9d0c0e72665439af6f",
+      "excerpt": "Laboratory Investigation | Israel Englander Department of Dermatology | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/cell-biology/labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "c1d74422813b4b2248941ce9bc999a91693c846dcc90012f1f8973201c0a752d",
+      "excerpt": "Page Not Found 404 | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Montefiore Einstein Home | Patient Care | Albert Einstein College of Medicine | Research | Education | Community | News | Giving | About"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/cell-biology",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "89e465243977910e55f391298afe66c98f161a9d56c8a3fccdf30ab209cead88",
+      "excerpt": "Department of Cell Biology | Albert Einstein College of Medicine | Cell Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    }
+  ]
+}

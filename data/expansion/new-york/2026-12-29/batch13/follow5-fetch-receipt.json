@@ -1,0 +1,63 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:22:28.538452+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://wp.nyu.edu/nellab/people/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "65bfc4439e879c05f1a7d1f97f303b1afd43ffd19efd2d6a1bd866262645a928",
+      "excerpt": "People – Neuroscience of Language Lab at NYU | Skip to main navigation | Skip to main content | Skip to footer | Menu | Search for: | Home | New York | NYU MEG | Our System | Participate | Abu Dhabi"
+    },
+    {
+      "url": "https://wp.nyu.edu/peplab/people/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0f260f245cecdc1a2eb2b8e919f1b99b863685ce9efc7cc843bd102f22676fff",
+      "excerpt": "People | The Phonetics & Experimental Phonology Laboratory | Skip to content | The Phonetics & Experimental Phonology Laboratory | Department of Linguistics, New York University | Menu | Home | About | People | Resources | Events | Links | People"
+    },
+    {
+      "url": "https://wp.nyu.edu/peplab/about/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6a09cf22a9755398876483d5c4298293cf21f677099bdc29b17cee0e931f1e16",
+      "excerpt": "About | The Phonetics & Experimental Phonology Laboratory | Skip to content | The Phonetics & Experimental Phonology Laboratory | Department of Linguistics, New York University | Menu | Home | About | People | Resources | Events | Links | About"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/hongzhenhulab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5e50db0af0597238e2cdc659521eaa859feaa5ecf1779d0a6160ac226ea542b8",
+      "excerpt": "Team - Hu Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Research | Publications | Contact Us | Select Page | Meet Our Team | Hongzhen Hu, PhD, MS | Professor, The Kimberly and Eric J. Waldman Department of Dermatology | Professor, Nash Family Department of Neuroscience | Scientific Director, The Mark Lebwohl Center for Neuroinflammation and Sensation"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/jun-wang-lab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "aaec037dc1e5391eddce7b33121e344f66ff51735f967d64eb8a8b2b7af25bd1",
+      "excerpt": "Team | Laboratory of Translational Medicine for Neurodegenerative and Psychiatric Disorders || | Menu | Skip to content | Menu | Home | Project Research | Publications | Team | Laboratory of Translational Medicine for Neurodegenerative and Psychiatric Disorders | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "https://www.meradlab.org/principal-investigator",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "dad00c55c804292008e792efde292cb891f60e2938982ac3f56edc540fc5e88b",
+      "excerpt": "Merad Lab | 0 | Skip to Content | Merad Lab | Research | Overview | Pathophysiology | Fundamentals | Early clinical trials | Team | All Members | Principal Investigator"
+    },
+    {
+      "url": "https://www.yeoresearchlab.org/team",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "322749cb5f3179be9dbf60330545c08305ea89eeb5f2667d019b7b37e3d15c3c",
+      "excerpt": "Lab Members — Yeo Lab | 0 | Skip to Content | Yeo Lab | Home | Research | Health Equity & Outcomes | Health Tech & App Development | Surgeon Retention & Education | Team | Lab Members | Lab Alumni"
+    }
+  ]
+}

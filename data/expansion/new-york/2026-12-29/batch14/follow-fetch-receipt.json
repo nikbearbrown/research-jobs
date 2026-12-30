@@ -1,0 +1,735 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T03:45:37.220252+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://www.cancer.columbia.edu/research/laboratories/amengual-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e33d35f9afd0a150cc2950b5577e2465025ad7952d2c2d5bcb9e1b1ebae00c6e",
+      "excerpt": "Amengual Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/cruz-acuna-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b608b1f357805ccb0953c07cf9de4c16b5fef73197bad77cbbb838d36dda9e71",
+      "excerpt": "Cruz-Acuña Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/doulatov-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5311549f8539166200d3cb3cfc64bd772224a077557e84d5480be592e968fa40",
+      "excerpt": "Doulatov Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/gabre-cure-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "01df8be6b0d1937e3d0517fff23efe532e932b0b0253a77b63f1222784a05057",
+      "excerpt": "Gabre (CURE) Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/gill-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1c33ab5d1d2ce97211d667696722d2815cf49e2c1c2b4580c5b1adf20d2d0ba5",
+      "excerpt": "Gill Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/kousteni-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a49f7bdf28bc3b5df02e7ab361e471aedd116be7f03bdaa736ec7fa063cdb180",
+      "excerpt": "Kousteni Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/nakagawa-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b29fe9be95e0dbf84406e8d442f44c8008508d3990b1811b866f09f7fa1c2bbe",
+      "excerpt": "Nakagawa Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/research/laboratories/rustgi-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "00b1d1afd318c5fa9f78f2e83ec1ec6bbbec14d4506a7591d2a4504fd4ebf5dc",
+      "excerpt": "Rustgi Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/spina-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f84a6a1c2c56989f5594c358d53810ef57375109c2f80573645a28fdcc536d26",
+      "excerpt": "Spina Lab | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://acharyyalab.wixsite.com/acharyya-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b18961acb2af9a271358380d1a0f05ec8f00c646a57a3e27332751227cfe8d31",
+      "excerpt": "About | Acharyya Lab | top of page | This website was built on Wix. Create yours today. | Get Started | Acharyya Lab | Laboratory Studying Metastatic Disease | Columbia University | Institute for Cancer Genetics | Therapy-resistant lung cancer cells (in green) hiding in the brain (see white arrows). | Blood vessels in red. See accompanying paper (Biswas et al., | Cancer Discovery, | 2022) | Resear"
+    },
+    {
+      "url": "https://www.aqlab.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2e852b2be0f73f78624dd310b151e967cbd9a05eaa1259f14ca0b970af82ad03",
+      "excerpt": "AlQuraishi Lab at Columbia University | AlQuraishi Laboratory | Home | People | Research | Papers | Software | GitHub | OpenFold | HSM | Join | Contact"
+    },
+    {
+      "url": "https://arpaialab.nyc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "584e109462d1e429868d183c99dcd81601620b6bd317b16f7409507815a57e7b",
+      "excerpt": "Arpaia Lab | Home | Research | Publications | People | Positions | Contact Us | Home | Research | Publications | People | Positions"
+    },
+    {
+      "url": "https://www.axellab.columbia.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c63ea6b88cef0dd34efca8678786b2d6d4994928d7df2b42f9655efc82589ba5",
+      "excerpt": "Axel Lab | Axel Lab | Research | People | Publications | Contact us | Back | Current members | Alumni | Research | People | Current members"
+    },
+    {
+      "url": "https://www.azizilab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "529cffd1d6898508153b987ab882084b71ee3c871bc8c441ad08ab5905719fb9",
+      "excerpt": "Azizi Lab @ Columbia - Home | Azizi Lab @ Columbia | Home | Research | Members | Publications | Software | Join Us | Contact | Home | Research | Members"
+    },
+    {
+      "url": "https://microbiology.columbia.edu/faculty-uttiya-basu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e6d21a36d52b44a6120547fce4273ab390f9a99526523c29fb49b27867c605ef",
+      "excerpt": "Faculty - Uttiya Basu — Department of Microbiology & Immunology | M&I | About | News | Faculty | Seminars | Graduate Program | Resources | Back | News | Publications | Students"
+    },
+    {
+      "url": "https://www.edchanlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1ecc603fbd1392e9e7147ccbb24db80a05cf5de5d8bfd32bcb506d4428cb1a10",
+      "excerpt": "Home | Chan Lab | top of page | Home | Research | People | Lab Values | Publications | Contact Us | Use tab to navigate through the menu items. | Welcome to the Chan Lab | Improving Therapeutics for Gastrointestinal Cancers | learn more"
+    },
+    {
+      "url": "https://cheng-lab.net/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "55456693c621ebff10bdfcc572773ca69cb46162ce392ed81e7f9a4c2c96903b",
+      "excerpt": "BioTherapeutics Lab | BioTherapeutics Lab | A bright idea, | coming soon | WordPress.com | Build a website. Sell something. Blog. And so much more. | Log in | Start a website | --- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) --- | 'WordPress.com' -> https://wordpress.com/?ref=coming_soon | 'Log in' -> https://cheng-lab.net/w"
+    },
+    {
+      "url": "https://chiolab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0406c095f56e80031ffec573eb0dd3961d0dbd2d9a9fa53cc16fae7b9251f34b",
+      "excerpt": "Chio Laboratory | Chio Lab Home | Research | Our Philosophy | Our Toolbox | Our Publications | Our Team | News | Gallery | APPLY | Chio Laboratory | Chio Lab Home"
+    },
+    {
+      "url": "https://www.pharmacology.cuimc.columbia.edu/research/concepcion-lab",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "a2ec576a9fba4b73944e62dfa87ee7588e4b1515bcd7cd223d6bed374c252b4a",
+      "excerpt": "Concepcion Lab | Skip to main content | Submit keywords | Search the site | VAGELOS COLLEGE OF PHYSICIANS & SURGEONS | Toggle search | Concepcion Lab | Toggle search | Main navigation expanded | Home | People | Research Summary"
+    },
+    {
+      "url": "https://cornishlaboratory.squarespace.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bc2a115d922895d4a881e5f522522fd469f7a1cb632777a71ac0a48ff51526a0",
+      "excerpt": "Cornish Laboratory | Virginia W. Cornish | Members | Current Members | Lab Alumni | Research | Publications | Teaching | News | Contact | Menu | Cornish Laboratory"
+    },
+    {
+      "url": "https://www.correa-lab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a32e78496b07ce7c10148a78acc4e8f49d2f40b0eda8ecac079fb3120e96f553",
+      "excerpt": "Nanoscale Immunoengineering | Correa Lab | top of page | Home | Research | Team | Lab Life | Santi | Publications | Philosophy | Opportunities | Professional Development | NYC Biomaterials Society"
+    },
+    {
+      "url": "https://kyras.dbmi.columbia.edu/lab/",
+      "status": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://kyras.dbmi.columbia.edu/lab/\nCall log:\n  - navigating to \"https://kyras.dbmi.columbia.edu/lab/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://kyras.dbmi.columbia.edu/lab/\nCall log:\n  - navigating to \"https://kyras.dbmi.columbia.edu/lab/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.vagelos.columbia.edu/profile/riccardo-dalla-favera-md",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3e1f59828a776bde582ecba942b35ee78adb42d3d16a53385c3d9b74a7573bf7",
+      "excerpt": "Riccardo Dalla-Favera, MD | Vagelos College of Physicians and Surgeons | Skip to content | Vagelos College of Physicians and Surgeons | Find People | Events | Alumni | Give Now | Search | About Us | About Us | Explore VP&S | Facts & Statistics"
+    },
+    {
+      "url": "https://daninolab.nyc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f98558b903fdfc52fee3a14076da173383cffc876389d7828c71d255149dc339",
+      "excerpt": "Danino Lab | DANINO LAB | Research | People | Publications | News | Outreach | About | Menu | Research | People | Publications"
+    },
+    {
+      "url": "https://microbiology.columbia.edu/ding-lab-home",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6bb8814fab6e4e31b2c0e6ab5bfef08390d82910b4543c0c8e3413531f813d2f",
+      "excerpt": "Lei Ding Laboratory - Home — Department of Microbiology & Immunology | Home | Research | Publications | Members | Lab Fun | Funding | Contact | M&I | About | News | Faculty"
+    },
+    {
+      "url": "https://farberlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8bb40922663c8f7fac73802ac3c277091c80418fa1a9f2ef09bc42f2dee85264",
+      "excerpt": "Farber Lab | Home | News | Research | Research Areas | Program Grants | Publications | Our Lab | Principal Investigator | Current Lab Members | Lab Alumni | Lab Fun!"
+    },
+    {
+      "url": "https://systemsbiology.columbia.edu/faculty/aris-floratos",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ba3fa8432fbaa0cd8b3dbd21d8c8d18cae8107320408f9cf382400de2e34dbda",
+      "excerpt": "Aris Floratos | Columbia University Department of Systems Biology | Skip to main content | Columbia University Department of Systems Biology | Main menu | About | Overview | News | Events | Newsletters | Careers | Contact Us | Research"
+    },
+    {
+      "url": "https://gallittolab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f90da42d6c089eeca293a0e96f0e4a01fdf0bfa6cbbbd50df50089e0131f7f27",
+      "excerpt": "The Gallitto Laboratory | 0 | Skip to Content | The Gallitto Laboratory | Lab Members | Publications | Funding | Contact | Open Menu | Close Menu | The Gallitto Laboratory | Lab Members"
+    },
+    {
+      "url": "https://gaublomme-laboratory.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2bbadd60bfbb8260b9d0a0f898c03b9f10682bb0e60fd528e58fa807daa97e7e",
+      "excerpt": "Gaublomme Laboratory - Home | Home | Team | Research | contact | Columbia University | Biological Sciences | --- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) --- | https://gaublomme-laboratory.org/ | 'Home' -> https://gaublomme-laboratory.org/ | 'Team' -> https://gaublomme-laboratory.org/team | 'Research' -> https://gaublomme"
+    },
+    {
+      "url": "https://www.sankarghoshlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2ade5b583a92e9ab5186ae62548415f2054ac97b3fdc2c75e1c43a11e7f242fb",
+      "excerpt": "Ghosh Laboratory | Visit Us | Ghosh Laboratory | Visit Us | Columbia University, Department of Microbiology & Immunology | Research | People | Publications | Gallery | --- other links found on this page, label -> url (match to the nearest name above; personal/lab sites often show up here) --- | 'Visit Us' -> https://www.sankarghoshlab.org/visit-us | 'Ghosh Laboratory' -> https://www.sankarghoshlab"
+    },
+    {
+      "url": "https://www.thegreenelab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "298c64381464496731eee85ef539cac821e8132a2c71bbc1d1631fe183eec01c",
+      "excerpt": "Dr. Eric C. Greene | Home | Our Work | Publications | Research Techniques | Video | About Us | People | News | Positions | Funding | Contact Us"
+    },
+    {
+      "url": "http://www.columbia.edu/~wc2383/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"http://www.columbia.edu/~wc2383/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"http://www.columbia.edu/~wc2383/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.dental.columbia.edu/research-labs/dr-yiping-hans-laboratory",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ee37d7115ca822342b0cf831c16929d747728763f8463fc7e00749fe7a660450",
+      "excerpt": "Han Lab | College of Dental Medicine | Skip to content | Columbia University Irving Medical Center | College of Dental Medicine | Giving | Contact Us | Search | About Us | About Us | Our Mission | Dean Dennis Mitchell | ​Leadership and Administration"
+    },
+    {
+      "url": "https://www.izarlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9ec8d46a792e416d08f80a81a7be049d46631f026844c4f6e246eac90303d241",
+      "excerpt": "Home | Izar Lab | top of page | THE IZAR LABORATORY | Home | Lab Members | Publications and Projects | Funding | News | Contact | More | Use tab to navigate through the menu items. | RESEARCH"
+    },
+    {
+      "url": "http://jia.biology.columbia.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "9a56f6b10139185772e52a09bb9c79f8785bd67a59481bd426fd8f778afb69dc",
+      "excerpt": "Jia Lab | Skip to main content | Submit keywords | Search the site | Columbia University in the City of New York | Toggle search | Events | News | Jia Lab | Toggle search | Jia Lab | Home"
+    },
+    {
+      "url": "https://kamlab.bme.columbia.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "023316de806d8f95b7e88b2a75a7a2183677ed480314cf64a9f9905a58db4cdd",
+      "excerpt": "Microscale Biocomplexity | Skip to main content | Submit keywords | Search the site | Columbia University in the City of New York | Toggle search | Microscale Biocomplexity | Toggle search | Main navigation | Research | People | Publications"
+    },
+    {
+      "url": "https://ueil.bme.columbia.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ae9c180fbdf623d954723892afd42603a87259564d0ad453b85678804814be59",
+      "excerpt": "Skip to main content | Submit keywords | Search the site | Columbia University in the City of New York | Toggle search | Toggle search | Main navigation | Home | Projects | Publications | People | Pictures"
+    },
+    {
+      "url": "https://www.cumc.columbia.edu/labs/lentzsch-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "12e2535b32f199ff4b2b4a51406dffd8824ea54c33b15b1cd6f396ad9e9d6bd0",
+      "excerpt": "Multiple Myeloma and Amyloidosis Program at Columbia | Vagelos College of Physicians and Surgeons | Skip to content | Vagelos College of Physicians and Surgeons | Find People | Events | Alumni | Give Now | Search | About Us | About Us | Explore VP&S | Facts & Statistics"
+    },
+    {
+      "url": "https://epibrain.info/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "73443118d56f3735dca5eee89087fb52ce1de4a9239511e9a269e87678f91ad4",
+      "excerpt": "Decode the Epigenome – Liu Lab | Columbia University | Decode the Epigenome | Liu Lab | Columbia University | Home | Welcome | News | Research | Members | Publications | Collaborators | Join Us | Columbia"
+    },
+    {
+      "url": "https://chaolulab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6a8d5261e481df9c5a0b06c0bc522c0edea7966df5e563c3b6036cc4f59c689",
+      "excerpt": "Lu Lab @ Columbia University | Home | Research | Team | Publication | News | Funding | Contact & Openings | Lu Lab @ Columbia University | Home | Research | Team"
+    },
+    {
+      "url": "https://www.macelab.nyc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6d49724dfb223dbdf92675aa5d17110fabdd67559f6ee666c5b8881fc3009cb5",
+      "excerpt": "Mace Lab | Explore Immune Cell Research | 0 | Skip to Content | Mace Lab | Research | Publications | Team | Lab Culture | Contact | Open Menu | Close Menu | Mace Lab"
+    },
+    {
+      "url": "https://mahatlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e92432626e9ff86416dd9fb730dd33d58251688ae2a34351070406bf69332f40",
+      "excerpt": "Home - MAHAT LAB | Skip to content | Base Camp | Research | Panorama | Peaks | Projects | Values | Team | Publications | Join Us | Open Positions"
+    },
+    {
+      "url": "https://www.pathology.columbia.edu/profile/cathy-l-mendelsohn-phd",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "17732a9780cbfaa52cb22cb04f1770c56ccd29a0b2553291c5846bc446e87796",
+      "excerpt": "Cathy Lee Mendelsohn, PhD | Pathology | Skip to content | Columbia University Irving Medical Center | Pathology | Faculty Directory | News | Events | Contact Us | Search | About Us | About Us | Faculty Directory"
+    },
+    {
+      "url": "https://min-lab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "870f7604b8d6f8ca0f15b085e79eea2b9fdd7e2f885d5d6c07f34dab49af8bad",
+      "excerpt": "Min Laboratory – Min Laboratory is dedicated to advancing research in telomere biology. | Skip to content | Home | Members | Publications | Gallery | Min Laboratory | Telomere Biology Lab at Columbia | About Min Laboratory | Telomeres are short repeat sequences (TTAGGG) located at the end of chromosomes and protect the DNA from degradation. Successive replication cycles shortens the chromosomes an"
+    },
+    {
+      "url": "https://www.rheumatologyatcolumbia.org/research-labs/mor-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f7d089a4e78e98597e9194b80f3f44c2b065746dc08b6fd7846783946c28b272",
+      "excerpt": "Onco-Rheumatology (Mor Lab) | Columbia Rheumatology and Clinical Immunology | Skip to content | Columbia University Irving Medical Center | Columbia Rheumatology and Clinical Immunology | Our Faculty | Make a Gift | ​Contact Us | Patient Portal | Search | About Us | About Us | Our Faculty"
+    },
+    {
+      "url": "https://www.olivelab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "507f931ba43b3499221e1271c7676d7d859cb87849c97a655361eb183a9fc1ba",
+      "excerpt": "The Olive Laboratory | 0 | Skip to Content | Our Work | Research Areas | Mouse Hospital | Publications | Posters | PDAC | PDAC | Non-Technical Overview | Mouse models"
+    },
+    {
+      "url": "https://palomerolab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "09256fdddaf7af1c858e8f6a3761367ec7ec9c016ec39bcd08f9e83422d2759b",
+      "excerpt": "Palomero Lab | Palomero Lab | About | People | Publications | Join Us | Contact | Palomero Lab | T-cell malignancies molecular genetics group | About the Palomero Lab | Our central goal is to translate the genetic and epigenetic drivers of T-cell | malignancy into a mechanistic understanding of transformation and from there,"
+    },
+    {
+      "url": "https://columbiauni.wixsite.com/quelab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2f98ffc45850f5636bd17b9c8add9ee728075b55f0809443f5d001e1c6276053",
+      "excerpt": "Jianwen Que laboratory | top of page | This website was built on Wix. Create yours today. | Get Started | STEM CELLS, DEVELOPMENT, DISEASES | of the esophagus and lung | HOME | RESEARCH | MEMBERS | PUBLICATION | NEWS | LAB PHOTOS"
+    },
+    {
+      "url": "https://rabadan.c2b2.columbia.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6e48600d29d7585462cd556dd1f8a0f337ef6990393169823f22502a180e4e00",
+      "excerpt": "RABADAN LAB | 0 | Skip to Content | About | Research | People | Current | Alumni | Publications | Selected | Archive | Press"
+    },
+    {
+      "url": "https://www.columbiacardiology.org/research-labs/reilly-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "401b3c2a94fca271bce37535cb7856f65ea3181a506bd4465522af1498b78ba5",
+      "excerpt": "Reilly Lab | Division of Cardiology | Skip to content | Columbia University Irving Medical Center | Columbia University Department of Medicine. Seymour, Paul and Gloria Milstein Division of Cardiology. | Our Faculty | Make A Gift | Contact Us | Search | About Us | About Us | Our Faculty | News"
+    },
+    {
+      "url": "https://www.vagelos.columbia.edu/departments-centers/columbia-center-translational-immunology-ccti/research/research-labs/reshef-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "13cc475ee1dc7d95cf67e567c229fec6c4c65b9332e5b5af3089ed9422e15c72",
+      "excerpt": "Reshef Lab | Vagelos College of Physicians and Surgeons | Skip to content | Vagelos College of Physicians and Surgeons | About Us | Education | Research | Patient Care | Departments & Centers | Search | Columbia Center for Translational Immunology (CCTI) | About Us | About Us"
+    },
+    {
+      "url": "https://reya-lab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2656f18fd12466b8a7d2de3dc1c573892e553e4b9c4d3bfe30a46731238707f6",
+      "excerpt": "Reya Lab – Tannishtha Reya | Home | Research | Publications | Lab Members | Gallery | Resources | News | Musashi Gene Research | Contact | Menu | Menu"
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/profile/rodney-j-rothstein-phd",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bab7ca1238384c5a987616727a275c1e61f7ed6714f56171e24b2cd330e1e27e",
+      "excerpt": "Rodney J. Rothstein, PhD | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift"
+    },
+    {
+      "url": "https://schvartzmanlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f15c84d00edc454232cf598db304e2dd7f11dd7f312fa488a677f0f7dd6b35fd",
+      "excerpt": "CHROMETAB LAB | Schvartzman Lab at HICCC of Columbia University | Home | Science | People | Papers | Values | Lab Compact | News | Communication | Fun | Contact"
+    },
+    {
+      "url": "https://schwabelab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b0e8c6eb8e8afd5d085c255410e0fe31b1f85139c6dbbb02c2e6019013a14d2e",
+      "excerpt": "Schwabe lab - Home | Home | Members | Our Research | Lab News | Contact us | Interested in joining us? | Download of our papers | Schwabe lab papers | The CU-DLDRC Center | The Cancer Center (HICCC) | More"
+    },
+    {
+      "url": "https://shahlab.wixsite.com/home",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bc6277190d9a4acf069c205f9dd4b4c18a6d8b96a1e05856f4b91e789a77a8ec",
+      "excerpt": "The Shah Lab | Department of Chemistry | Columbia University | top of page | the          lab | Department of Chemistry | Columbia University | Home | Research | Overview | Sequence recognition | Signaling interactions | Regulatory mechanisms | People"
+    },
+    {
+      "url": "http://www.columbia.edu/~pas2182/index.php/home-top.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"http://www.columbia.edu/~pas2182/index.php/home-top.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"http://www.columbia.edu/~pas2182/index.php/home-top.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "http://www.snoecklabstemcells.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c9b38de70a3dc58ad0319e297f2805f8c121af4cc237cf12af8a87a8aaf1a24e",
+      "excerpt": "SNOECK LAB | Home page | Overview | Idiopathic Pulmonary Fibrosis | Representative publications | People | Support | Contact | Home page | Overview | Idiopathic Pulmonary Fibrosis | Representative publications"
+    },
+    {
+      "url": "http://www.columbia.edu/cu/biology/StockwellLab/index/index.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"http://www.columbia.edu/cu/biology/StockwellLab/index/index.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"http://www.columbia.edu/cu/biology/StockwellLab/index/index.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.tabaslab.com/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "cf430fdcaf5fbfce3c3c47372ee2b27916bc3670de2e6867f3fc6cac09cc1710",
+      "excerpt": "Not found | Page not found | Visit main page"
+    },
+    {
+      "url": "https://tavazoielab.c2b2.columbia.edu/lab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "5f07ca32b71ee926fe08cdabcbac93e2e61023e16d8ddc2bd5573e1c388806b2",
+      "excerpt": "Tavazoie Lab | Home | Contributions | Publications | Tools | People | Positions | PI: Saeed | Contact | Laboratory of Systems Biology | Vision | Despite our rapidly improving ability to"
+    },
+    {
+      "url": "https://www.alisontaylorlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8baab9deba8b5a120e42788e7200d5aba486e8dd01d2605d44674b274c84ca3c",
+      "excerpt": "Alison Taylor Lab | 0 | Skip to Content | Research | People | Publications | Events | Funding | Photos | Contact & Openings | Open Menu | Close Menu"
+    },
+    {
+      "url": "https://www.thawanilab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b702c4eb104fa3144403970edd6e184ebff72cf14e23d74ae0207e52eb934e01",
+      "excerpt": "The Thawani Lab at Columbia University | top of page | Home | Research | Publications | Team | Akanksha Thawani | Alumni | News | Contact | More | Use tab to navigate through the menu items."
+    },
+    {
+      "url": "http://vitkuplab.c2b2.columbia.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f94a9eb425da38c19b205ec2b79d8c6a8c02304007f6cecc840423d3043b326c",
+      "excerpt": "Vitkup Lab | Systems Biology Laboratory | Dennis Vitkup, PhD | Associate Professor | Department of Systems Biology / Department of Biomedical Informatics | Columbia University | 1130 St. Nicolas Avenue, New York, NY 10032 | Phone: | 212-851-5151 - | Fax: | 212-851-5149 | E-mail:"
+    },
+    {
+      "url": "http://gvn.hostedplace.com/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "6d4e0bc2cf71d4b68ff2ba022063901e9d997039d2f9e60dd8ac998f93fb6788",
+      "excerpt": "Laboratory For Stem Cells And Tissue Engineering | Skip to main content | Submit keywords | Search the site | Columbia University in the City of New York | Toggle search | Laboratory For Stem Cells And Tissue Engineering | Toggle search | Main navigation | Research | Publications | People"
+    },
+    {
+      "url": "http://wanglab.c2b2.columbia.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e54afe12ab26c96e8c207aa6091a8e84f2330fb2f7e5ae58527740ad8a0f0fb0",
+      "excerpt": "Wang Lab | Home | Research | Publications | People | Resources | News | Openings | Menu | Home | Research | Publications"
+    },
+    {
+      "url": "https://labs.vagelos.columbia.edu/wanglab/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://labs.vagelos.columbia.edu/wanglab/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://labs.vagelos.columbia.edu/wanglab/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://dolphine1209g.github.io/liliwang-lab-website/index.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b8426cece83024f093467d3c5b389adc2ce56da1e0ad5728326cb803d0b5a948",
+      "excerpt": "Wang lab@Columbia | Home | Research | Team | Publication | News & Lab Activities | Support | Contact & Openings | Lit Watcher | ☰ | Lili Wang Lab | Dissecting and Targeting RNA metabolism dysregulation in leukemia and lymphoma"
+    },
+    {
+      "url": "https://timothycwanglab.org",
+      "status": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://timothycwanglab.org/\nCall log:\n  - navigating to \"https://timothycwanglab.org/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://timothycwanglab.org/\nCall log:\n  - navigating to \"https://timothycwanglab.org/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://wechsler-reya.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "aad29c816b79a5ff1660de8f7f82efa74d173ad71fb9b35d5f9612d031f48299",
+      "excerpt": "Home Page - Wechsler-Reya Lab | Home | Lab Members | Research | Publications | Contact | Click to open the search input field | Click to open the search input field | Search | Menu | Menu | Welcome to the Wechsler-Reya lab in the"
+    },
+    {
+      "url": "https://www.williamslabcu.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "11c53528350f220e6b906da21122cb4c9100875a5e15dc6d02b6297ec3754dd2",
+      "excerpt": "HOME | Williams Lab | top of page | HOME | RESEARCH | LAB PHILOSOPHY | TEAM | PUBLICATIONS | CONTACT | More | Use tab to navigate through the menu items. | Williams Lab | Columbia University in the City of New York"
+    },
+    {
+      "url": "https://woappilab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "78e43243bb0a4f29cafffb416c3d7240ee69162d7d9a1d8ea87e4c2fe4700b47",
+      "excerpt": "SRSP Laboratory · Synthetic Regeneration & Systems Physiology · Columbia University | SRSP | Laboratory | Home | About | Research | Publications | Team | Yvon Woappi (PI) | Lab Members | Resources | Opportunities"
+    },
+    {
+      "url": "https://xuebingwu.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bbb1496fb726a4cebec08e0827105edb6eb1651637a63eb2710e18224236b53e",
+      "excerpt": "Wu Lab @ Columbia | Medicine | Systems Biology | Skip to content | Wu Lab | @ Columbia | Home | Research | Publications | People | Software | Protocols | News | Join"
+    },
+    {
+      "url": "https://www.zaccaralab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "639e46d3c36caf99777ac44202ae35d1e56d86f78ec6bfdcc8c849ef729dd96b",
+      "excerpt": "Home | Zaccaralab | top of page | Home | Research | Team | Publications | Lab news | Join us | Contact | More | Use tab to navigate through the menu items. | Zaccara"
+    },
+    {
+      "url": "https://www.zhalab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e94fd65ae5e523a7a026be8f7a11b8fffeb15eb15ed1730a5ab458e102ab9248",
+      "excerpt": "SURGA88: Link Daftar Game Online Aura Phoenix 2026 Jane Grey Sadie Sink Resmi Mengguncang! | 🔥 DAFTAR | 🚀 MASUK | Nama Situs | SURGA88 👑 | Metode Deposit | QRIS, Bank, E-Wallet 💳 | Minimal Deposit | Rp 5.000 (Goceng) 💸 | Waktu Transaksi | ± 1 Menit Kilat ⚡ | Game Populer"
+    },
+    {
+      "url": "https://zgzhanglab-columbia.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5ffc66cec43998967fc0403a845387262beb4b6de83bed0121b84fe681359683",
+      "excerpt": "Zhiguo Zhang Lab @ Columbia University | 0 | Skip to Content | Zhiguo Zhang Lab | Home | Research | People | Publications | Contact | Open Menu | Close Menu | Open Menu"
+    },
+    {
+      "url": "http://www.mangelslab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ec4f123e295d9d8d3c4d01cd52be39a931f877866cd9a5439030c99aa962b8e8",
+      "excerpt": "The Dynamic Learning Lab – Baruch College – Jennifer Mangels, PhD | Skip to content | The Dynamic Learning Lab | Baruch College – Jennifer Mangels, PhD | Menu | Welcome | Research Themes | Methodology | Personnel | B-KNorms | B-KNorms FAQ | Publications"
+    },
+    {
+      "url": "https://www.iopsych-baruch.com/emotions-in-organizations-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6adb353657ab1eee21246613dc167d00fbb2fee5befb8565443fb8fb82e99e74",
+      "excerpt": "Emotions in organizations lab — Ph.D. in Industrial-Organizational Psychology at Baruch College, CUNY | I-O at Baruch | About the Ph.D. Program | History and Traditions | Diversity as a Core Value | Mission and Training Philosophy | New York City | Donate to the I-O program | People | Full-time faculty | Affiliated faculty | Current Students"
+    },
+    {
+      "url": "https://weissman.baruch.cuny.edu/weissman-academic-departments/the-department-of-psychology/psychology-research-labs/the-everyday-problem-solving-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "af811257f809df8b143139907e24998a23c9b607eda59023dc9eeff9fe1d782b",
+      "excerpt": "The Everyday Problem Solving Lab - Weissman School of Arts and Sciences | Skip to content | Apply Now | Undergraduate Programs | Graduate Programs | Weissman Strategic Plan | Baruch college | | City University of New York | Weissman School of Arts and Sciences | Menu | Home | Chair’s Welcome"
+    },
+    {
+      "url": "https://www.iopsych-baruch.com/personnel-selection-and-employee-assessment-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "895a5ebbbe5f8d97fb0b62dace5468b2612ff6d8d585b226aad0b4f589e1c9fd",
+      "excerpt": "Personnel Selection and Employee Assessment Lab — Ph.D. in Industrial-Organizational Psychology at Baruch College, CUNY | I-O at Baruch | About the Ph.D. Program | History and Traditions | Diversity as a Core Value | Mission and Training Philosophy | New York City | Donate to the I-O program | People | Full-time faculty | Affiliated faculty | Current Students"
+    },
+    {
+      "url": "https://www.iopsych-baruch.com/interpersonal-processes-lab-1",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3e22d8ade0616c3557db771948180585aa31b8d3be4bbcb33cd261e99dfc393d",
+      "excerpt": "Interpersonal Processes Lab — Ph.D. in Industrial-Organizational Psychology at Baruch College, CUNY | I-O at Baruch | About the Ph.D. Program | History and Traditions | Diversity as a Core Value | Mission and Training Philosophy | New York City | Donate to the I-O program | People | Full-time faculty | Affiliated faculty | Current Students"
+    },
+    {
+      "url": "https://weissman.baruch.cuny.edu/weissman-academic-departments/the-department-of-psychology/psychology-research-labs/sleep-lab-environmental-psychology-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2cc016bbf60c606aeae6ee729290bad771963857877ee1478c98e3c540624ad0",
+      "excerpt": "Sleep Lab/Environmental Psychology Lab - Weissman School of Arts and Sciences | Skip to content | Apply Now | Undergraduate Programs | Graduate Programs | Weissman Strategic Plan | Baruch college | | City University of New York | Weissman School of Arts and Sciences | Menu | Home | Chair’s Welcome"
+    },
+    {
+      "url": "https://weissman.baruch.cuny.edu/weissman-academic-departments/the-department-of-psychology/psychology-research-labs/dr-jaihyun-parks-social-cognition-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fc51af7fdd4aa717fa6ab47acc318002f4cba9b317b9f41c94d718573e1c3fb1",
+      "excerpt": "Dr. Jaihyun Park’s Social Cognition Lab - Weissman School of Arts and Sciences | Skip to content | Apply Now | Undergraduate Programs | Graduate Programs | Weissman Strategic Plan | Baruch college | | City University of New York | Weissman School of Arts and Sciences | Menu | Home | Chair’s Welcome"
+    },
+    {
+      "url": "https://www.cunygoodlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5a9116aa0550a54679187be11fb767ff96be4087bd02c6b21c3e8b5375839cdc",
+      "excerpt": "Home | The Good Lab | Social Psychology Research Lab | top of page | Home | Research | Lab Members | Publications | Funding | News | Join Us! | More | Use tab to navigate through the menu items. | The Good Lab"
+    },
+    {
+      "url": "https://www.iopsych-baruch.com/workplace-mistreatment-and-employee-well-being-lab",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "6823cf8e056c62447c62bb70ed8624ddedfa1abf521059fd72e1c5fc2829428b",
+      "excerpt": "Ph.D. in Industrial-Organizational Psychology at Baruch College, CUNY | I-O at Baruch | About the Ph.D. Program | History and Traditions | Diversity as a Core Value | Mission and Training Philosophy | New York City | Donate to the I-O program | People | Full-time faculty | Affiliated faculty | Current Students"
+    },
+    {
+      "url": "https://www.iopsych-baruch.com/workplace-mistreatment-and-employee-well-being-lab-1",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a0d270718d99b442add3a44ad5fa457dd587f8b0d5bc363d19d5a31341ee9aad",
+      "excerpt": "Computational Psychology Lab — Ph.D. in Industrial-Organizational Psychology at Baruch College, CUNY | I-O at Baruch | About the Ph.D. Program | History and Traditions | Diversity as a Core Value | Mission and Training Philosophy | New York City | Donate to the I-O program | People | Full-time faculty | Affiliated faculty | Current Students"
+    },
+    {
+      "url": "https://www.iopsych-baruch.com/diversity-and-careers-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "aa4f56f372864be6591a278dc73bf9da31386330c436c503b65bccbd50f22f08",
+      "excerpt": "Diversity and Careers Lab — Ph.D. in Industrial-Organizational Psychology at Baruch College, CUNY | I-O at Baruch | About the Ph.D. Program | History and Traditions | Diversity as a Core Value | Mission and Training Philosophy | New York City | Donate to the I-O program | People | Full-time faculty | Affiliated faculty | Current Students"
+    },
+    {
+      "url": "https://www.iopsych-baruch.com/motivation-and-technology-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a80963ee919e9eb53631098337ee2b25b1e628c327e0eb1e2da54ba2a9e1614b",
+      "excerpt": "Motivation and Technology Lab — Ph.D. in Industrial-Organizational Psychology at Baruch College, CUNY | I-O at Baruch | About the Ph.D. Program | History and Traditions | Diversity as a Core Value | Mission and Training Philosophy | New York City | Donate to the I-O program | People | Full-time faculty | Affiliated faculty | Current Students"
+    },
+    {
+      "url": "https://blogs.baruch.cuny.edu/sgmhlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b347a1aafb1c00462661f820a6a658738bfe76826af6d9be66f667aeb3f75bd6",
+      "excerpt": "SGMH Lab – Sexual and Gender Minority Health Lab | Skip to content | Sexual and Gender Minority Health Lab | SGMH Lab | Menu | Welcome! | Meet Our Team | People | Lab Alumni | Projects | Current Projects | Upcoming Projects"
+    },
+    {
+      "url": "https://blogs.baruch.cuny.edu/perceptionlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "61d17d6e142e2710a45bde9f2e64ed390e5a148331571ea26cb421d957626cb7",
+      "excerpt": "The Perception Lab at Baruch | Menu | The Perception Lab at Baruch | Skip to content | Research | Publications | Team | News | Contact | The Perception Lab at Baruch | Skip to content | Research"
+    },
+    {
+      "url": "https://www.lehman.edu/directory/Psychology/Holochwost-Steven.php",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "307c652dc227c3b4ab433841cda41d525db2c6af559472a4c525af253b8202d5",
+      "excerpt": "Psychology | Professor | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    }
+  ]
+}

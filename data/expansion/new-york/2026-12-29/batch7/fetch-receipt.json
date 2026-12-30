@@ -1,0 +1,615 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-29T22:34:22.301153+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. wp.nyu.edu Crawl-delay 30 honored.",
+  "urls": [
+    {
+      "url": "https://www.bme.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.bme.columbia.edu/research/labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.bme.columbia.edu/research-labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/research-labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.bme.columbia.edu/research-labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ee.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ee.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ee.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ee.columbia.edu/research/labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ee.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ee.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.me.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.me.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.me.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.me.columbia.edu/research/labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.me.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.me.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.cheme.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cheme.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cheme.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.cheme.columbia.edu/research/labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cheme.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.cheme.columbia.edu/research/labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.civil.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.civil.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.civil.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.apam.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.apam.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.apam.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.ieor.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ieor.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ieor.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.cs.columbia.edu/research/labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6cc45c9926df8f0e97c657ce2af944c0df2764796d081de1bcfd5fbaa1d9f9f",
+      "excerpt": "Labs | Department of Computer Science, Columbia University | Labs – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://www.biology.columbia.edu/content/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.biology.columbia.edu/content/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.biology.columbia.edu/content/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://biology.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://biology.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://biology.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.biology.columbia.edu/content/faculty",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "82ad697dcfa52576cb3b06e71cbe4e86a7904839582aa420fccef57918db4606",
+      "excerpt": "Just a moment... | www.biology.columbia.edu | Performing security verification | This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. | Verification successful. Waiting for www.biology.columbia.edu to respond | Ray ID: | a71c50d7bdf23ec9 | Performance and Security by | Cloudflare | Privacy | --- other links fou"
+    },
+    {
+      "url": "https://zuckermaninstitute.columbia.edu/research-labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://zuckermaninstitute.columbia.edu/research-labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://zuckermaninstitute.columbia.edu/research-labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://zuckermaninstitute.columbia.edu/labs",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://zuckermaninstitute.columbia.edu/labs\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://zuckermaninstitute.columbia.edu/labs\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.microbiology.columbia.edu/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "6fd0c36a8c9ab7a85e74ff37adfb0373d5db7f368cf59f586fbc6b83f9337846",
+      "excerpt": "Department of Microbiology & Immunology | M&I | About | News | Faculty | Seminars | Graduate Program | Resources | Back | News | Publications | Students"
+    },
+    {
+      "url": "https://www.microbiology.columbia.edu/research-labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "bab24b6ad975b6a20b88abfbfc09550af347d4cefdbc5ba0c0e547311373f6c7",
+      "excerpt": "Department of Microbiology & Immunology | M&I | About | News | Faculty | Seminars | Graduate Program | Resources | Back | News | Publications | Students"
+    },
+    {
+      "url": "https://www.physiology.columbia.edu/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "10bd1f85b068210e999f8b3ab3c22d8af796757bf56efa3221c37b301e8b21a4",
+      "excerpt": "404 Not Found | Not Found | The requested URL /research was not found on this server."
+    },
+    {
+      "url": "https://www.physiology.columbia.edu/research-labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "a7cb867d29dff9eed2709ad77a39135e8c7970ac233290ca28f29ba71b7a8443",
+      "excerpt": "404 Not Found | Not Found | The requested URL /research-labs was not found on this server."
+    },
+    {
+      "url": "https://www.ps.columbia.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "36a6dc8efea47b88fe8f574127276bde069978762a3bee5c60bd42a2ea0c7ab1",
+      "excerpt": "Research | Vagelos College of Physicians and Surgeons | Skip to content | Vagelos College of Physicians and Surgeons | Find People | Events | Alumni | Give Now | Search | About Us | About Us | Explore VP&S | Facts & Statistics"
+    },
+    {
+      "url": "https://www.ps.columbia.edu/research-labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "76d1dce9105204860e068696d7295b117e2812a39c754a24f8a406eb8168b8c1",
+      "excerpt": "404 | Privacy settings and cookie consent | We value your privacy | We use cookies to analyze website usage and improve it. Some cookies are necessary for the website to function and cannot be switched off. Other cookies help us measure performance and collect anonymous data. You can opt in or opt out of specific non-essential cookies below. | Show consent details | Cookie Preferences | On | Off |"
+    },
+    {
+      "url": "https://www.systemsbiology.columbia.edu/research",
+      "status": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.systemsbiology.columbia.edu/research\nCall log:\n  - navigating to \"https://www.systemsbiology.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.systemsbiology.columbia.edu/research\nCall log:\n  - navigating to \"https://www.systemsbiology.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://systemsbiology.columbia.edu/research-labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "a124a6972bb533c3488574119cf535fc47494b806476c65e87d479cdbae39eaf",
+      "excerpt": "Page not found | Columbia University Department of Systems Biology | ­ | Skip to main content | Columbia University Department of Systems Biology | Main menu | About | Overview | News | Events | Newsletters | Careers | Contact Us"
+    },
+    {
+      "url": "https://www.cellbiology.columbia.edu/research",
+      "status": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.cellbiology.columbia.edu/research\nCall log:\n  - navigating to \"https://www.cellbiology.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://www.cellbiology.columbia.edu/research\nCall log:\n  - navigating to \"https://www.cellbiology.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.pathology.columbia.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dc3828eecb578b14bd319fd85257ef07217b1429604dddb8a14d969e4aa0677d",
+      "excerpt": "Research | Pathology | Skip to content | Columbia University Irving Medical Center | Pathology | Faculty Directory | News | Events | Contact Us | Search | About Us | About Us | Faculty Directory"
+    },
+    {
+      "url": "https://www.cancer.columbia.edu/research/labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "5c6cc96d90ebcef4c8561d909e1f3e70513d5c45ce4f73c4155438a7bcdb3dbb",
+      "excerpt": "404 | Privacy settings and cookie consent | We value your privacy | We use cookies to analyze website usage and improve it. Some cookies are necessary for the website to function and cannot be switched off. Other cookies help us measure performance and collect anonymous data. You can opt in or opt out of specific non-essential cookies below. | Show consent details | Cookie Preferences | On | Off |"
+    },
+    {
+      "url": "https://www.dbmi.columbia.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "473890faaadde15dc8da2e9e0610bf9c5b08999b78d2ea135ba8a3329b89c919",
+      "excerpt": "Research - Columbia DBMI | Skip to content | Facebook-f | Twitter | Linkedin-in | Youtube | DBMI Home | News & Events | News | DBMI Seminar (2024-present) | DBMI Seminar (Past Presentations) | DBMI Retreats"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4493e87c2feeb38905f48f03f6c52a3d59c0ac3aab2949cfbf89faef9fe1cfc9",
+      "excerpt": "%PDF-1.4 | %���� | 86 0 obj <> | endobj | xref | 86 33 | 0000000016 00000 n | 0000001433 00000 n | 0000000956 00000 n | 0000001513 00000 n | 0000001698 00000 n | 0000001910 00000 n"
+    },
+    {
+      "url": "https://as.nyu.edu/departments/biology/research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "97185b4f349e6310dc6fb07b8bbe62b913a1671e8674fb98df99e29135b09fb4",
+      "excerpt": "Research | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/departments/chemistry/research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "aeeee73713f46c81f5817e9ce79cf28548f7cefc172ab7ed4080f28272ce7116",
+      "excerpt": "Research | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/departments/physics/research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "de914a840e57108ab0998d0a463c2f5c1d344fc3477b6661adbd5316db957885",
+      "excerpt": "Research | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/neural-science/research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ffc5c47b9692ce98454269df8748726e2816cf7f95e65933322d41b6bc0c5bfb",
+      "excerpt": "404 Not Found | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://cds.nyu.edu/research/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://cds.nyu.edu/research/labs/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research/labs/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cds.nyu.edu/research/labs/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://cs.nyu.edu/dynamic/research/labs/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "11b4beed33b2d1841e46bd64fec66cd2d14dbaf5466bffeab4107155c0bc94f0",
+      "excerpt": "Not Found | Not Found | The requested resource was not found on this server."
+    },
+    {
+      "url": "https://med.nyu.edu/research/labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "290c1bd7f924859398ef9d6d2f742bb484dc67782775d8d598e6e0990b2d9e28",
+      "excerpt": "Page not found | NYU Langone Health | Page not found | NYU Langone Health | Error: callback was not called | Skip to Main Content | Patient Care | NYU Grossman School of Medicine | NYU Grossman School of Medicine | NYU Grossman Long Island School of Medicine | Apply | Alumni | Events | Give"
+    },
+    {
+      "url": "https://med.nyu.edu/departments-institutes",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7854968d2a72a157084a74c60226b3b482c9d5dc230b2b1b6fa73b6f6e55d0ca",
+      "excerpt": "Departments & Institutes | NYU Langone Health | Departments & Institutes | NYU Langone Health | We use cookies and similar tools to give you the best website experience. By using our site, you accept our | websites privacy policy | . | . Opens in a new tab | Close | Skip to Main Content | Patient Care | NYU Grossman School of Medicine | NYU Grossman School of Medicine | NYU Grossman Long Island Sc"
+    },
+    {
+      "url": "https://biochem.weill.cornell.edu/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "6cedb3aa50c1e8cbebc01c4828c756cf9a0a322a46974f4207c4c0d398de67ae",
+      "excerpt": "404: Page Not Found | Department of Biochemistry & Biophysics | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://biochem.weill.cornell.edu/research/laboratories",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "c96a1e79bc9ee294b09ea906179c99351ae0108503f6cb8bcc43c674981f7e9f",
+      "excerpt": "404: Page Not Found | Department of Biochemistry & Biophysics | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://physiology.weill.cornell.edu/research/laboratories",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "908862c3a298873f221197805692c03bd18de21131feca3eb980b403e006b2f9",
+      "excerpt": "Page not found – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "02b4f832c3e28e61d884184836a5f38f4d0d9f2f513290c36a9d221a75abd3e1",
+      "excerpt": "Main Research Areas – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://microbiology.weill.cornell.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://microbiology.weill.cornell.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://microbiology.weill.cornell.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://pharmacology.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d36c71c1dd4e23c9b6563504e025246333334b2dbc4ba471dd23e1fa602942b8",
+      "excerpt": "Research | Pharmacology | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://cellbiology.weill.cornell.edu/research",
+      "status": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://cellbiology.weill.cornell.edu/research\nCall log:\n  - navigating to \"https://cellbiology.weill.cornell.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: net::ERR_CONNECTION_CLOSED at https://cellbiology.weill.cornell.edu/research\nCall log:\n  - navigating to \"https://cellbiology.weill.cornell.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://pediatrics.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cd6c301e00530e71a913f3d653ad4b289bbcb44ed19400d052403deddf52534b",
+      "excerpt": "Research | Pediatrics | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://medicine.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "daba2b7d61467d6973b6394c2c446d8d5e5443776373f974c3959e2856e6ae6d",
+      "excerpt": "Research | Weill Department of Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/neuroscience/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "05d65c79deedc1367941ff4007d9e36b30afb1f5f2971d63793adc7513ae6562",
+      "excerpt": "Neuroscience Research |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/neuroscience/research/laboratories",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "fa8447993a793d9db0f8b2f8744e6df0e08aae6f9de44ce627cc71018b14fe4d",
+      "excerpt": "Page Not Found | Page Cannot be Found (404) | The page you are looking for may have been removed, had its name changed, or is temporarily unavailable. | Please try the following: | Retype the page address, making sure that it is spelled correctly. | Return to the | Icahn School of Medicine of Mount Sinai home page | and look for links to the information you want. | Return to the previous page and "
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/genetics-genomic-sciences/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "fa8447993a793d9db0f8b2f8744e6df0e08aae6f9de44ce627cc71018b14fe4d",
+      "excerpt": "Page Not Found | Page Cannot be Found (404) | The page you are looking for may have been removed, had its name changed, or is temporarily unavailable. | Please try the following: | Retype the page address, making sure that it is spelled correctly. | Return to the | Icahn School of Medicine of Mount Sinai home page | and look for links to the information you want. | Return to the previous page and "
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/pharmacological-sciences/laboratories",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "fa8447993a793d9db0f8b2f8744e6df0e08aae6f9de44ce627cc71018b14fe4d",
+      "excerpt": "Page Not Found | Page Cannot be Found (404) | The page you are looking for may have been removed, had its name changed, or is temporarily unavailable. | Please try the following: | Retype the page address, making sure that it is spelled correctly. | Return to the | Icahn School of Medicine of Mount Sinai home page | and look for links to the information you want. | Return to the previous page and "
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/microbiology/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5f3ba1089e4f0cd73e799126d327a7a5fb9c50c78f1be258160a3ecfb24ad7aa",
+      "excerpt": "Microbiology Research Areas |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/structural-chemical-biology/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "fa8447993a793d9db0f8b2f8744e6df0e08aae6f9de44ce627cc71018b14fe4d",
+      "excerpt": "Page Not Found | Page Cannot be Found (404) | The page you are looking for may have been removed, had its name changed, or is temporarily unavailable. | Please try the following: | Retype the page address, making sure that it is spelled correctly. | Return to the | Icahn School of Medicine of Mount Sinai home page | and look for links to the information you want. | Return to the previous page and "
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/cell-developmental-biology/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "fa8447993a793d9db0f8b2f8744e6df0e08aae6f9de44ce627cc71018b14fe4d",
+      "excerpt": "Page Not Found | Page Cannot be Found (404) | The page you are looking for may have been removed, had its name changed, or is temporarily unavailable. | Please try the following: | Retype the page address, making sure that it is spelled correctly. | Return to the | Icahn School of Medicine of Mount Sinai home page | and look for links to the information you want. | Return to the previous page and "
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/oncological-sciences/laboratories",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8b1f0a4ed5b2020377247abb07037829165b421dc9cd823df7fbec46e0e19a0e",
+      "excerpt": "Oncology Sciences Laboratories |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/psychiatry/research/laboratories",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3038fee6e5e82526541bfb7ad9a683d287641c3b671dcaddc0d3bd5caeaf2637",
+      "excerpt": "Psychiatry Laboratories |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "https://www.ccny.cuny.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.ccny.cuny.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "59cca473e704f5768a875dd3521ea9ad738f770e4a1239439ba1e3336ee9783a",
+      "excerpt": "Research and Scholarship | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.brooklyn.cuny.edu/web/academics/research.php",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e5f1d9097af6adaad34139813bae601d6e2507f623e56910f37106aff2c80636",
+      "excerpt": "Research | Brooklyn College | Search | Menu | Request Information | Visit | Apply | Register | Give | Contact | Search | Academics | Undergraduate Majors & Minors"
+    },
+    {
+      "url": "https://www.gc.cuny.edu/research",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "cf69a6fe6be00f4c7c9147c43d462de0d1443a8da34be281b3f12f22ed0c04ee",
+      "excerpt": "Attention Required! | Cloudflare | Please enable cookies. | Sorry, you have been blocked | You are unable to access | gc.cuny.edu | Why have I been blocked? | This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phr"
+    },
+    {
+      "url": "https://asrc.gc.cuny.edu/research/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/research/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://asrc.gc.cuny.edu/research/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.citytech.cuny.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "635af8f6011451a8dfccaa5f432cdc31fc07a63f2f4cbe028d3ac8f8772699a8",
+      "excerpt": "Research - City Tech | Skip navigation | × | {{active_alert.title}} | {{active_alert.message}} | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | × | {{active_alert.title}} | {{active_alert.message}} | More Info | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | ×"
+    },
+    {
+      "url": "https://engineering.columbia.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://engineering.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://engineering.columbia.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.cs.columbia.edu/research/labs",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6cc45c9926df8f0e97c657ce2af944c0df2764796d081de1bcfd5fbaa1d9f9f",
+      "excerpt": "Labs | Department of Computer Science, Columbia University | Labs – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "http://engineering.nyu.edu/larx/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "01ae80bfd8d0d1ffb1bf918d163b432a8d3b6d4361250230a487db0303e820d5",
+      "excerpt": "LARX | Laboratory for Agile and Resilient Complex Systems | Skip to main content | LARX | Laboratory for Agile and Resilient Complex Systems | Search form | Search | Menu | Home | Research | People | Publications | Courses"
+    },
+    {
+      "url": "https://engineering.nyu.edu/larx/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "01ae80bfd8d0d1ffb1bf918d163b432a8d3b6d4361250230a487db0303e820d5",
+      "excerpt": "LARX | Laboratory for Agile and Resilient Complex Systems | Skip to main content | LARX | Laboratory for Agile and Resilient Complex Systems | Search form | Search | Menu | Home | Research | People | Publications | Courses"
+    },
+    {
+      "url": "http://www.pinkertonresearch.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "566a6de8ba5ffb374cbd027a520a7f941b1214288d829a3697000a5038d083db",
+      "excerpt": "Pinkerton Research Group - Home | Home | Team | Research | Publications | News | Outreach | Teaching | Instrumentation | Lab Olympics | Pinkies in Action | Contact"
+    },
+    {
+      "url": "https://www.pinkertonresearch.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "566a6de8ba5ffb374cbd027a520a7f941b1214288d829a3697000a5038d083db",
+      "excerpt": "Pinkerton Research Group - Home | Home | Team | Research | Publications | News | Outreach | Teaching | Instrumentation | Lab Olympics | Pinkies in Action | Contact"
+    },
+    {
+      "url": "http://www.pinkertonresearch.com/team.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e9e3bdd942a5e2aef0997c296af3182c70321394536c568b80c95ae8c5212717",
+      "excerpt": "Team - Pinkerton Research Group | Home | Team | Research | Publications | News | Outreach | Teaching | Instrumentation | Lab Olympics | Pinkies in Action | Contact"
+    },
+    {
+      "url": "https://www.pinkertonresearch.com/team.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e9e3bdd942a5e2aef0997c296af3182c70321394536c568b80c95ae8c5212717",
+      "excerpt": "Team - Pinkerton Research Group | Home | Team | Research | Publications | News | Outreach | Teaching | Instrumentation | Lab Olympics | Pinkies in Action | Contact"
+    },
+    {
+      "url": "http://www.miguelmodestino.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fed7222c4312500c32e03c7d90284ed29d74918fbc851a60d543c2891eb5f393",
+      "excerpt": "Modestino Group - Home | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us | Home | News | Team | Publications"
+    },
+    {
+      "url": "https://www.miguelmodestino.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fed7222c4312500c32e03c7d90284ed29d74918fbc851a60d543c2891eb5f393",
+      "excerpt": "Modestino Group - Home | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us | Home | News | Team | Publications"
+    },
+    {
+      "url": "http://www.miguelmodestino.com/team.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0a1e3eb1291f7fb56f0809ded89a379a3d9b136fc21e03ac47c7e5ab10effa52",
+      "excerpt": "Team - Modestino Group | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us | Home | News | Team | Publications"
+    },
+    {
+      "url": "https://www.miguelmodestino.com/team.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0a1e3eb1291f7fb56f0809ded89a379a3d9b136fc21e03ac47c7e5ab10effa52",
+      "excerpt": "Team - Modestino Group | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us | Home | News | Team | Publications"
+    }
+  ]
+}

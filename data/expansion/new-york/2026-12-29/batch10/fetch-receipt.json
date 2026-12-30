@@ -1,0 +1,103 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:13:53.394422+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. Known blocked CCNY, Columbia, and NYU hosts were not re-probed.",
+  "urls": [
+    {
+      "url": "https://www.hunter.cuny.edu/student-engagement-initiatives/research-opportunities/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "494d646da40797bcbf5f9a629905e986d0645633b7dc51ee239e7e50aaf739b8",
+      "excerpt": "Research Opportunities | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/psychology/faculty-and-staff/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f1ef006885f3b778063b31712503021419c03a822d78e0838f8370bd9f4fb51f",
+      "excerpt": "Psychology Department Faculty and Staff | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://barnard.edu/lab-list",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "76700d37412c3d80fa0f9f8c33f4abbe2e3bd762e389c8135b43ea9baced21b4",
+      "excerpt": "Access denied | Barnard College | Skip to main content | Barnard College | Columbia University | Resources | Academic Calendar | Campus Maps | Helpful Resources | Offices and Services | Digital Accessibility | Info For | Faculty"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/biochemistry/labs",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d7d85cc735672fafb236b9d6a410ad4206888cd586472744d4f270c0f260332f",
+      "excerpt": "Biochemistry Labs | Department of Biochemistry | Albert Einstein College of Medicine | Biochemistry | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/developmental-molecular-biology/laboratory-personnel",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cf8c826677dcaa438cafc1f03b5c8d1d861480f5c317f1df582a98a0330362de",
+      "excerpt": "Laboratory Personnel | Developmental & Molecular Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/regenerative-biology/laboratories",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bb4c66af9311d1eb061d435a5a8864dbd8dea8e555a2b53d6b2f5a4435987e14",
+      "excerpt": "Developmental & Regenerative Biology Research Labs |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/neuroscience/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "05d65c79deedc1367941ff4007d9e36b30afb1f5f2971d63793adc7513ae6562",
+      "excerpt": "Neuroscience Research |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "https://icahn.mssm.edu/education/phd/neuroscience/laboratories",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "acd8edca6a4a479adbc11b6d56e064e70c11fe8754f5e599b046d2802ed8b665",
+      "excerpt": "Neuroscience PhD Program Laboratories |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients"
+    },
+    {
+      "url": "https://radiationoncology.weillcornell.org/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "112320a1b8a44128206cc162972a938af4ed3786acc0a84c838ea00e97ba4ba6",
+      "excerpt": "Research | Radiation Oncology | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://www.jjay.cuny.edu/academics/graduate-programs/ma-forensic-psychology/masters-student-research-group",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fd2c1cc91d20fb102ef1e9af16ed7513b10f75a82e160cba9de94619b90ac12d",
+      "excerpt": "Master’s Student Research Group | John Jay College of Criminal Justice | Skip to main content | Donate now | Apply now | Toggle navigation | Donate now | Apply now | Main navigation | Apps & Links | About | Fast Facts | Strategic Plan 2025-30"
+    },
+    {
+      "url": "https://www.stjohns.edu/academics/research-programs-and-opportunities/faculty-research-initiatives/neuroscience-research-group",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b7bdf323f1202edbaba397793cab1746ce30f3d2d9190ec6ad64801bab942c8f",
+      "excerpt": "Neuroscience Research Group | St. John's University | New York | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    },
+    {
+      "url": "https://biology.columbia.edu/content/cell-developmental-and-stem-cell-biology",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://biology.columbia.edu/content/cell-developmental-and-stem-cell-biology\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://biology.columbia.edu/content/cell-developmental-and-stem-cell-biology\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    }
+  ]
+}

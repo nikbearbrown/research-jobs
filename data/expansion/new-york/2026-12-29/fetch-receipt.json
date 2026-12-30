@@ -1,0 +1,172 @@
+{
+  "checked_on": "2026-12-29",
+  "scope": "five named NYC labs from Cornell Tech, NYU computer science, and Columbia computer science",
+  "urls": [
+    {
+      "url": "https://tech.cornell.edu/research/labs/",
+      "status": 200,
+      "method": "http",
+      "chars": 15335,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/tech-cornell-edu-research-labs.txt",
+      "render": false
+    },
+    {
+      "url": "https://tech.cornell.edu/people/faculty/",
+      "status": 200,
+      "method": "http",
+      "chars": 24461,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/tech-cornell-edu-people-faculty.txt",
+      "render": false
+    },
+    {
+      "url": "https://tech.cornell.edu/people/mor-naaman/",
+      "status": 200,
+      "method": "http",
+      "chars": 16226,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/tech-cornell-edu-people-mor-naaman.txt",
+      "render": false
+    },
+    {
+      "url": "http://stech.nyc/",
+      "status": 200,
+      "method": "http",
+      "chars": 15583,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/stech-nyc.txt",
+      "render": false
+    },
+    {
+      "url": "https://cs.nyu.edu/dynamic/research/areas/",
+      "status": 200,
+      "method": "http",
+      "chars": 21086,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/cs-nyu-edu-dynamic-research-areas.txt",
+      "render": false
+    },
+    {
+      "url": "https://cs.nyu.edu/dynamic/people/faculty/",
+      "status": 200,
+      "method": "http",
+      "chars": 37836,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/cs-nyu-edu-dynamic-people-faculty.txt",
+      "render": false
+    },
+    {
+      "url": "https://frl.nyu.edu/about/",
+      "status": 200,
+      "method": "http",
+      "chars": 1902,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/frl-nyu-edu-about.txt",
+      "render": false
+    },
+    {
+      "url": "https://frl.nyu.edu/contact-us/",
+      "status": 200,
+      "method": "http",
+      "chars": 1387,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/frl-nyu-edu-contact-us.txt",
+      "render": false
+    },
+    {
+      "url": "https://cims.nyu.edu/gcl/",
+      "status": 200,
+      "method": "http",
+      "chars": 5887,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/cims-nyu-edu-gcl.txt",
+      "render": false
+    },
+    {
+      "url": "https://cims.nyu.edu/gcl/people.html",
+      "status": 200,
+      "method": "http",
+      "chars": 6586,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/cims-nyu-edu-gcl-people-html.txt",
+      "render": false
+    },
+    {
+      "url": "https://cims.nyu.edu/gcl/daniele.html",
+      "status": 200,
+      "method": "http",
+      "chars": 67859,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/cims-nyu-edu-gcl-daniele-html.txt",
+      "render": false
+    },
+    {
+      "url": "https://cims.nyu.edu/gcl/denis.html",
+      "status": 200,
+      "method": "http",
+      "chars": 195445,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/cims-nyu-edu-gcl-denis-html.txt",
+      "render": false
+    },
+    {
+      "url": "https://www.cs.columbia.edu/research/labs/",
+      "status": 200,
+      "method": "http",
+      "chars": 13474,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/www-cs-columbia-edu-research-labs.txt",
+      "render": true
+    },
+    {
+      "url": "https://www.cs.columbia.edu/people/faculty/",
+      "status": 200,
+      "method": "http",
+      "chars": 41245,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/www-cs-columbia-edu-people-faculty.txt",
+      "render": true
+    },
+    {
+      "url": "https://causalai.net/",
+      "status": 200,
+      "method": "http",
+      "chars": 75236,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/causalai-net.txt",
+      "render": false
+    },
+    {
+      "url": "https://ceal.cs.columbia.edu/people",
+      "status": 200,
+      "method": "playwright",
+      "chars": 82177,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/ceal-cs-columbia-edu-people.txt",
+      "render": true
+    },
+    {
+      "url": "https://ceal.cs.columbia.edu/joinCEAL",
+      "status": 200,
+      "method": "playwright",
+      "chars": 3404,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/ceal-cs-columbia-edu-joinceal.txt",
+      "render": true
+    },
+    {
+      "url": "https://ceal.cs.columbia.edu/contact",
+      "status": 200,
+      "method": "http",
+      "chars": 1489,
+      "evidence": "data/expansion/new-york/2026-12-29/evidence/ceal-cs-columbia-edu-contact.txt",
+      "render": true
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://cs.nyu.edu/home/people/faculty.html",
+      "reason": "HTTP 403 to the project User-Agent; not bypassed."
+    },
+    {
+      "url": "https://shiriazenkot.com/",
+      "reason": "robots.txt Disallow: / ; not fetched."
+    },
+    {
+      "url": "https://wp.nyu.edu/cilvr/",
+      "reason": "CILVR is a multi-PI lab; wp.nyu.edu Crawl-delay 30. Not recorded in this five-lab pilot."
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/causal-artificial-intelligence-lab/",
+      "reason": "Department lab page named the lab but rendered empty; lab site used instead."
+    },
+    {
+      "url": "https://wan-research-group.github.io/people.html",
+      "reason": "Wan Lab people page has no named roster; left out of the five-lab set."
+    }
+  ]
+}

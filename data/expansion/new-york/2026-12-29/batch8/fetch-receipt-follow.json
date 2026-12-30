@@ -1,0 +1,519 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-30T00:19:19.588983+00:00",
+  "note": "Follow-up fetches for math, physics, chemistry, Hunter, and lab people pages. Concise excerpts only.",
+  "urls": [
+    {
+      "url": "https://math.nyu.edu/dynamic/research/research-centers-labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ad8dbb0ae1237506bdaaf70e2ca3432ae6462f59b6d56bade6a4ac3537b40a35",
+      "excerpt": "Research Centers & Labs | Department of Mathematics | NYU Courant | Skip to main content | Toggle Menu | Home | About | Welcome | Contact Us | Employment | Directions | People | Faculty | Postdocs"
+    },
+    {
+      "url": "https://math.nyu.edu/dynamic/research/pages/magneto-fluid-dynamics-division/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8325a21f75fea3eb57fb26fff4c624bab29a5039a82aeb3e0eddf20deff46d67",
+      "excerpt": "Magneto-Fluid Dynamics Division | Department of Mathematics | NYU Courant | Skip to main content | Magneto-Fluid Dynamics Division | Toggle Menu | Home | People | Seminar | Home | People | Seminar | Magneto-Fluid Dynamics Division | The Magneto-Fluid Dynamics Division was founded by Harold Grad, who initiated his research on the mathematical problems of plasma physics in 1954. Today, the research "
+    },
+    {
+      "url": "https://math.nyu.edu/dynamic/research/pages/research-and-training-group-mathematical-modeling-and-simulation/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d238676507787973652080b1094d16467a456d0871156fdfd30fd66a0536a3f3",
+      "excerpt": "Research and Training Group in Mathematical Modeling and Simulation | Department of Mathematics | NYU Courant | Skip to main content | Research and Training Group in Mathematical Modeling and Simulation | Toggle Menu | Home | People | Home | Faculty | Postdocs | Graduate Students | Undergraduate Students | Activities"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "de914a840e57108ab0998d0a463c2f5c1d344fc3477b6661adbd5316db957885",
+      "excerpt": "Research | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/applied-math-lab.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "4125006cb7f940a5dbd0da85d7a263c0ec097d1f0a06798e6f226147a04fba27",
+      "excerpt": "Applied Math Lab | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/applied-mathematical-physics-and-fluid-dynamics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "03bf301369a6df125193034bec9c117e85b884ef26d48e6dfa51fa63a2296c30",
+      "excerpt": "Applied Mathematical Physics and Fluid Dynamics | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/center-for-soft-matter-research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "7a56198a5fc14c1df91c8c2a7317fa3fe65ad4bae78bae722b5b074041717915",
+      "excerpt": "Center for Soft Matter Research | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/center-for-quantum-phenomena.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "3e8e4bd8349b3cca1e07404925676c7bd0eb9893016919ef0573d87339fac39f",
+      "excerpt": "Center for Quantum Phenomena | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/center-for-quantum-information-physics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "2d879875263baabca93a80e0a57f280097903ede51a61506848e7784ea87c3a7",
+      "excerpt": "Center for Quantum Information Physics | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/center-for-cosmology-and-particle-physics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "0fdab9aa853e76eee641f909728fadec85f2bf8d47745210611f4d3b7fed1fbf",
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/condensed-matter-physics.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/physics/research/condensed-matter-physics.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/physics/research/condensed-matter-physics.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/people/faculty.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/physics/people/faculty.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/physics/people/faculty.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/inorganic-chemistry.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/inorganic-chemistry.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/inorganic-chemistry.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/chemical-biology.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/chemical-biology.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/chemical-biology.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/nanoscience-and-materials.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "2a02c8d81bc439b0c4756fa6ed7e5dcd7fedca8aabdcc77e06118bd70f8b1399",
+      "excerpt": "Nanoscience and Materials | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/theoretical-and-computational-chemistry.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "3ce2502e1665734a638ba401ae0405a8e1aaf54b502fd10ba66489640bfb1ee7",
+      "excerpt": "Theoretical and Computational Chemistry | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/organic-chemistry.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f91415b243fece1fee61db771e7407f24d57ec82f28def50e44d7cb41ea48741",
+      "excerpt": "Organic Chemistry | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/research/physical-chemistry.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "9b4c019705ec601c1ecd0ae4a7b011948a39a4a26547abdff3b8df45c53f80d0",
+      "excerpt": "Physical Chemistry | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/chemistry/people/faculty.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "dc94810eaa6da3aa7bf1276687f12e52f569dcfc6be48738a73643e30a22f7bc",
+      "excerpt": "Faculty | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://wp.nyu.edu/cilvr/people/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "53367e7cc4b6f3acc8598de7a9339294ed843e9a68e1fc0b609529073590d2e6",
+      "excerpt": "Page not found | Skip to main content | CILVR at NYU | Menu | CILVR Home | About CILVR | People | Publications | Teaching | Sponsors | Carbon Neutral Lab | Seminar"
+    },
+    {
+      "url": "https://wp.nyu.edu/ml2/people/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0a634e35e79d6560f03e72074a9157b3d0f7fc7deb8d205507b5c99a122544d7",
+      "excerpt": "People – ML² | Skip to content | ML² | Machine Learning for Language at NYU | Menu | The Lab | People | Faculty | Sam Bowman | Co-PI ( | on leave | )"
+    },
+    {
+      "url": "https://cs.nyu.edu/acsys/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d72736a6ca35131b115d93e5056385141b3a7ac51af936c6799c2dc60dcc53bd",
+      "excerpt": "Analysis of Computer Systems Group - New York University | Home | Research | Alumni | About | The Analysis of Computer Systems (ACSys) group works in formal methods, programming languages, and verification. The aim of ACSys is to study, understand, and advance the techniques of formal methods and logic to develop frameworks for proving correctness of software. | The long-term goal of ACSys is to i"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/labs/the-barnard-accessible-and-accelerated-robotics-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b879a0e082d47448715999296da4839e2839f415121d7506afbd1ec9276ac249",
+      "excerpt": "The Barnard Accessible and Accelerated Robotics Lab | Department of Computer Science, Columbia University | The Barnard Accessible and Accelerated Robotics Lab – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Direct"
+    },
+    {
+      "url": "https://daklab.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6f6821c5bc71278a2cdf76ed6f97eb2b1456c72117c63f052b82aef241f169d",
+      "excerpt": "Knowles lab | Knowles lab | Machine learning and genomics | About | Research | People | Publications | Software | Reports/Abstracts/Presentations | Twitter | Github | Email"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/physics/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c233c2a31e8cb90b3439f5abae802922e1d0c62f14610956aa975c1f6c463fd3",
+      "excerpt": "Research | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/physics/research/biomedical-photonics-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b2b577e832c0183ec1a67bd9814586f37d7409aa84f2c10a1327b2c6e9316181",
+      "excerpt": "Biomedical Photonics Laboratory | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/physics/research/ultrafast-optics-and-spectroscopy-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ef5381ca60ee12bf97b21fbd5328a3a3b505ecad2221271004e62f3a544aeabb",
+      "excerpt": "Ultrafast Optics and Spectroscopy Laboratory | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/physics/research/laser-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3b1a040bdba94981e3d5fcbe11406db00ab126a7376b6761629ed15f3a5043b7",
+      "excerpt": "Laser Laboratory | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/physics/research/solid-state-nmr-epr-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "07a0837716fe29eb23f62c93911f4ef53eff7c2600a3c90d522c9285d0b61f3f",
+      "excerpt": "Solid State NMR/EPR Laboratory | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/computer-science/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6881c873e0c60e153b0a6f45e28b1f577738db91bcf7ad399844f8f1c5a1683c",
+      "excerpt": "Research | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/computer-science/faculty-and-staff/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8fc1cb57dc39c4ada85691bba780c2bdb151b3843a4a7c8b6b3aebcf686b3fd1",
+      "excerpt": "Computer Science Faculty and Staff | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.csi.cuny.edu/academics-and-research/research-centers",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "86dd24c614a2d977b3b5bb36944a9c4578b239401276dc888c28f1ccbcede0b0",
+      "excerpt": "Research Centers | Academics and Research | College of Staten Island Website | Skip to main content | Search | Admissions & Aid | Admissions & Aid | See all | Find Your Fit | Explore CSI | Visit CSI | Paying for College | Financial Aid | Request Information"
+    },
+    {
+      "url": "https://www.lehman.edu/oracle/research-at-lehman/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bbe5eb8872ef1adb662c14453a25d655c8551615a61b024ea4dc3165c38f58a7",
+      "excerpt": "Research at Lehman | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/2026/meet-the-faculty-seeking-phd-students/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6239d0c68b5c04518bb91627cedf8b8cce075e0e244b71fb847f37e843f103cb",
+      "excerpt": "Meet the Faculty Seeking PhD Students | Department of Computer Science, Columbia University | Meet the Faculty Seeking PhD Students – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/nonlinear-dynamics-and-chaos.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f661828a4c63e61b97f8f720b72a62f64d18674d49107c1b059e65e4913d0874",
+      "excerpt": "Nonlinear Dynamics and Chaos | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/statistical-and-mathematical-physics.html",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/physics/research/statistical-and-mathematical-physics.html\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://as.nyu.edu/content/nyu-as/as/departments/physics/research/statistical-and-mathematical-physics.html\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/astrophysics-and-cosmology.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "6fd69e5ca04ff8ca90fd2b0832abe5f0c8821054d6fe8acde64c23622c25f15d",
+      "excerpt": "Astrophysics and Cosmology | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/theoretical-particle-physics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "76aa91cb17711fde12c225caa495dc342c432a02b8c9cd5ed03bffe2523e6e59",
+      "excerpt": "Theoretical Particle Physics | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/atomic-molecular-and-optical-physics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f3fb9edccaa2bfc5c63e4ea8d0c4afe9e69a8b41c5adc75650d0af919b51086c",
+      "excerpt": "Atomic Molecular and Optical Physics | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/physics/research/experimental-elementary-particle-physics.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "9189799270911369bb38de39984b1157dd3ab53ef50ab5ebefcb4ad3b14fa36a",
+      "excerpt": "Experimental Elementary Particle Physics | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://math.nyu.edu/aml/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2f5ec77208cf0b6da0bcf3d89088b434a6252f3a5e743f966cc90bf030852500",
+      "excerpt": "The Applied Mathematics Laboratory at the Courant Institute – Group Project | Skip to main content | Skip to footer | The Applied Mathematics Laboratory at the Courant Institute | Group Project | Home | Research | People | History | Seminar | Publications | Oct 28 2026"
+    },
+    {
+      "url": "http://caos.cims.nyu.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "0133058be83c981a7122e767ef31353196d9ebadb544a8987fd87e4cf6efebcb",
+      "excerpt": "Home | Center for Atmosphere Ocean Science | NYU Courant | Skip to main content | Center for Atmosphere Ocean Science | Toggle navigation | Home | People | Faculty | Postdocs and Visitors | PhD Students | Alumni | Directory (Courant access only) | PhD Program"
+    },
+    {
+      "url": "https://physics.nyu.edu/content/nyu-as/as/departments/physics/research.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "24374f602f027ae76df883b45b2a82c3ea7a5b222cb95edec6d3ac60015a49cf",
+      "excerpt": "404 Not Found | Not Found | The requested URL was not found on this server."
+    },
+    {
+      "url": "https://physics.nyu.edu/content/nyu-as/as/departments/physics/research/applied-math-lab.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "24374f602f027ae76df883b45b2a82c3ea7a5b222cb95edec6d3ac60015a49cf",
+      "excerpt": "404 Not Found | Not Found | The requested URL was not found on this server."
+    },
+    {
+      "url": "https://physics.nyu.edu/content/nyu-as/as/departments/physics/people/faculty.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "24374f602f027ae76df883b45b2a82c3ea7a5b222cb95edec6d3ac60015a49cf",
+      "excerpt": "404 Not Found | Not Found | The requested URL was not found on this server."
+    },
+    {
+      "url": "https://wp.nyu.edu/built/people/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "197a497baec56e6379bf910ad73f7d22ec025a8c9188e8196264d8e106086000",
+      "excerpt": "People | BUILT @ NYU | Skip to content | BUILT @ NYU | Behavioral Urban Informatics, Logistics, and Transport Laboratory | Menu | About BUILT | People | Principal Investigator | Active Researchers | Visiting Scholars | Past Researchers | Research"
+    },
+    {
+      "url": "https://wp.nyu.edu/built/people/principal-investigator/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "86d22cea8de4a61e03c6f0070f42e438078e9f8d05a3447022f5fd609eb91816",
+      "excerpt": "Page not found | BUILT @ NYU | Skip to content | BUILT @ NYU | Behavioral Urban Informatics, Logistics, and Transport Laboratory | Menu | About BUILT | People | Principal Investigator | Active Researchers | Visiting Scholars | Past Researchers | Research"
+    },
+    {
+      "url": "http://engineering.nyu.edu//bilab/research-team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e1fa994dd81ca3c0b08f99aa3b4a8d1bf593d3528d3f4efa3cdf3c6ee26fd435",
+      "excerpt": "biLAB | Building Informatics and Visualization Lab | Toggle navigation | About | Research Team | Projects | Current Projects | Past Projects | Publications | Journals | Book Chapters | Conferences | News"
+    },
+    {
+      "url": "https://www.juanitahidalgo-lab.com/team",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8bbf4220d28b5a13c29199dd888c4b6d6f2bd6145c2683c6695e4281277b4f90",
+      "excerpt": "Team — NYU Hidalgo Lab | 0 | Skip to Content | NYU Hidalgo Lab | Home | Team | Research | Publications | Gallery/News | Contact | Open Menu | Close Menu"
+    },
+    {
+      "url": "https://www.tsirigos.com/our-lab",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "b40a64422a3a82a9fa8bc441d921dd0bbf5bcc0be80ef11f788c1ff19d6b6a86",
+      "excerpt": "500 Internal Server Error | Internal Server Error | The server encountered an internal error or | misconfiguration and was unable to complete | your request. | Please contact the server administrator at | webmaster@tsirigoslab.zapphosting.com to inform them of the time this error occurred, | and the actions you performed just before this error. | More information about this error may be available "
+    },
+    {
+      "url": "https://wp.nyu.edu/hsr/principal-investigators/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d426591179c1563764bf4174a400525cb771e380f471ba0fbf374ed2afe1ae61",
+      "excerpt": "Principal Investigators | Skip to primary navigation | Skip to main content | Home | Resources | Ballistic Ranges | PDV | Geotechnical Lab | Drop Weight Apparatus | Transparent Soils | CPT | Simulations"
+    },
+    {
+      "url": "https://longlab.med.nyu.edu/group",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4f0895e7026ff059e9f8f2015e00345e1e1ec0727833674d1875a05d96d7a5d4",
+      "excerpt": "Group | Long Lab | research | group | publications | jobs | contact | Select Page | Lab Members | Michael Long | Principal Investigator | Michael Long studies the neural circuits that underlie complex behavior. He trained with Barry Connors (Brown University) and Michale Fee (MIT). His laboratory examines brain networks during the perception or production of skilled movements (often vocalizations)"
+    },
+    {
+      "url": "https://livinginterfaces.org/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7672f44003e4a0721ab9514a254b736f1d826757a9504c8ae3a6c98e96fdde58",
+      "excerpt": "People | henaff-lab | Projects | Topics | People | What's Happening | Teaching | People | Elizabeth Hénaff | Elizabeth Hénaff | Diedre Brown | Diedre Brown"
+    },
+    {
+      "url": "http://mechatronics.engineering.nyu.edu/about",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2f1cf8e432dbe74a0efaa19e0321c43c82bad47289758e779fd3814158be65c7",
+      "excerpt": "Mechatronics, Controls, and Robotics Lab | NYU Tandon School of Engineering | toggle navigation | About | Background | Evolution of Mechatronics | Elements of Mechatronics | Rationale | Approaches | Lab | Laboratory Experiment Manual | Experiments | Equipment Manuals"
+    },
+    {
+      "url": "https://neural-circuits-and-algorithms.github.io/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ceaf5e8e4aab71d5f775d0f0eebf3ad6eddb350f6dfce08644000cf6bd0d0462",
+      "excerpt": "Neural Circuits and Algorithms | People | CHKLOVSKII LAB | Toggle navigation | Blog | Careers | People | (current) | Publications | People | Our team, past and present | Current | Agnish Behera, Ph.D."
+    },
+    {
+      "url": "https://www.neuroinformaticslab.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b7e325295df1e5a43e55f666cc44d4b6140c4cf6e4c4edf2ea20960232c8ba82",
+      "excerpt": "Neuroinformatics lab | Skip to content | Menu | Main | Team | Publications | Funding | Job Openings | Neuroinformatics | CS-GY 9223 | Computer Vision | CS-GY 6643"
+    },
+    {
+      "url": "https://sites.google.com/nyu.edu/zamlab/team",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "54402727a78273d084d8e95208648f12c148bffc31b0f57a97fb045a9bbe0b31",
+      "excerpt": "Team | Search this site | Embedded Files | Skip to main content | Skip to navigation | Home | Research | News | Team | Publications | Join us | Contact us"
+    },
+    {
+      "url": "https://sites.google.com/nyu.edu/zamlab/join-us",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "77544338749a9840a0e7e997cfba69e5b3d93d089ad9a2ca0698e872ceafe34d",
+      "excerpt": "Join us | Search this site | Embedded Files | Skip to main content | Skip to navigation | Home | Research | News | Team | Publications | Join us | Contact us"
+    },
+    {
+      "url": "https://wp.nyu.edu/amm_lab/research_team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b2eb2a0126adf9d9d077524c114b35138109a861e5bb6f9e5ec002e5c0e743d1",
+      "excerpt": "Research Team | Skip to main content | Skip to primary sidebar | AMMLab | AMMLab Home | Research Team | Research | Publications | ART GALLERY | Lab Resources | News | Contact Us"
+    },
+    {
+      "url": "https://wp.nyu.edu/amm_lab/contact-us/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cfdddd1da2c6159f48c314d1a1631b7a995503cdc8f759f306d9e6777d134461",
+      "excerpt": "Contact Us | Skip to main content | Skip to primary sidebar | AMMLab | AMMLab Home | Research Team | Research | Publications | ART GALLERY | Lab Resources | News | Contact Us"
+    },
+    {
+      "url": "http://engineering.nyu.edu/composites/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "62a674d0aa789376b7be9c539303b1d1d16b1028ff4f7b09ea1c6116c8f72708",
+      "excerpt": "Intro | Skip to primary navigation | Skip to main content | Skip to primary sidebar | Composite Materials and Mechanics Laboratory | Innovation in Lightweight Materials | Home | Research | People | Dr. Nikhil Gupta | Dr. Dzung Luong | Dr. Rakesh Behera"
+    },
+    {
+      "url": "https://www.cdr.rfmh.org/research/ginsberg-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "70b6f18627104a775660a94fcfe46a096be79aa9bbf2fe726935880eba1936ee",
+      "excerpt": "Stephen D. Ginsberg, PhD laboratory | Center for Dementia Research | 845-398-5423 | cdrinfo@nki.rfmh.org | Twitter | Administration | Directory | Contact Us | About Us | Research | Seminars | News | Training / Careers"
+    },
+    {
+      "url": "https://tech.cornell.edu/research/labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1fe725bb5a9feb493b952d7b602a0aba7fe980a2ab2b0214263901449821c95e",
+      "excerpt": "Cornell Tech - Labs | Skip to Main Content | Academics | Master's Programs | Overview | Jacobs Technion-Cornell Dual MS Degrees – Connective Media Concentration | Jacobs Technion-Cornell Dual MS Degrees – Health Tech Concentration | Jacobs Technion-Cornell Dual MS Degrees – Urban Tech Concentration | Johnson Cornell Tech MBA | Johnson Cornell Tech MBA Future Tech Leaders Program | Master of Engine"
+    }
+  ]
+}

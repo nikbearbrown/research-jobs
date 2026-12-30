@@ -1,0 +1,15 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:24:44.342976+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://dermatology.weill.cornell.edu/our-faculty",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7136ac3484283f1c0e7d5a6bafb743fe9a456729494ac28cca293e665a0a7569",
+      "excerpt": "Our Faculty | Israel Englander Department of Dermatology | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    }
+  ]
+}

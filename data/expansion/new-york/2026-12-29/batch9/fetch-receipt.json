@@ -1,0 +1,159 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:02:35.425723+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. Known blocked CCNY, Columbia, and NYU hosts were not re-probed.",
+  "urls": [
+    {
+      "url": "https://www.brooklyn.edu/biology/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "03c3f1cf0af9c3c3af7b0816770c9e655d2b8d8d2bb8a5d24b238a9e8c887bf9",
+      "excerpt": "Biology Research | Brooklyn College | Search | Menu | Request Information | Visit | Apply | Register | Give | Contact | Search | Academics | Undergraduate Majors & Minors"
+    },
+    {
+      "url": "https://www.brooklyn.edu/health-and-nutrition-sciences/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e6595562d335db461c8aa5624d47fe9c7294b28728bce9395fe1e4c02bd3652d",
+      "excerpt": "Health and Nutrition Sciences Faculty Research | Brooklyn College | Search | Menu | Request Information | Visit | Apply | Register | Give | Contact | Search | Academics | Undergraduate Majors & Minors"
+    },
+    {
+      "url": "https://www.brooklyn.edu/psychology/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "313b54595760360b2953f59820b8695cfea72d269210672c6323e8bf31e18a09",
+      "excerpt": "Psychology Faculty Research | Brooklyn College | Search | Menu | Request Information | Visit | Apply | Register | Give | Contact | Search | Academics | Undergraduate Majors & Minors"
+    },
+    {
+      "url": "https://www.brooklyn.edu/chemistry-biochemistry/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d670c99685d5ee0275e67618d31844bb51b7ebbf6e082b048bdf1fe2b52c0c4e",
+      "excerpt": "Research | Brooklyn College | Search | Menu | Request Information | Visit | Apply | Register | Give | Contact | Search | Academics | Undergraduate Majors & Minors"
+    },
+    {
+      "url": "https://www.brooklyn.edu/physics/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "856eb159570a69243fc3a110b3408365551b380a02e23f50537192b7faba1103",
+      "excerpt": "Research | Brooklyn College | Search | Menu | Request Information | Visit | Apply | Register | Give | Contact | Search | Academics | Undergraduate Majors & Minors"
+    },
+    {
+      "url": "https://www.brooklyn.edu/cis/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8e5fb52cc2622d2d2250807dfdca974e6aa6b7c088078f8f693c640c84508f4a",
+      "excerpt": "Faculty Research | Brooklyn College | Search | Menu | Request Information | Visit | Apply | Register | Give | Contact | Search | Academics | Undergraduate Majors & Minors"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/chem/research-groups/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "517cf73a2e2271c26d7d576c44650f38a130410a2ae614068a444d01a9d3e102",
+      "excerpt": "Research Groups | Chemistry and Biochem | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/people-faculty/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "19541dc5a31bbdcd0dd77df8bc0901daeee49d2dc495e985bbdb829525fd8bac",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/ougr/faculty-staff/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f52c5395657c3ab53eec5502681dc33bed808e6e1fff546051ce4beb50b783ba",
+      "excerpt": "Faculty / Staff | Undergraduate Research | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.lehman.edu/academics/health-human-services-nursing/speech-language-hearing-sciences/Research-Labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cebbd9e210010f3684d61e3ccebf4a42670903f69d2902cadbb4d0a70b88cf97",
+      "excerpt": "Research Labs | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    },
+    {
+      "url": "https://www.lehman.edu/academics/natural-social-sciences/biology/faculty-research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "115c37a74e7ac890aefb2441432d5aeaa3e5d16c3cb6461a5dd9776e0cc3a5be",
+      "excerpt": "Faculty Research | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    },
+    {
+      "url": "https://www.lehman.edu/academics/natural-social-sciences/chemistry/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3d9f2afb4f163ada7f3f1d22a2578dab7812bc44dda929e8ad0c3accb4924179",
+      "excerpt": "Research | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    },
+    {
+      "url": "https://www.fordham.edu/academics/departments/computer-and-information-science/research/research-labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "29765d0a6211fb462722a3a4b4d6c9e8542da7f39ce8344ab2b244442006dd1a",
+      "excerpt": "CIS Research Labs | Fordham | Skip to Main Content | Log in | Information For | Information for dropdown links | Current Students | Faculty and Staff | Families | Alumni | Find a Degree | Find People | Apply"
+    },
+    {
+      "url": "https://www.fordham.edu/academics/departments/psychology/about-us/research-lab-groups/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "957bc5dfb77409a09df93b9f2abb21461942b3c629a04a1b2462be86ba699229",
+      "excerpt": "Psychology Research Lab Groups | Fordham | Skip to Main Content | Log in | Information For | Information for dropdown links | Current Students | Faculty and Staff | Families | Alumni | Find a Degree | Find People | Apply"
+    },
+    {
+      "url": "https://www.stjohns.edu/academics/schools/college-pharmacy-and-health-sciences/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f9fa247568aca436f1c6c9764059a3e6c7e80109eee010985b6c6a1e62a7c851",
+      "excerpt": "College of Pharmacy and Health Sciences Research and Laboratories | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    },
+    {
+      "url": "https://www.stjohns.edu/academics/schools/college-pharmacy-and-health-sciences/research/dr-gillespies-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bc99fd5c12b7c34dfb5e77148e22afc41cfb89c1a2cf66295659bf8276444a58",
+      "excerpt": "Dr. Gillespie's Lab | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    },
+    {
+      "url": "https://www.stjohns.edu/academics/schools/college-pharmacy-and-health-sciences/research/serajuddin-research-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7bebe3ddd1e8eac8c02e2cfc65d394ef8f8fe4170e9f53f4c86918025cc94bc7",
+      "excerpt": "Serajuddin Research Lab | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    },
+    {
+      "url": "https://www.stjohns.edu/academics/schools/college-pharmacy-and-health-sciences/research/yoganathan-research-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "15010f662a83dc5a1dc99c26e723304698d61b270821ec5d4ea31d78cde35871",
+      "excerpt": "Yoganathan Research Lab | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    },
+    {
+      "url": "https://www.stjohns.edu/health-data-science-research-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e21bf14bd51f106cb318f48749262c0fe6f517dd9b056e668bbccaaebe404068",
+      "excerpt": "Health Data Science Research Lab | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    }
+  ]
+}

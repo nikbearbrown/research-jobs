@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-29",
+  "retrieved_at": "2026-12-30T00:53:57.796113+00:00",
+  "note": "Profile, lab-directory, and people-page fetches for NYU chemistry and physics, Columbia CS labs, Hunter, CSI, and remaining Tandon pages. Concise excerpts only.",
+  "urls": [
+    {
+      "url": "http://math.nyu.edu/aml/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2f5ec77208cf0b6da0bcf3d89088b434a6252f3a5e743f966cc90bf030852500",
+      "excerpt": "The Applied Mathematics Laboratory at the Courant Institute – Group Project | Skip to main content | Skip to footer | The Applied Mathematics Laboratory at the Courant Institute | Group Project | Home | Research | People | History | Seminar | Publications | Oct 28 2026"
+    },
+    {
+      "url": "https://math.nyu.edu/aml/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2f5ec77208cf0b6da0bcf3d89088b434a6252f3a5e743f966cc90bf030852500",
+      "excerpt": "The Applied Mathematics Laboratory at the Courant Institute – Group Project | Skip to main content | Skip to footer | The Applied Mathematics Laboratory at the Courant Institute | Group Project | Home | Research | People | History | Seminar | Publications | Oct 28 2026"
+    }
+  ]
+}

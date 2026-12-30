@@ -1,0 +1,135 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:15:03.750615+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://as.nyu.edu/departments/linguistics/labs.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "4df3f08d50f4704b9368b41f9b119b0131f39a4148021445b8270674669826e8",
+      "excerpt": null
+    },
+    {
+      "url": "https://surgery.weill.cornell.edu/research-and-trials/research-areas/research-labs",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "776358ee90e2d29da2c0ff5a03acf5cafe28c8bc7862e768ca461b59007da269",
+      "excerpt": "Research Labs | Surgery | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://brainandmind.weill.cornell.edu/research",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://brainandmind.weill.cornell.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://brainandmind.weill.cornell.edu/research\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/faculty/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "262f50aad5292fd05aa18f9e0c71ef6e25d0837da5b4ea401fc6e865db1ea00a",
+      "excerpt": "Faculty – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5726393d338f22a61ed999839f745c36adfad3bf4000cb0b0d654d2fa074723e",
+      "excerpt": "Main Research Areas – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://www.dpmlab.org/people.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1bb3d9b131e3a7d7d10df584669a163b9d9f4ba1ae98c8de833f89de54fa834a",
+      "excerpt": "Columbia Dynamic Perception and Memory Lab | @chrisbaldassano | Research | People | Publications and Resources | Media Coverage | Getting Involved in the Lab | Chris Baldassano: | Chris got his PhD in Computer Science at Stanford (using machine learning methods to study the human visual system) before becoming a postdoc at the Princeton Neuroscience Institute and then an Assistant Professor in the"
+    },
+    {
+      "url": "https://impactlab-columbia.github.io/people.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8984e6455e4d5bacbac8907b5a03c038ab7c07d76035de7e9857e1a6d6abaa54",
+      "excerpt": "Generic - Phantom by HTML5 UP | IMPACT LAB | Menu | Menu | Home | Research | People | Publications | Philosophy | Resources | Join Us | Chujun Lin, Lab Director"
+    },
+    {
+      "url": "https://columbiasocialneurosciencelab.com/company",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d8740aeceb960147885e37096be6f7171fae895bbd331dda8e6290ddee5c2dae",
+      "excerpt": "People — CSNL | 0 | Skip to Content | Research | Publications | People | Contact | Open Menu | Close Menu | Research | Publications | People"
+    },
+    {
+      "url": "https://danlab.psychology.columbia.edu/people",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "bf6b8b3289c48f3a79def812ade64496cf1264a3fb89e808b47939f5a4ac4e55",
+      "excerpt": "People | The Developmental Affective Neuroscience Lab | Skip to main content | Submit keywords | Search the site | Columbia University in the City of New York | Toggle search | The Developmental Affective Neuroscience Lab | Toggle search | Main navigation | Home | Research | Participate"
+    },
+    {
+      "url": "https://columbiacoupleslab.weebly.com/lab-director.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "302f9966b8fa179ee585bfe85e35683fde274cef530bd6e8d392615596899b63",
+      "excerpt": "Lab Director - COLUMBIA COUPLES LAB | COLUMBIA COUPLES LAB | Home | People | Lab Director | Graduate Students | Research Assistants | Lab Alumni | Get Involved | Research Assistants | Graduate Students & Postdocs | Publications"
+    },
+    {
+      "url": "http://columbiasamclab.weebly.com/who-we-are.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f0d46fb245f4233dc3bbc442c0cb057aab2d714a561917acf10c828d51759ee9",
+      "excerpt": "Who We Are | Columbia Social And Moral Cognition Lab | Home | Who We Are | Publications | For Parents | Join Our Team | Teaching | Lab News | Contact Us | Lab Newsletters With Recent Findings | ﻿"
+    },
+    {
+      "url": "https://biancajonesmarlin.com/team",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3fc4c6bf3dac5e0df58d7edb4dd1b3329f4ddfbfc77a12151941903df40abb42",
+      "excerpt": "Team | Marlin Lab | 0 | Skip to Content | Research | Projects | Publications | Funding & Awards | Team | Team | Why Giraffes? | Join the Lab | Bianca"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/systems-computational-biology/faculty",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bd2cd4c2725decab206ec7a919fdbdd44a95e43d6eb1f4851a9a553bcc794343",
+      "excerpt": "Faculty | Department of Systems & Computational Biology | Systems & Computational Biology | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/genetics/labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "c1d74422813b4b2248941ce9bc999a91693c846dcc90012f1f8973201c0a752d",
+      "excerpt": "Page Not Found 404 | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Montefiore Einstein Home | Patient Care | Albert Einstein College of Medicine | Research | Education | Community | News | Giving | About"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/microbiology-immunology/labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "1cc1de500f2c8385a507c49ccef049e42a16de929ff83060ecb118b9454f2186",
+      "excerpt": "Page Not Found 404 | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Montefiore Einstein Home | Patient Care | Albert Einstein College of Medicine | Research | Education | Community | News | Giving | About"
+    },
+    {
+      "url": "https://einsteinmed.edu/departments/neuroscience/labs",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "b2c606699a9a0f20aecdd15e5e3787cde2221f5102df16bc843b4b70175c3bc6",
+      "excerpt": "Page Not Found 404 | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Montefiore Einstein Home | Albert Einstein College of Medicine | Find Faculty | News | Giving | Library | Intranet | Patient Care | Albert Einstein College of Medicine"
+    }
+  ]
+}

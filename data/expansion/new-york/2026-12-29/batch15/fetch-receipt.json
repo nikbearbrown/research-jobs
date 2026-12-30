@@ -1,0 +1,87 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T04:02:09.755120+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. Known blocked CCNY, Barnard, Columbia biology, Columbia engineering, NYU chemistry and physics, and Weill Brain and Mind hosts were not re-probed.",
+  "urls": [
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/biological-sciences/faculty-and-staff/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ecf84209468b80ffc9f031fdf5c2acca88606d874e6a4fa05913b723a2a66557",
+      "excerpt": "Biological Sciences Faculty and Staff | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://pharmacology.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d36c71c1dd4e23c9b6563504e025246333334b2dbc4ba471dd23e1fa602942b8",
+      "excerpt": "Research | Pharmacology | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/r_ranaldi/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1e733a0b256952e7c3a0df8ae800c324bff64a6c18b4fb9a85e522cfc82a7809",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/k_denisova/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0dc20a6eb58dfc6eda5315a790d9827bb8e92ba45be89fb46b1c5bd521c67dd6",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.citytech.cuny.edu/research/centers-labs.aspx",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "672e45c2ab2967587cdb6201bc9ee03bf2f235fbdf3282b0c5351c8e3c10df06",
+      "excerpt": "Research - City Tech | Skip navigation | × | {{active_alert.title}} | {{active_alert.message}} | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | × | {{active_alert.title}} | {{active_alert.message}} | More Info | Last updated - {{active_alert.lastUpdated | date:'MMM d, yyyy  h:mma'}} | ×"
+    },
+    {
+      "url": "https://openlab.citytech.cuny.edu/cbml/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "62cd6197f31c44be73027d0a7c08db1ec3d020b13d2907890367789fad17e3fb",
+      "excerpt": "Composite and Bio Materials Lab | A City Tech OpenLab Project Site | OpenLab at City Tech | Sign In | OpenLab at City Tech | A place to learn, work, and share | Sign In | Need an account? | Sign Up | Skip to content | Composite and Bio Materials Lab | A City Tech OpenLab Project Site | Menu"
+    },
+    {
+      "url": "https://openlab.citytech.cuny.edu/groups/ai-nexus-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2d7afddd98e1663d010cc2665bb8ec9baca53c47bc0d6fe7368ce8482c693025",
+      "excerpt": "City Tech OpenLab | Skip to main content | OpenLab at City Tech | About | People | Courses | Projects | Clubs | Portfolios | Resources | Help | Search"
+    },
+    {
+      "url": "https://openlab.citytech.cuny.edu/eesl/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "683d94ef2b7d85cf03f829f9dfb33dfed55bbcb5c067862be7ad11b75c320410",
+      "excerpt": "Energy and Environmental Simulation Laboratory | EES Lab: Department of  Mechanical Engineering Technology, New York City Tech, CUNY | OpenLab at City Tech | Sign In | OpenLab at City Tech | A place to learn, work, and share | Sign In | Need an account? | Sign Up | Skip to content | Energy and Environmental Simulation Laboratory | EES Lab: Department of  Mechanical Engineering Technology, New York"
+    },
+    {
+      "url": "https://pediatrics.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cd6c301e00530e71a913f3d653ad4b289bbcb44ed19400d052403deddf52534b",
+      "excerpt": "Research | Pediatrics | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/join_lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "90b3bff2232afd9cea5477d4a29b865e21eaa5ef6d01384001d6ca0f38f76312",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    }
+  ]
+}

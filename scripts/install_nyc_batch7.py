@@ -1,0 +1,242 @@
+#!/usr/bin/env python3
+"""Install reviewed New York batch-7 lab records from cached official pages.
+
+Facts come from pages cached on 2026-12-29. Unknown fields stay null.
+Existing lab records are not rewritten. New pharmacology labs are appended
+to the existing Mount Sinai pharmacology source.
+
+Run from the repo root:
+    python3 scripts/write_nyc_batch7_reviewed.py
+    python3 scripts/install_nyc_batch7.py
+"""
+from __future__ import annotations
+
+import json
+import re
+import unicodedata
+from pathlib import Path
+
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+CHECKED_ON = "2026-12-29"
+REVIEWED = ROOT / "data" / "raw" / "new-york" / "batch7-reviewed-labs.json"
+SOURCE_META = {
+    "icahn-oncological-sciences": {
+        "id": "icahn-oncological-sciences",
+        "institution": "Icahn School of Medicine at Mount Sinai",
+        "unit": "Department of Oncological Sciences",
+        "city": "New York, NY",
+        "checked_on": CHECKED_ON,
+        "listing_urls": ["https://icahn.mssm.edu/about/departments-offices/oncological-sciences/laboratories"],
+        "labs": [],
+        "non_lab_people": [],
+    },
+    "icahn-psychiatry": {
+        "id": "icahn-psychiatry",
+        "institution": "Icahn School of Medicine at Mount Sinai",
+        "unit": "Department of Psychiatry",
+        "city": "New York, NY",
+        "checked_on": CHECKED_ON,
+        "listing_urls": ["https://icahn.mssm.edu/about/departments-offices/psychiatry/research/laboratories"],
+        "labs": [],
+        "non_lab_people": [],
+    },
+    "icahn-medicine": {
+        "id": "icahn-medicine",
+        "institution": "Icahn School of Medicine at Mount Sinai",
+        "unit": "Department of Medicine",
+        "city": "New York, NY",
+        "checked_on": CHECKED_ON,
+        "listing_urls": ["https://icahn.mssm.edu/about/departments-offices/medicine/research"],
+        "labs": [],
+        "non_lab_people": [],
+    },
+    "columbia-pathology": {
+        "id": "columbia-pathology",
+        "institution": "Columbia University",
+        "unit": "Department of Pathology and Cell Biology",
+        "city": "New York, NY",
+        "checked_on": CHECKED_ON,
+        "listing_urls": ["https://www.pathology.columbia.edu/research-labs"],
+        "labs": [],
+        "non_lab_people": [],
+    },
+    "weill-cornell-pediatrics": {
+        "id": "weill-cornell-pediatrics",
+        "institution": "Weill Cornell Medicine",
+        "unit": "Department of Pediatrics",
+        "city": "New York, NY",
+        "checked_on": CHECKED_ON,
+        "listing_urls": ["https://pediatrics.weill.cornell.edu/research"],
+        "labs": [],
+        "non_lab_people": [],
+    },
+}
+LAB_FIELDS = [
+    "id", "kind", "lab_name", "pi_name", "pi_title", "pi_email",
+    "accepting_grad_students", "lab_website", "location", "phone",
+    "admin_name", "admin_email", "research_summary", "member_count",
+    "member_breakdown", "members_page_url", "join_page_url", "join_notes",
+    "profile_url", "notes",
+]
+
+
+def fold(value: str) -> str:
+    value = unicodedata.normalize("NFKD", value or "")
+    value = "".join(ch for ch in value if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]+", " ", value.lower()).strip()
+
+
+def slug(value: str) -> str:
+    return fold(value).replace(" ", "-")
+
+
+def cache_pages() -> dict[str, str]:
+    pages = {}
+    for meta in (ROOT / "cache").rglob("*.meta.json"):
+        try:
+            data = json.loads(meta.read_text())
+        except (OSError, json.JSONDecodeError):
+            continue
+        html_path = Path(str(meta).replace(".meta.json", ".html"))
+        if not html_path.exists():
+            continue
+        html = html_path.read_text(encoding="utf-8", errors="replace")
+        text = BeautifulSoup(html, "lxml").get_text(" ", strip=True)
+        blob = text + "\n" + html
+        for key in (data.get("url"), data.get("final_url")):
+            if key:
+                pages[key] = blob
+                pages[key.rstrip("/")] = blob
+                pages[key.rstrip("/").replace("https://", "http://")] = blob
+    return pages
+
+
+def page_blob(pages: dict[str, str], url: str | None) -> str:
+    if not url:
+        return ""
+    return (
+        pages.get(url)
+        or pages.get(url.rstrip("/"))
+        or pages.get(url.rstrip("/").replace("https://", "http://"))
+        or pages.get(url.rstrip("/").replace("http://", "https://"))
+        or ""
+    )
+
+
+def make_lab(row: dict) -> dict:
+    source = row["source"]
+    lab_id = f"{source}-{slug(row['pi_name'])}"
+    notes = [
+        f"Official listing {row['listing_url']} checked {CHECKED_ON}.",
+        f"Recorded PI {row['pi_name']} from the official lab listing or the linked official page.",
+    ]
+    if row.get("lab_website"):
+        notes.append(f"Listing or department page links lab site {row['lab_website']}.")
+    else:
+        notes.append("No separate lab website was recorded.")
+    if row.get("members_page_url"):
+        notes.append(
+            f"People page {row['members_page_url']} was read. "
+            "Current member_count stays null because a current-only census was not completed."
+        )
+    else:
+        notes.append("Roster was not read, so member_count stays null.")
+    if row.get("pi_email"):
+        notes.append(f"PI email {row['pi_email']} is shown on the official page read.")
+    else:
+        notes.append("No PI email was recorded.")
+    if row.get("join_notes"):
+        notes.append(row["join_notes"])
+    else:
+        notes.append("No lab-specific join page was recorded. accepting_grad_students is null.")
+    if row.get("note_extra"):
+        notes.append(row["note_extra"])
+    lab = {field: None for field in LAB_FIELDS}
+    lab.update({
+        "id": lab_id,
+        "kind": "research-lab",
+        "lab_name": row["lab_name"],
+        "pi_name": row["pi_name"],
+        "pi_email": row.get("pi_email"),
+        "lab_website": row.get("lab_website"),
+        "research_summary": row["summary"],
+        "members_page_url": row.get("members_page_url"),
+        "join_page_url": row.get("join_page_url"),
+        "join_notes": row.get("join_notes"),
+        "profile_url": row["profile_url"],
+        "notes": " ".join(notes),
+    })
+    return lab
+
+
+def main() -> int:
+    rows = json.loads(REVIEWED.read_text())
+    pages = cache_pages()
+    labs_by_source: dict[str, list] = {key: [] for key in list(SOURCE_META) + ["mount-sinai-pharmacology"]}
+    seen = set()
+    existing_ids = set()
+    existing_pis = set()
+    for path in (ROOT / "data" / "sources").glob("*.json"):
+        src = json.loads(path.read_text())
+        for lab in src.get("labs", []):
+            existing_ids.add(lab["id"])
+            if src.get("city") == "New York, NY":
+                existing_pis.add(fold(lab.get("pi_name") or ""))
+
+    for row in rows:
+        blobs = [
+            page_blob(pages, row["listing_url"]),
+            page_blob(pages, row.get("profile_url")),
+            page_blob(pages, row.get("lab_website")),
+            page_blob(pages, row.get("members_page_url")),
+            page_blob(pages, row.get("join_page_url")),
+        ]
+        blob = "\n".join(blobs)
+        if fold(row["evidence"]) not in fold(blob) and row["evidence"] not in blob:
+            raise SystemExit(f"evidence {row['evidence']!r} not found for {row['pi_name']}")
+        for token in fold(row["pi_name"]).split():
+            if len(token) > 1 and token not in fold(blob):
+                raise SystemExit(f"PI token {token!r} not found for {row['pi_name']}")
+        email = row.get("pi_email")
+        if email and email not in blob and email.lower() not in blob.lower():
+            raise SystemExit(f"email {email} not found for {row['pi_name']}")
+        if fold(row["pi_name"]) in existing_pis:
+            raise SystemExit(f"PI already recorded: {row['pi_name']}")
+        lab = make_lab(row)
+        if lab["id"] in seen or lab["id"] in existing_ids:
+            raise SystemExit(f"duplicate or existing id {lab['id']}")
+        seen.add(lab["id"])
+        labs_by_source[row["source"]].append(lab)
+
+    for source, meta in SOURCE_META.items():
+        path = ROOT / "data" / "sources" / f"{source}.json"
+        if path.exists():
+            raise SystemExit(f"{path} already exists")
+        meta = dict(meta)
+        meta["labs"] = labs_by_source[source]
+        path.write_text(json.dumps(meta, indent=1, ensure_ascii=False) + "\n")
+
+    pharm_path = ROOT / "data" / "sources" / "mount-sinai-pharmacology.json"
+    pharm = json.loads(pharm_path.read_text())
+    before = json.dumps(pharm["labs"], sort_keys=True)
+    if len(pharm["labs"]) != 14:
+        raise SystemExit(f"pharmacology already has {len(pharm['labs'])} labs, expected 14 before append")
+    existing_pharm_ids = {lab["id"] for lab in pharm["labs"]}
+    for lab in labs_by_source["mount-sinai-pharmacology"]:
+        if lab["id"] in existing_pharm_ids:
+            raise SystemExit(f"refusing to overwrite existing lab {lab['id']}")
+        pharm["labs"].append(lab)
+    if json.dumps(pharm["labs"][:14], sort_keys=True) != before:
+        raise SystemExit("existing pharmacology labs changed")
+    pharm_path.write_text(json.dumps(pharm, indent=1, ensure_ascii=False) + "\n")
+
+    print(f"installed {len(rows)} labs")
+    for source, labs in labs_by_source.items():
+        print(f"  {source}: {len(labs)}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

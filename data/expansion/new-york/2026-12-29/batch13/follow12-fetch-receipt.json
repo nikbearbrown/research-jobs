@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:27:15.921474+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "http://pughlab.mbg.cornell.edu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e62da1b5a56abe05de7c6cea4af1ee3c1e3e4fcd8a6dd64e44ad32b85727c84b",
+      "excerpt": "Home | Center for Eukaryotic Gene Regulation | Pugh Lab | Home | Group | Publications | Resources | Positions | Pugh Lab | Department of Molecular Biology and Genetics | Cornell University | YEP | Yeast Epigenome Project"
+    },
+    {
+      "url": "https://laughneylab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0981dfbdf0e974fa9c0770a6df0898f22f6bfbe26941ab6fe9491c9fe141e917",
+      "excerpt": "Laughney Lab - Cancer Systems Biology Lab at Weill Cornell Medicine | Skip to content | HOME | THE TEAM | RESEARCH | RESEARCH OVERVIEW | RESOURCES | PUBLICATIONS | NEWS | CONTACT | CONTACT US | JOIN THE TEAM"
+    }
+  ]
+}

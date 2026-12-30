@@ -1,0 +1,69 @@
+{
+  "checked_on": "2026-12-30",
+  "applied": false,
+  "baseline_generated_records_unchanged": true,
+  "note": "Evidence-only re-read of 10 existing NYC roster or join routes. No existing record was overwritten. Member counts were not changed. Join statements are dated observations, not verified current vacancies.",
+  "audited": 10,
+  "records": [
+    {
+      "id": "columbia-biochemistry-wayne-hendrickson",
+      "url": "https://www.biochem.cuimc.columbia.edu/research/research-labs/hendrickson-lab",
+      "recorded_member_count": 7,
+      "observation": "The page still shows a Lab Members section with associate research scientists and a graduate student. A new count was not locked in this audit."
+    },
+    {
+      "id": "columbia-biochemistry-eric-kandel",
+      "url": "https://www.biochem.cuimc.columbia.edu/research/research-labs/kandel-lab",
+      "recorded_member_count": 10,
+      "observation": "The page still shows a Lab Members heading. A new count was not locked in this audit."
+    },
+    {
+      "id": "columbia-computer-science-elias-bareinboim",
+      "url": "https://causalai.net/",
+      "recorded_member_count": 16,
+      "observation": "The page still separates PhD Students and Postdocs from Former students and postdocs. A new count was not locked in this audit."
+    },
+    {
+      "id": "columbia-computer-science-brian-smith",
+      "url": "https://ceal.cs.columbia.edu/people",
+      "recorded_member_count": 31,
+      "observation": "The people page still names Brian A. Smith as director and lists students. A Join CEAL link is present. A new count was not locked in this audit."
+    },
+    {
+      "id": "cornell-tech-mor-naaman",
+      "url": "http://stech.nyc/",
+      "recorded_member_count": 8,
+      "observation": "The page still lists Current Members, including Mor Naaman, PhD students, and a postdoc, then Alumni. A new count was not locked in this audit."
+    },
+    {
+      "id": "cornell-tech-thijs-roumen",
+      "url": "https://www.matteroftechlab.org/",
+      "recorded_member_count": 10,
+      "observation": "The page lists PhD students and a separate Alumni section. It also says the lab is interested in students joining ongoing projects. That statement is not a verified current vacancy. A new count was not locked."
+    },
+    {
+      "id": "cornell-tech-angelique-taylor",
+      "url": "https://liquetaylor.wixstudio.com/airlab/people",
+      "recorded_member_count": 14,
+      "observation": "The people page still names Angelique Taylor and lists students and a postdoctoral researcher. A new count was not locked in this audit."
+    },
+    {
+      "id": "brooklyn-college-health-nutrition-margrethe-horlyck-romanovsky",
+      "url": "https://forms.gle/Lr1ajCUpRnVGsS467",
+      "recorded_member_count": null,
+      "observation": "The recorded join URL opened a Google Forms sign-in page. No roster or readable join statement was available without signing in."
+    },
+    {
+      "id": "columbia-computer-science-zishen-wan",
+      "url": "https://wan-research-group.github.io/join.html",
+      "recorded_member_count": null,
+      "observation": "The join page describes how PhD, postdoc, master's, and undergraduate researchers can contact the lab. This is a recruiting statement, not a verified current vacancy. The existing record was not changed."
+    },
+    {
+      "id": "columbia-pathology-julie-c-canman",
+      "url": "http://www.canmanlab.com/people",
+      "recorded_member_count": null,
+      "observation": "The people page names Julie C. Canman, lists current graduate students, and separates Former Canman Lab Members. The existing null member count was left unchanged."
+    }
+  ]
+}

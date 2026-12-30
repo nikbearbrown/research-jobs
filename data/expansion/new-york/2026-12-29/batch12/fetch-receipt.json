@@ -1,0 +1,727 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:43:40.729788+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. Known blocked CCNY, Barnard, Columbia biology, Columbia engineering, and NYU chemistry and physics hosts were not re-probed. The Icahn neuroscience laboratories listing and Einstein molecular pharmacology listings were read from cache.",
+  "urls": [
+    {
+      "url": "http://www.anglab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4c0bfc5c3b25e3c8885cd4fb89e7fbab380fb63bafbb581fd7ca549451bc0ff3",
+      "excerpt": "Ang Lab"
+    },
+    {
+      "url": "https://bmeiisinai.org/anrp/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9c7ba9dcd085c6eb7b54d41779e39cb6b47482bb3c91c4f147a249bfd9b510fe",
+      "excerpt": "ANRP - BioMedical Engineering and Imaging Institute | About Us | Message From The Director | Meet The Team | Current NIH Grants | Careers | Visit Us | Imaging Core Facilities | Calpendo/XNAT | Core Resources | MRI Safety Training | Ramping Up Research"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/noam-d-beckmann",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b0b5844fdd573239338147e86d42790acff742352850473a2a7529bd4f232b7c",
+      "excerpt": "Noam Beckmann | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://www.bekerlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "23715ec61b2b8592d540a5ccee2d6c3e32884f6db858c856731f197b33181747",
+      "excerpt": "Beker Neurophysiology and Cognition Lab | 0 | Skip to Content | About Us | People | Publications | Lab Moments | Collaborators | Contact | Alumni | Open Menu | Close Menu"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/benson-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ffa54c67c91b26afa08624f4b29d85cac72b6d89efac75952a7989b5bd14359b",
+      "excerpt": "Benson Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/blanchard-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6743b852793e831ac79fa0bc7c5074a78d28e3919346fcd24fe27a5e893d1548",
+      "excerpt": "Blanchard Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/robert-d-blitzer",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "006561c2d16d00967555f42406f2ed532257d98f20192e653ef30ff700c9605a",
+      "excerpt": "| Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://www.thebondlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "df69ea6b2e122153a6a9dd5484ef95254ece7dc3d52a92930e37f38093a94198",
+      "excerpt": "Bond Lab | 0 | Skip to Content | Bond Lab | Home | Research | Team | Publications | Allison | News | Contact Us | Open Menu"
+    },
+    {
+      "url": "https://www.denisecailab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "915e022731b33c379ec45a0aedc47959248345fb2cdd1aebcd4f11d218dfa86a",
+      "excerpt": "Cai Lab | 0 | Skip to Content | Research | Team | Publications | Denise | Philosophy | Community | Secondary Nav | Tools & Resources | Funding"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/cailab/team/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f061c6ce41bfcaadfa3f231ca63ec155399750f5e6b51aea3c4b7932775c7478",
+      "excerpt": "Page not found – Laboratories – Icahn School of Medicine at Mount Sinai | Home | Select Page | Home | No Results Found | The page you requested could not be found. Try refining your search, or use the navigation above to locate the post. | Like Us on Facebook | Follow Us on Twitter | Tweets by @IcahnMountSinai | Facebook | X | ©2026 Icahn School of Medicine at Mount Sinai"
+    },
+    {
+      "url": "https://www.castellanolab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "592ab08a9f1c0e332136858b4dfdbe8b153e56c0dfd58f60967b287bb7981780",
+      "excerpt": "Castellano Laboratory | Home | Research | Projects | Approaches & Techniques | Publications | Team | Lab Members | About the PI | Alumni | News | Lab Updates"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/chen-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e22abab1177ceeb7fcd25533fe109f3a68a0df561fc47ae02d9d83efcb8d98c4",
+      "excerpt": "Home - Chen Lab | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Projects | Publications | Team | Resources | Select Page | Chen Lab | Welcome to the Chen Lab | Dr. Chen’s main research focus is cancer therapy, particularly the identification and development of novel therapeutic modalities that are able to reconstruct the antitumor response by utilizing a combination of "
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/andrew-chess",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d7daa34c82a93cfe40c8f82804f2a55ba0e4f824850e730edaf468ec72a3e94a",
+      "excerpt": "Andrew Chess | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/clark-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4a0a97881e6eecf60975f933b510ef3220798913cef6f1dc781342e1da00c215",
+      "excerpt": "Uraina Clark - Icahn School of Medicine at Mount Sinai | Menu | Skip to content | Menu | Home | Team | Research | Participate | Publications | News | Job Openings | Contact Us"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/clem-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4fe0d6de4f40268279e73be7f9111e2eca6cff7ff1c590252c84dd1f83302f29",
+      "excerpt": "Clem Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://www.crarylab.org/home.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "2aa4a03345dc08c01d606f21c26d83b809449be195a0eb378a9d994dad706161",
+      "excerpt": "CRARY LAB | 0 | Skip to Content | CRARY LAB | Basic Research | Translational Research | Team | Contact | Donate | Open Menu | Close Menu | CRARY LAB"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/cropper-lab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "b44515546aa3e9f7d6c9354012b60b2290cc2504465c9ebcc92ef8405e3c26d1",
+      "excerpt": "Page not found – Neuroscience Labs – Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://icahn.mssm.edu/research/brain-injury",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d0c0b05cfca86ba1ebb02f70982b0f3cc434e85ca8656ca58c55f2d6593ccf43",
+      "excerpt": "Brain Injury Research Center - NYC |  Icahn School of Medicine | Toggle navigation | Search | Get Started | Find Faculty | Learn about Educational Programs | Apply for an Educational Program | Learn about our Research | Find Resources for Investigators | Sign up for CME | Learn about Residency/Fellowship | Make a Gift"
+    },
+    {
+      "url": "https://www.elahilab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "22c81d43e92782116a59e633557b61aca51cea4a403816e643a90fa9bbfd1def",
+      "excerpt": "Elahi Lab | 0 | Skip to Content | Studies | Science | What We Do | Publications | Media | Funding | About | Team | Director"
+    },
+    {
+      "url": "http://icahn.mssm.edu/profiles/gregory-a-elder",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "778cdd0b2a53884727ae0e1ce5574dc2fe90f69657f4971ff06138a5f52f8cba",
+      "excerpt": "Gregory A Elder | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/ellis-davies-lab/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "9b2b2463e97018ec9907a98560e9bb48765a5e399a2e4c41199d8b89b2bf40fe",
+      "excerpt": "Page not found – Neuroscience Labs – Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/enamoradolab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "95d45845c7dd685dda5351f6a235a4d8a4a221083c5caaf9aab444ebde192122",
+      "excerpt": "Home - Enamorado Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Publications | News | Select Page | Our Mission | The nervous system does not just sense inflammation. It regulates it. | Our mission is to redefine the conceptual and therapeutic framework of inflammation by establishing the nervous system as a central regulator of immunity across health"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/friedel-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "79feb404ddd01a4c5978bc4ad1770c14d32a735683e58173d9c2e0995266120f",
+      "excerpt": "Friedel Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://www.mountsinai.org/profiles/merle-menachem-fromer",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b9945b2d48a7d38c1be2a94fc2d39ea37284b72b9d6de8eeaf16b22e5bf21c08",
+      "excerpt": "Merle (menachem) Fromer | Mount Sinai - New York | Open Mobile Menu | Search | 1-800-MD-SINAI | MyMountSinai® (MyChart) | Pay My Bill | 1-800-MD-SINAI | Find a Doctor | Our Locations | Patient Care | About Us | Search"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/goate-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "52796b8cef3c2ce8d33edf068e07f69e2a4a59b13061f86a10de4a9a5f827804",
+      "excerpt": "Goate Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://icahn.mssm.edu/research/narc/about",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "590e4618859dee677187ad1144eef109119e1805173a0eba084c5c2029f26c5d",
+      "excerpt": "Neuropsychoimaging of Addiction and Related Conditions (NARC) |  Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/haghighi-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ad20c7fad8b679c1a21aaa22197d1600c48b3c2799eb4b23b9c718903eaf9cc4",
+      "excerpt": "Haghighi Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/vahram-haroutunian",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3a37f35df04cd0c0c70de5912bd1a77861660d5e5ec2197027f226f429ac0a68",
+      "excerpt": "Vahram Haroutunian | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/heddenlab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c838cb010a0e0f8d4d164a28fe3d500e288274d537b1de7066c0a4aaf67b9708",
+      "excerpt": "Home - Hedden Laboratory for Aging and Neurodegenerative Disease | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Adrc Biomarker Core | Publications | News | People | Join The Team | Select Page | Hedden Laboratory for Aging and Neurodegenerative Disease | H-LAND"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/hof-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c9f07509a48f8af9afdbeea20117fc6b3283a5d3ad20b5443f210d2aaaa4a642",
+      "excerpt": "Hof Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/holstein-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dc94f68eef0d42486eb1cc78b5f7f436590be25b7de79fc2bcbf16ee10f1da5d",
+      "excerpt": "Holstein Laboratory | Menu | Skip to content | Menu | Holstein Laboratory | Research | Vestibulo-autonomic pathways | Age-related Changes in the Vestibular System | Studies of the peripheral vestibular system | Parkinson’s Disease | Meet the Team | Holstein Laboratory"
+    },
+    {
+      "url": "https://www.mountsinai.org/profiles/megan-k-horton",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "447fa09c64792b53b54dcf50fc584012182ded34becd4d476534d55d32fe862e",
+      "excerpt": "Megan K Horton | Mount Sinai - New York | Open Mobile Menu | Search | 1-800-MD-SINAI | MyMountSinai® (MyChart) | Pay My Bill | 1-800-MD-SINAI | Find a Doctor | Our Locations | Patient Care | About Us | Search"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/huntley-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ecea4eb2ab3b26ab9bab1ef4fea97ab2f59d937b2d1d0ea73a33c75f95636faf",
+      "excerpt": "Huntley Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/iatridislab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ee68c72f56b953d83363ecad0914efb4ab348e2a4c0f4cc868d6ecd195bfdaf6",
+      "excerpt": "Iatridis Spine Laboratory | Menu | Skip to content | Menu | Home | Research | Research | IVD Repair | Painful Disc Degeneration | Diet, Diabetes, and Spine Health | Disc Cell Biology | Our Work"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/janeckalab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9e5a7833756e6aef404aadfa1b99b0578743b893c1ceee177e0286030bad4ed2",
+      "excerpt": "Janecka Laboratory | Janecka Laboratory | Research | Funding | Awards | Projects | Lab Members | Jobs | Select Page | Research | Our Functional Epidemiology lab is based within the Seaver Autism Center at the Departments of Psychiatry and Genetics and Genomic Sciences, Icahn School of Medicine at Mount Sinai. | The goal of our research is to better understand"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/joanna-jen",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1f84a632aa062a51690a372f8980044cbc3653d2f6b4abdf407666e7f3fec57d",
+      "excerpt": "Joanna Jen - Neurology | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/kenny-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b10f02b63bd78c9971329a8ea489f4849758faab13723baa73e7775539243bbe",
+      "excerpt": "Kenny Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://icahn.mssm.edu/profiles/harold-w-koenigsberg",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ff91c190103695d0fa4d006634d62a7462e5c608553a7fb05a60246e73fcca45",
+      "excerpt": "Harold W Koenigsberg - Psychiatry | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/samuele-giuseppe-marro",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9f17c049024c7e5394aa3a5655610e2298965050f968bb2916361af8650f802d",
+      "excerpt": "Samuele Marro | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://icahn.mssm.edu/research/advanced-circuit-therapeutics",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e64f106c9c5f9070b819bd2bdb0ddd62b40d8a117e1923db09664dcb345dbcfc",
+      "excerpt": "Nash Family Center for Advanced Circuit Therapeutics |  Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/maze-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "bd51e84210a4b0925208a597044533bdeb719f3f5f11c2e83c08c6b0a1abb0b9",
+      "excerpt": "Maze Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/mcalpinelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fc4f92072206062bdbb28e5a15c42b91878bc58694b6a05973fded9813f98d00",
+      "excerpt": "McAlpine lab - McAlpine Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Research | Team | Publications | Lab news | Select Page | Welcome to the McAlpine lab! | Welcome to the McAlpine lab! The heart and brain are vital co-dependent organs and communication between them is essential to health. We study the immune and neural connectivity that links the heart a"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/mobbs-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "463c349e5fd9528b7357ee57fddded638ca215eadb259393bac037a1d3a380d1",
+      "excerpt": "Mobbs Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/montgomery-schnur-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "10d4227d5bfccac98415dbe45f3947e250123c1bb87311896abdebc1db708a8b",
+      "excerpt": "The Integrative Behavioral Medicine Program | Menu | Skip to content | Menu | Home | Projects | Current Grants | Publications | Team | The Integrative Behavioral Medicine Program | icahn.mssm.edu | /"
+    },
+    {
+      "url": "https://www.mountsinai.org/profiles/steven-t-moore",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "78b38d1874668c6ab7cac179d6c689215abd4d4910cd38149e9a6d2d8952c85c",
+      "excerpt": "Steven T Moore | Mount Sinai - New York | Open Mobile Menu | Search | 1-800-MD-SINAI | MyMountSinai® (MyChart) | Pay My Bill | 1-800-MD-SINAI | Find a Doctor | Our Locations | Patient Care | About Us | Search"
+    },
+    {
+      "url": "http://icahn.mssm.edu/profiles/susan-morgello",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4f833a5f9bbefcbcb7b95493ad770e238e866fd84808afa20b5cb5bccf37de6c",
+      "excerpt": "Susan Morgello - Anatomic Pathology and Clinical Pathology | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/thomas-oloughlin",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f591d7671c21f914f058fefe8558a6b092fd31650914308bd712bc37c3933edc",
+      "excerpt": "Thomas O'loughlin | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/panagiotakoslab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "60e451405585f3c59f8943a5278eb16c9bce397d9e6ae50726b228250d40351b",
+      "excerpt": "Home - Panagiotakos Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Research | Team | Publications | News | Select Page | Welcome to the Panagiotakos Lab at Mount Sinai! | neural development | activity | calcium channels | neuropsychiatric disorders of developmental origin | We are looking for postdoctoral fellows to join our team!"
+    },
+    {
+      "url": "https://pintolab.mssm.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "016aa2aed9a5e50c6c9fdc2b075f11e4f5836055b02ec17bfa20ecc95ab0e569",
+      "excerpt": "Pinto Lab | Toggle navigation | PINTO LAB | HOME | PAPERS | TEAM | PARTICIPATE! | For Patients & Families | For Physicians | REDCap Referral Form | REDCap Data Entry | ASD Survey (New!)"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/pereiralab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "76c85cf9f13785b276ec83df40e7b0a87702129195e5d342eff5981618d9b498",
+      "excerpt": "Pereira Lab| Pereira Lab | 212-241-6984 | ana.pereira@mssm.edu | Home | Grants | Lab Members | Clinical Studies | Publications | Research | Select Page | Welcome to the Pereira Lab | Pereira Lab has been performing several studies to understand the neurobiology of age-related cognitive decline and Alzheimer’s disease using a translational approach. The lab’s major focus is on furthering knowledge "
+    },
+    {
+      "url": "http://icahn.mssm.edu/profiles/stella-plevan",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "647004a3c187134da007f7c24d210af67a62945036773e51a734494a5896f2c5",
+      "excerpt": "Stella Plevan | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://radulesculab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c557acb1a5108893d56fe12976cdbe126a07617e14ba8f13a121e82efd2fe53e",
+      "excerpt": "Radulescu Lab | Publications | Research | Mission & Values | People | Current Team | Alumni | News | Get Involved | Contact | Welcome to the Radulescu Lab at Mt. Sinai! | We conduct our research in the Departments of"
+    },
+    {
+      "url": "https://rajlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b0ab2861157c88ecc25fd0120c6b5ac4a36147533130b46b02e6742b5c62a24e",
+      "excerpt": "Raj Lab @ MSSM | Previous | Next | We are a member of the | Ronald Loeb | Center for | Alzheimer’s disease | , the Departments of Neuroscience, Genetics and Genomic Sciences, and Neurology at Icahn | School of Medicine at Mount Sinai in New York. We are part of the | Icahn Institute for Data Science and Genomic Technology | , | the Friedman Brain Institute (FBI)"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/functionalneurogenomics-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "99cd43ac5a132650c09c8552473724eef57d55bcc6c9a69a30f934516080945d",
+      "excerpt": "Home | The Roussos Lab | The Roussos Lab | Home | Projects | Publications | Lab Members | Resources | Biography | Awards & Honors | Funding | Open Positions | Contact Us"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/rudebeck-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b710f58ac19c880f7edb9800cafe9326354c17fd0c09cebf01e20f1af59924a3",
+      "excerpt": "Rudebeck Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/saez-laboratory/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9d82ee9827e0464c54a24b6f89a2756787e5f03f2adee9da80206069a8db15e1",
+      "excerpt": "Saez Laboratory | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/salton-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9a948e4b04423151566018e9c98aebd49413f9876c89bffe785f21ac342a8899",
+      "excerpt": "Salton Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://icahn.mssm.edu/profiles/eric-schadt",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "197dd8fb8902deac73bce2cea4744ca5536809dc7c2b11a8fa4e8ab99d95abb5",
+      "excerpt": "Eric Schadt | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://profiles.icahn.mssm.edu/evan-schaffer2",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ac9158eaba02f99468819ee48e76081bb4c7a51e6cc5aff87d3297ca7f0ed145",
+      "excerpt": "Evan Schaffer | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/stuart-c-sealfon",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6c7a7447806ddf188f6529e560050c8642102772fcc17020578d12a2a71f665",
+      "excerpt": "Stuart C Sealfon | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/shen-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ab39dd46248db3b3a072b7aff66387c198ceee70c1daf733a501e80e53698076",
+      "excerpt": "Shen Lab of Machine Learning for Biomedical Data Science | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/shuman-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9f24deea074960b2958d81712926a9f18bf3b2d2d71b6b0cc54eb96594d76b2a",
+      "excerpt": "Shuman Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/slesinger-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "87cca74f6bd3ec7a9b80f16a00ad81170e6543ce7fadbdf534f668144b0de20c",
+      "excerpt": "Slesinger Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/tankoulab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e0034171330b029ad4555ce31e261e38345cd2ea9cdc5c878f6012544e09440f",
+      "excerpt": "Tankou Laboratory | Tankou Laboratory | Home | Research | Projects | Clinical Trials | Team | Publications | Press and Resources | Donate | Select Page | Tankou Laboratory"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/vargalab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3e136fc4fda74b2641321d425230af21f0b5bc9aec48cc52406d570157f86409",
+      "excerpt": "Varga Laboratory | Facebook | X | Icahn School of Medicine | Find a Researcher | Research Portal | Varga Laboratory | Home | Projects and Grants | Recognitions and Publications | Meet the Team | Affiliations"
+    },
+    {
+      "url": "https://www.victor-lab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ab87c83caffce14015d5d624b876c2ae0e5ec7bbf356d540d61dfbc46c4d3bfc",
+      "excerpt": "Victor lab | 0 | Skip to Content | Victor lab | Research | Lab Members | Core Values | Publications | Beyond the Bench | Work with Us | Join our team | Open Menu"
+    },
+    {
+      "url": "http://labs.icahn.mssm.edu/lautenberglab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2979e082220e793f993f97c4e193fdcdef128c1c24398d42029874eb45467804",
+      "excerpt": "Institute for Exposomic Research Labs | Institute for Exposomic Research Labs | Home | Who We Are | Meet the Directors | What We Do | Biomarker Development | Chemical Mapping | High Resolution Exposomics | Molecular Epidemiology | Targeted Trace and Emerging Organics | Trace Metals"
+    },
+    {
+      "url": "https://labs.neuroscience.mssm.edu/project/herbertwu-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4524f824743707bdfddefe55257e45b5ea1792ec1ffca986c9190001d7df08c7",
+      "excerpt": "Wu Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.neuroscience.mssm.edu/project/wu-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "93ffbe92dcf88995c7c54cfec95259a0835694a858f72a92b7ed00063ba979e8",
+      "excerpt": "Xiaoting Wu Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/xulab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "132cf95a9925e0257300eb47dae7fcd311e8671e0d3f1cbd6b0bcc7997a6c9de",
+      "excerpt": "Xu Lab | Menu | Skip to content | Menu | Home | PROJECTS | Publications | People | Positions | Protocols | News | Gallery"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/dailab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "16cdfab9fa8bf87ee8b18bc4b7de78e6fd59150ee577b3bf80349169613ed896",
+      "excerpt": "MdDS and Motion Sickness | Menu | Skip to content | Menu | Home | Contact | Motion Intolerance | Q & A – MdDS | MdDS and Motion Sickness | icahn.mssm.edu | / | Inside Mount Sinai Blog"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/yang-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d2cc2ab56539da153b1065584c218d26d06a67b25bef84ec13bead6b8145eccf",
+      "excerpt": "Yang Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/yuelab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2135c616e8c16e2b457cc6a501e5321853d9f5f8fe645315bcc7446989bb1ca5",
+      "excerpt": "Yue Laboratory | Yue Laboratory | Research | Publications | Team | Open Positions | News | Photos | PD Center | Select Page | Yue Laboratory | Tweets by"
+    },
+    {
+      "url": "https://icahn.mssm.edu/profiles/bin-zhang",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "43e07d9816c5fefad27595ad8bbfb6ab08f7581717a93168d2296b003d553851",
+      "excerpt": "Bin Zhang | Icahn School of Medicine | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients | Admissions"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/zou-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d0d35240cdef312026e7b217ac77607e66f12788bfdc57c987f3486b9e214baa",
+      "excerpt": "Zou Lab | Neuroscience Labs - Icahn School of Medicine | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "http://labs.neuroscience.mssm.edu/project/hurd-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "138108b02d60eac6edd690884b05e95fbe22754cebd5191ae4361c2d1f0e8192",
+      "excerpt": "Hurd Lab | Neuroscience Labs - Icahn School of Medicine# | Make a Gift | Friedman Brain Institute | Neuroscience Dept | Graduate Program | DiverseBrains | Neuroscience Labs | Benson Lab | Cai Lab | Castellano Lab | Clem Lab | Dai Lab"
+    },
+    {
+      "url": "https://www.iyengarlab.org/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "46caf99b5ace9c41b36190468ebd8b6cbc9434a5be179bf822cb01a07414d464",
+      "excerpt": "Robot Challenge Screen | iyengarlab.org | Checking the site connection security | This page requires cookies to be enabled in your browser settings. Please check this setting and enable cookies (if disabled)"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/283/jonathan-backer",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4e8e6cbe4672cd59ef0dfc11088f730c21766b7ab1d7406a865252a1c20cefcf",
+      "excerpt": "Jonathan M. Backer, M.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/16976/praveen-agrawal",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "be4f511d0be91e1b114179af37f040001c25a7728d63f911094d64525c49b8eb",
+      "excerpt": "Praveen Agrawal, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/13727/michael-aschner",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e3cf4a7facf3c49be8c72e5b05403ac375870d23d714bcc9173462eee205d5bd",
+      "excerpt": "Michael Aschner, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/11603/dongsheng-cai",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a3c847f81dd60006f32e62d358fc612979f0f0ca30c50888e89da40477a5ab60",
+      "excerpt": "Dongsheng Cai, M.D., Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/17109/eugen-dhimolea",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2b46d5e91f97a8d24a302bfdc8a5d914e876ad50d53efba3fdf4ed2f6e8a8064",
+      "excerpt": "Eugen Dhimolea, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/11838/matthew-gamble",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f44817dd460ef325826cdefe1634c19927f354fc71ea21cc02f0e452dabe3f89",
+      "excerpt": "Matthew J. Gamble, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/11105/louis-hodgson",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6d585dc20e231ced656485760b081aef744ffc6516f2aafd72821fbda977a044",
+      "excerpt": "Louis Hodgson, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/11000/derek-huffman",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8ae0c598953a68d79ba6f27afff82dcd101dd89d05a2fb934ce53827c29fdcce",
+      "excerpt": "Derek M. Huffman, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/5554/hayley-mcdaid",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "89db1c0dc2fc4c9a849464badac93c5b6451ba6c5cdac80eaef42fc32881a08d",
+      "excerpt": "Hayley M. McDaid, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/16878/pabitra-parua",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dbb95628c4a2fbe5747d9d4b07ef4d434ac9ef1cf5f67c07f4fe0e4fecef19cb",
+      "excerpt": "Pabitra K. Parua, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/7486/david-sharp",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5abe7d228b1d1b4c2b1cb38d7f89163196b1855f21c0ac7248c585ecf29d5588",
+      "excerpt": "David J. Sharp, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/17030/kamini-singh",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "15e2cd62d03e97756b7767803d90cfec3c6966be92f199f4deabd72cb0cc97aa",
+      "excerpt": "Kamini Singh, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/19802/bhupinder-singh,-bvsc&ah",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "78f43e4192384d0afbc6309974c09768ad7b6aed919ea7ebba8e40e7d87d2606",
+      "excerpt": "Bhupinder Singh, BVSc&AH | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    }
+  ]
+}

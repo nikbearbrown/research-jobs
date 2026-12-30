@@ -1,0 +1,1014 @@
+{
+  "checked_on": "2026-12-29",
+  "note": "Supplemental cache receipt for batch-6 directory, Columbia lab-page, people-page, and audit fetches.",
+  "urls": [
+    {
+      "url": "https://neurosurgery.weill.cornell.edu/research/our-laboratories",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "b3e65946f4ae72b18b54ceadafdb96baa3597428517e254cb718e77c97923d55",
+      "excerpt": "Our Laboratories | Neurological Surgery | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach",
+      "error": null
+    },
+    {
+      "url": "https://brainandmind.weill.cornell.edu/research",
+      "final_url": null,
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://brainandmind.weill.cornell.edu/research\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "sha256": null,
+      "excerpt": null,
+      "error": null
+    },
+    {
+      "url": "https://pediatrics.weill.cornell.edu/research",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "cd6c301e00530e71a913f3d653ad4b289bbcb44ed19400d052403deddf52534b",
+      "excerpt": "Research | Pediatrics | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach",
+      "error": null
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/oncological-sciences/laboratories",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "8b1f0a4ed5b2020377247abb07037829165b421dc9cd823df7fbec46e0e19a0e",
+      "excerpt": "Oncology Sciences Laboratories |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients",
+      "error": null
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/psychiatry/research/laboratories",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "3038fee6e5e82526541bfb7ad9a683d287641c3b671dcaddc0d3bd5caeaf2637",
+      "excerpt": "Psychiatry Laboratories |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients",
+      "error": null
+    },
+    {
+      "url": "https://icahn.mssm.edu/about/departments-offices/medicine/research",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "1b064a64710c78b712895dd46de98723116429f03e5df85e9990eaee2e44e2fa",
+      "excerpt": "Office of Research - Medicine |  Icahn School of Medicine | Data Privacy Notice | Info For | Prospective Students | Current Students | Faculty & Staff | Residents & Fellows | Postdocs | Researchers | Alumni | Partners & Media | Patients",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "fb0045101b82fc2131e2d2cb00cba6492bebd0a5c9327c3042752f3a42a6c924",
+      "excerpt": "Neurology Research Labs | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "4df1a834e5710be005b6a57a949fb477e1851808a72110dfaa40141105c3aa28",
+      "excerpt": "Research Labs | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift",
+      "error": null
+    },
+    {
+      "url": "https://biology.columbia.edu/content/molecular-cellular-developmental-and-circuit-neuroscience",
+      "final_url": null,
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://biology.columbia.edu/content/molecular-cellular-developmental-and-circuit-neuroscience\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "sha256": null,
+      "excerpt": null,
+      "error": null
+    },
+    {
+      "url": "https://cs.nyu.edu/dynamic/research/areas/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "4579dcef0fa8f36571f7feaf1f5cccacbb641e33e0d062e1e4d4e79543b5a32a",
+      "excerpt": "NYU Computer Science Department | Research Areas | Computational Biology and Health | Computational Biology and Health uses mathematical, statistical, and machine learning techniques to solve problems arising in biological and biomedical research. Some of the focus areas include medical imaging, electronic health records, structural biology, and molecular biology.  Our research groups collaborate ",
+      "error": null
+    },
+    {
+      "url": "https://www.cs.columbia.edu/people/faculty/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "d766ea9d1737e875c7d181e66eaf1e2bb38ff6832519cd182ef875640038714b",
+      "excerpt": "Faculty by Name | Department of Computer Science, Columbia University | Faculty by Name – Department of Computer Science, Columbia University | Skip to content | Skip to content | Columbia University in the City of New York | Toggle navigation | About | About the Department | Department Lectures | Events | Newsletters | Directory",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/aydin-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "eb91b12d19d8be7701798a4568277983915f246752e8c032b07070a54615bf4e",
+      "excerpt": "The Aydin Lab | Laboratory of Neurodevelopmental Plasticity | Opening January 2027 at Columbia University Irving Medical Center — now recruiting. | See open positions → | Columbia University Irving Medical Center | Home | Research | Team | Publications | Contact | More | Lab Values | Funding",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/aydogan-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "e62bfa612228d64bf5c2b25c69d47bb38ef26fecb4011eb602e1a604566f60e1",
+      "excerpt": "Aydogan Lab | 0 | Skip to Content | Aydogan Lab | Home | Research | Team | Publications | Contact | Open Menu | Close Menu | Aydogan Lab",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/baldwin-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "d06db931649718f700675dab52d571366fd85adc35eee8c9a4e5e92a2b867d55",
+      "excerpt": "Home | The Baldwin Lab | top of page | Home | Publications | Team | Gallery | Contact | More | Use tab to navigate through the menu items. | BALDWIN LAB | Exploring Genomic Basis for Neurologic and Cardiovascular Disease using Reprogramming and Pluripotent Stem Cells | Home Is Where the Pipette Is",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/batut-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "f89a58b49d4eddf5d8578baefee5152769a79c92c908d7307dbf32a11a3e6c08",
+      "excerpt": "BATUT LAB | Columbia | 0 | Skip to Content | BATUT LAB | Columbia | Home | Research | Publications | People | Join Us! | Contact | Open Menu | Close Menu",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/berchowitz-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "965868240aab03479e14a13872dfcb1761264dc42787af174cd69dbaaf4f80bb",
+      "excerpt": "Berchowitz Lab | Home | Research | People | Publications | Teaching Materials | Lab protocols | Menu | Home | Research | People | Publications",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/cheng-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "12210677f400189417e2ec6474342dd2062126bb5553e9ce6379b5380f26d557",
+      "excerpt": "Cheng Lab | Columbia Stem Cell Initiative - CSCI | Skip to content | Columbia University Irving Medical Center | Columbia Stem Cell Initiative - CSCI | News | Contact Us | Donate | Jobs | Search | About Us | Members | Core Facilities",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/chio-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0406c095f56e80031ffec573eb0dd3961d0dbd2d9a9fa53cc16fae7b9251f34b",
+      "excerpt": "Chio Laboratory | Chio Lab Home | Research | Our Philosophy | Our Toolbox | Our Publications | Our Team | News | Gallery | APPLY | Chio Laboratory | Chio Lab Home",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/christiano-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "8e3bebbcd8aa32729d9306f3c4ce2b5ffe34191c55bcea8dc1d3367d1db84e83",
+      "excerpt": "Research | Columbia University Department of Dermatology | Skip to content | Columbia University Irving Medical Center | Columbia University Department of Dermatology | News | Events | Contact Us | Search | About Us | About Us | Message From the Chair | Our History",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/ciccia-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "813360748704439fc4e7594db5d9040fb9ba6e8c0252d3dc6afff65b4548cfc2",
+      "excerpt": "Alberto Ciccia laboratory | top of page | Ciccia Laboratory | Home | Research | The DNA Damage Response | Replication Fork Stability | Anti-Tumor Immunity and Genome Stability | Genome Editing and DNA Repair | Lab Members | Publications | Funding",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/gennarino-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "bd0bc288e320c61adbf33621aae7fb3e25942c1d72f549cbb87f9212d6d2035e",
+      "excerpt": "Gennarino | New York | gennarinolab | top of page | HOME | TEAM | RESEARCH | PUBLICATIONS | NEWS | PRESS | RESOURCES | GALLERY | JOIN US | More",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/hobert-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "190542c115afbcf2765497c70bd0d2ee720dae0c0902f9f95178e611cdc547e2",
+      "excerpt": "Hobert Lab | Skip to content | Home | Home | Home | Research | Lab Location | Publications | People | Lab Resources | Image Galleries | Back",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/johnston-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "529a0dac4063ab3ecd2a72961c8165f9cbebb97345f9c82627ba29a3b5f90098",
+      "excerpt": "Johnston Lab | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/karsenty-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "5ca8e380ef92dbc6f9588d762dfff53abca3324c5afaeb7bf8ab4ad769e2b236",
+      "excerpt": "Karsenty Lab | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/lu-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "f6a8d5261e481df9c5a0b06c0bc522c0edea7966df5e563c3b6036cc4f59c689",
+      "excerpt": "Lu Lab @ Columbia University | Home | Research | Team | Publication | News | Funding | Contact & Openings | Lu Lab @ Columbia University | Home | Research | Team",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/mann-lab",
+      "final_url": null,
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.genetics.cuimc.columbia.edu/research-labs/mann-lab\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "sha256": null,
+      "excerpt": null,
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/passegue-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "f83f7e0df10df24b2bebbcaaad9b3f7ebf5c3690f1c74b3c3fb85f125889dfc2",
+      "excerpt": "Passegué Lab | Columbia Stem Cell Initiative - CSCI | Skip to content | Columbia University Irving Medical Center | Columbia Stem Cell Initiative - CSCI | News | Contact Us | Donate | Jobs | Search | About Us | Members | Core Facilities",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/rothstein-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "playwright",
+      "sha256": "fa9c714f82397b4e688afcf4778d22155159c319e2bf88fe5de85b3b5963351b",
+      "excerpt": "401 Unauthorized | Unauthorized | This server could not verify that you | are authorized to access the document | requested.  Either you supplied the wrong | credentials (e.g., bad password), or your | browser doesn't understand how to supply | the credentials required. | Additionally, a 401 Unauthorized | error was encountered while trying to use an ErrorDocument to handle the request.",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/schon-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "781b626a1e5d1845de91c8c5fa59ccb7d9d3bb1913a8cb265eaee1005dd5f4b8",
+      "excerpt": "Schon Lab | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/shen-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "51e592b36af96b6da23a4ba8d3111a4d06a180b8a1be94e59eb7ad1654a9e91a",
+      "excerpt": "Shen Lab | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/shirasu-hiza-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "f451b7ee9491c22bc9ebbd5f31004187f6379cab2f1068772dc12da6219ea7ab",
+      "excerpt": "Shirasu-Hiza Lab | Home | Research | People | Publications | Contact | Menu | Shirasu-Hiza Lab | Street Address | City, State, Zip | Phone Number | Columbia University Medical Center",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/smeeton-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "de28d1191a6360a0ab12c1a566479787bbaa1f0f31624a858c7bd34128c651a6",
+      "excerpt": "Smeeton Lab | Columbia Stem Cell Initiative - CSCI | Skip to content | Columbia University Irving Medical Center | Columbia Stem Cell Initiative - CSCI | News | Contact Us | Donate | Jobs | Search | About Us | Members | Core Facilities",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/struhl-lab",
+      "final_url": null,
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.genetics.cuimc.columbia.edu/research-labs/struhl-lab\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "sha256": null,
+      "excerpt": null,
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/suh-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0b264e5c01d298e2c0dd74012d75d4753ef61aab024ee6e043960343c263588e",
+      "excerpt": "Suh Lab @ Columbia University | 0 | Skip to Content | Home | Research | Our Team | Publications | Contact | Resources | Columbia Biology of Aging | Open Menu | Close Menu",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/symington-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "14fc8bc7826b195af93ae4b4cea910faefedc375c8d9194b50cb281b7c9e0ba8",
+      "excerpt": "Lorraine S. Symington Laboratory - Home — Department of Microbiology & Immunology | Home | Research | Research | Break Induced Replication | Resolvases | Resection | Publications | Members | Protocols | Contact | M&I",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/terwilliger-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "3b225ab000541dc5c95f6d93d4a2d79222ca1f82a53dd7672f08470fc1e4d214",
+      "excerpt": "Terwilliger Lab | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/tomlinson-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "ddc758e273f51198d91d9aab01c6371121b3e0db0dcec35f329b60b28aa39bfa",
+      "excerpt": "Tomlinson Lab | Department of Genetics and Development | Skip to content | Columbia University Irving Medical Center | Department of Genetics and Development | Our Faculty | Contact Us | Search | About Us | Education | Research Labs | Departmental Seminars | Make a Gift",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/viny-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "348b7349b9d80244a4a8f7ebc9fc8dfb5dba7eb6a1070f41c8a2955e71a41936",
+      "excerpt": "Viny Lab | Columbia Stem Cell Initiative - CSCI | Skip to content | Columbia University Irving Medical Center | Columbia Stem Cell Initiative - CSCI | News | Contact Us | Donate | Jobs | Search | About Us | Members | Core Facilities",
+      "error": null
+    },
+    {
+      "url": "https://www.genetics.cuimc.columbia.edu/research-labs/yan-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "1c4cc8032cd271170ce3e0c1cf2ca1b691f138cc200c141c0a275069c60480e6",
+      "excerpt": "Research — Yan Lab Columbia | Home | Research | Publications | Team | Photos | News | Join | Support | Yan Lab Columbia | Home | Research",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/adapt-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "dc57fb7a2d91eecd2ac44f092516044371b79e8d8f2a38feebe4050c0680bfa4",
+      "excerpt": "ADAPT Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/agalliu-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "adbf304f8c0dc97c7c9745fb0b85d38fcdf8d1de02fb1d21896f8d4e0d8162c7",
+      "excerpt": "Agalliu Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/bain-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "fb2083af1209666d2a877eb55c225b505902d41ccd90cf9d323ddc3f9a542a18",
+      "excerpt": "Bain Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/brickman-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "4a0115bd7e0a84e4fe0ff7b52591ea20fde165451d998c83b853e5f8ddbf7f11",
+      "excerpt": "Brickman Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/colleen-giblin-research-laboratories-child-neurology",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "7f02f912e580df9250b93c9f6c4d5ffd47773270671f644783ae86e7df14f08d",
+      "excerpt": "Colleen Giblin Research Laboratories for Child Neurology | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/de-nooij-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "9540c8c0283635e78cfaed273c9c11fe8cdcb885139db9ec71178b01fd2729b2",
+      "excerpt": "De Nooij Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/disorders-consciousness-laboratory-doc-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "c6ce2a2748db0489e798ba7a88d4a30a900f412588875516e00890bdcd9bafd0",
+      "excerpt": "Disorders Of Consciousness Laboratory (Doc-Lab) | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/tosto-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "9dd439a08795fca7658e77af16211b4f76ce0fb43afae488601f385494982d92",
+      "excerpt": "Tosto Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/harms-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "13e8a7afe0fc036c8fc67243a1808b2b86db69fc19e3080681d179ac092534fa",
+      "excerpt": "Harms Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/noble-lifecourse-program",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "7493a6997ebe6399f789ee08b8beb634900b1fc12630f75ec7a5e595941dda22",
+      "excerpt": "Noble Lifecourse Program | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/kuo-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "d873c9a0ffcd007a4d4a33abf98be1dfc404b6de27d8a27f1baf8cf9c1e344f9",
+      "excerpt": "HOME | The Kuo Lab | top of page | KUO LAB | HOME | TEAM | Basic Science | Clinical Science | RESEARCH | RESOURCES FOR PATIENTS | GET INVOLVED IN CLINICAL RESEARCH | PUBLICATIONS | EVENTS",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/laboratory-genetic-epidemiology",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0b3ff91443d6c63dcf737373853e3df8e753d92cbc37a4598b479c60a3bc900c",
+      "excerpt": "Laboratory for Genetic Epidemiology | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/makinson-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "b35a5c08dd4d6088abda453786d57f73742752c8fc8d712b932a13d5ee340d3f",
+      "excerpt": "Makinson Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/movement-recovery-laboratory",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "2339054c0eee55dcc9ac4b292f30b6e2556a9617236c5444e208f43f0dfabeaa",
+      "excerpt": "Movement Recovery Laboratory | Weinberg Family Cerebral Palsy Center | Skip to content | Columbia University Irving Medical Center | Weinberg Family Cerebral Palsy Center | About Us | Patient Care | Research | Education | Search | Research | Clinical Research | Movement Recovery Laboratory",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/ottman-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "bf84db541b5b54e691559c979cfea7596919843a01445dbb83809a5ffdfbf54e",
+      "excerpt": "Ottman Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/park-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "ec886bba95dc9cd9dd6b1a07836c5509813caf291b884f5e1516653694e39e85",
+      "excerpt": "Park Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/peng-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "f305ce318fc7123a7884a0d402ca5a2523000a73da9d616410e53f72f6d5b5cf",
+      "excerpt": "Peng Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/picard-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "8596eb5b569db32253149b07c042718930fc967575b0bf82f5a1beb17b708aeb",
+      "excerpt": "Mitochondrial Psychobiology Lab - Home | MITOLAB | Home | MiSBIE | Research | Laboratory techniques | Members | Lab Pictures | Lab Alumni | Open Positions | PUBLICATIONS | All Publications",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/przedborski-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "19571fb29ef889c3eff93913bab9ecfa9b7f9174a3f62754d020fbcde404ed71",
+      "excerpt": "Przedborski Lab | Vagelos College of Physicians and Surgeons | Skip to content | Vagelos College of Physicians and Surgeons | About Us | Education | Research | Patient Care | Departments & Centers | Search | The Claire Tow Center for Motor Neuron Biology and Disease | About the Center | About the Center",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/pullman-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "13fefa2d0fded79a94eb63ee11111743a6caacc77a961572e1dfe033642e3557",
+      "excerpt": "Pullman Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/quinzii-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "ee7fc753bf8424a985e44d19c50edcbfe9163141ea5c6b16ccb3d62caa72f510",
+      "excerpt": "Quinzii Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/roh-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "d4e57dea98bcb917bea96cf6f90f3da8f07ba246682f7aeecaacd413179ca610",
+      "excerpt": "Roh Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/sands-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0b3de7d785d09f38c45e699820373f688db07e34d0d3be4a5fd964d4bf4971fd",
+      "excerpt": "Sands Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/statistical-functional-genomics-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "462cc35c6f0ba923261b93551189ef84a48d791d036931508da0fb687f429041",
+      "excerpt": "Statistical Functional Genomics Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/stern-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "a658d61b34c6fe276ed4c2ff09b0c27f318c9ec7e7029209258362db55fbc1c9",
+      "excerpt": "Stern Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.neurology.columbia.edu/research/research-labs/thakur-lab",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "493310add1dfa052fe794a72af466e36fdb7c972a7ea4ea6be1780a3feb675cd",
+      "excerpt": "Thakur Lab | Columbia Neurology | Skip to content | Columbia University Irving Medical Center | Columbia Neurology | Make an Appointment | Ways to Give | Search | About Us | About Us | Message from the Chair | The Neurological Institute of New York | Our Divisions",
+      "error": null
+    },
+    {
+      "url": "https://www.omarwani.com/pi",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "2a0991348a1582e3cdc93d88df7c9789438e5ae6fb8e621976549f4426f07299",
+      "excerpt": "PI | Search this site | Embedded Files | Skip to main content | Skip to navigation | Wani Research Group | home | PI | ongoing research | publications | team | teaching & mentorship",
+      "error": null
+    },
+    {
+      "url": "https://www.ruggleslab.org/team",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "dc26ecf08e74e8976a0e489dbb28fd06448c4fc608102a3814f28499d86e5f22",
+      "excerpt": "Team — RUGGLES LAB | Home | The Lab | Research | BMI MS | Internal | Back | Lab Members | Alums | Lab Gallery | Back | Publications",
+      "error": null
+    },
+    {
+      "url": "https://www.delazarolab.com/people",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "475971e633728e4a03f4ae60a87ccb43147cfa3ca30fd5d6868683f9b6105886",
+      "excerpt": "Team | de Lázaro Lab | top of page | de Lázaro Lab | NYU Tandon School of Engineering | Home | Research | People | Publications | News | #LabLife | Open Positions | Contact",
+      "error": null
+    },
+    {
+      "url": "https://www.prema-lab.com/people",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "a875bf27b81086955cbf6686ef8fc59e54f793a03d8080de112c40213c2d4e52",
+      "excerpt": "Prema Lab | NYU - People | Search this site | Embedded Files | Skip to main content | Skip to navigation | Prema Lab | NYU | HOME | Student Projects | People | Openings | Prema Lab | NYU | HOME",
+      "error": null
+    },
+    {
+      "url": "https://www.philrauscher.com/team",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "c39a57ea7dea45f980e6084f5a5c9de25cb0eef7dc5df98b3aeed63fd052525a",
+      "excerpt": "Team — Rauscher Group @ NYU Tandon | 0 | Skip to Content | Rauscher Group @ NYU Tandon | Home | Team | Research | Publications | Resources | Open Menu | Close Menu | Rauscher Group @ NYU Tandon",
+      "error": null
+    },
+    {
+      "url": "https://sites.google.com/view/riviere-robot-lab/people",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "ec301104beacf13660da2090b33b7ac223380d1e20757750a00e148474e75393",
+      "excerpt": "Riviere Robot Lab - People | Search this site | Embedded Files | Skip to main content | Skip to navigation | Riviere Robot Lab | Home | News | People | Robots | Join | Riviere Robot Lab",
+      "error": null
+    },
+    {
+      "url": "https://www.wosczynalab.com/meet-the-team",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "4f5201aaa134a66426221507e17d44f0517bcc244f2d9627ded26b24af3dbe25",
+      "excerpt": "Meet the Team | Meet Experts – Join Our Research — Wosczyna Laboratory | 0 | Skip to Content | Wosczyna Laboratory | Home | Our Research | Publications | Meet the Team | Lab News | Contact/Join | Open Menu | Close Menu",
+      "error": null
+    },
+    {
+      "url": "https://flinkerlab.org/people/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "a28aa91959f067cac654981ea266f41f29478b96e7afe7ff201e9a84c316420c",
+      "excerpt": "People – flinkerlab | flinkerlab | Toggle Navigation | Research | Publications | Lab Philosophy | People | News | Adeen Flinker | Principal Investigator | Associate Professor, | Department of Neurology and Biomedical Engineering",
+      "error": null
+    },
+    {
+      "url": "https://www.maimonlab.com/team-1",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "e1907540e22bbb5d66a2f01b4e58bb1762f4464ed7506b3a2d21058ca3df4566",
+      "excerpt": "Team | The Maimon Lab for Brain Regeneration | top of page | Cajal | Home | Team | Research | Publications and Media | Funding | Contact/Join | Meet The Team | Roy Maimon | Principal Investigator",
+      "error": null
+    },
+    {
+      "url": "https://www.machinesinmotion.org/people/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "a7ec4012d389782a1fd30954e4bc15ef0b11d1efcb2633f8c6be9c960f02a1ea",
+      "excerpt": "People | Machines in Motion Laboratory | People | Research | Education | Publications | Joining | People | Ludovic Righetti | Principal Investigator | Rooholla Khorrambakht | PhD Student | Joseph Amigo",
+      "error": null
+    },
+    {
+      "url": "https://physics.nyu.edu/pine/people.html",
+      "final_url": null,
+      "status": 200,
+      "method": "playwright",
+      "sha256": "ae3e50113e8ed2ac237aab66b4ffb4e905bfcf0f7e0abdfb82cd88cd5fda4e8d",
+      "excerpt": "Pine > People | Home | People | Research | Publications | Teaching | Contact | Home | People | Research | Publications | Teaching",
+      "error": null
+    },
+    {
+      "url": "http://www.pinkertonresearch.com/team.html",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "e9e3bdd942a5e2aef0997c296af3182c70321394536c568b80c95ae8c5212717",
+      "excerpt": "Team - Pinkerton Research Group | Home | Team | Research | Publications | News | Outreach | Teaching | Instrumentation | Lab Olympics | Pinkies in Action | Contact",
+      "error": null
+    },
+    {
+      "url": "https://www.urban-planet-lab.com/people",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0be2978cf81778f2cc6760253dc7d22af03b84f0479740f0b337f359542a5ec0",
+      "excerpt": "People — The Urban Planet Lab | Urban Planet Lab | The Urban Planet Lab | Research | Publications | People | News | Courses | People | The Urban Planet Lab is its people. We bring together researchers at all career stages united by their interest in urban science and a passion for climate adaptation. | Faculty | Principal Investigator",
+      "error": null
+    },
+    {
+      "url": "https://ucomp.net/team",
+      "final_url": null,
+      "status": 200,
+      "method": "playwright",
+      "sha256": "55999f3b019337615891368e4351f77784b07c85edf974aa708290ba36d5fc80",
+      "excerpt": "Urban Complexity Lab | You need to enable JavaScript to run this app. | team | publications | collaborations | blogs | projects | Contact us | complexity lab team | × | Find | Current team",
+      "error": null
+    },
+    {
+      "url": "https://hybridnanolab.weebly.com/team.html",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0bcd8da9612664199fdb10140b6bfab3c6929ecfa1ce6f14a076674c10a1a882",
+      "excerpt": "Team - NYU HYBRID NANOMATERIALS LAB | NYU HYBRID NANOMATERIALS LAB | Home | Research | Thermoelectrics | IR Detectors | Catalysis | Publications | Team | Contact Us | T | eam",
+      "error": null
+    },
+    {
+      "url": "http://www.miguelmodestino.com/team.html",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0a1e3eb1291f7fb56f0809ded89a379a3d9b136fc21e03ac47c7e5ab10effa52",
+      "excerpt": "Team - Modestino Group | Modestino Group | Home | News | Team | Publications | Outreach | Contact Us | Home | News | Team | Publications",
+      "error": null
+    },
+    {
+      "url": "https://livinginterfaces.org/people-1",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "cfce2cfcae0d4fc60aa51ec791fa17edcbe76f87b4d6b97e8dfc8132231ecc35",
+      "excerpt": "People | henaff-lab | Projects | Topics | People | What's Happening | Teaching | People | Current Lab Members | Elizabeth Hénaff | Elizabeth Hénaff | Diedre Brown",
+      "error": null
+    },
+    {
+      "url": "https://www.ignytelab.org/people",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "a0c35635a9d23090e6de824535b3b0d559eac74aca63f06f8b62e864583e88a8",
+      "excerpt": "NYU Tandon fire lab - People | Search this site | Embedded Files | Skip to main content | Skip to navigation | NYU Tandon fire lab | Home | Our Research | Heritage Conservation | Space Exploration | Flammability Database | Urban air quality",
+      "error": null
+    },
+    {
+      "url": "https://engineering.nyu.edu/highspeed/people.html",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "7956c27023271bd76f95b0b9214adb78c47630fe41d9599374d7ff8cb9a35658",
+      "excerpt": "High Speed Networking Lab | Skip to main content | High Speed Networking Lab | Search form | Search | Menu | Home | Research | Publications | People | Teaching | Contact",
+      "error": null
+    },
+    {
+      "url": "https://wp.nyu.edu/adol/team/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "b33083bbeff5a89860a5ce6a07c23a36b54e5deb608e239c9446191e4e83a487",
+      "excerpt": "Our Research Team – Applied Dynamics and Optimization Laboratory | Skip to content | Applied Dynamics and Optimization Laboratory | Menu | Introduction | About | Team | Publications | Photos | Our Research Team | Principal Investigator | Joo Hyun Kim, Ph.D., ASME Fellow",
+      "error": null
+    },
+    {
+      "url": "https://wp.nyu.edu/built/people/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "197a497baec56e6379bf910ad73f7d22ec025a8c9188e8196264d8e106086000",
+      "excerpt": "People | BUILT @ NYU | Skip to content | BUILT @ NYU | Behavioral Urban Informatics, Logistics, and Transport Laboratory | Menu | About BUILT | People | Principal Investigator | Active Researchers | Visiting Scholars | Past Researchers | Research",
+      "error": null
+    },
+    {
+      "url": "https://wp.nyu.edu/tandonschoolofengineering-montclarelabs/team/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "7d8eb3d7c61eb48c9837f2fddc58ff6410139c465f0bba4566421fea2e7a5ff5",
+      "excerpt": "Team – Montclare Lab | Skip to content | Montclare Lab | Protein Engineering and Molecular Design Lab | Menu | Home | Research | Team | Collaborations | Publications | News | Outreach",
+      "error": null
+    },
+    {
+      "url": "https://wp.nyu.edu/picoforcelab/people/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "b3c98b31c717ffee5dc6333b60e787fb37edaaa4afcef4c79c2395015083479e",
+      "excerpt": "People – PicoForce Lab | Skip to content | PicoForce Lab | Research | Publications | People | Contact | People | Home | Research | ▾ | Nanoengineering for Health",
+      "error": null
+    },
+    {
+      "url": "https://wp.nyu.edu/ruylelab/people/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "654daa42f729341fbe042a62c2b39b946ae44c0b2af694692cb96d7afa78bc0e",
+      "excerpt": "People | Skip to primary navigation | Skip to main content | Home | Research | Lab | People | Publications | News | Join us | Search | Ruyle Laboratory",
+      "error": null
+    },
+    {
+      "url": "https://wp.nyu.edu/silvermangroup/people/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "1af852bf7e371fc5334a6579c706f4b1b09461bc2a2dc005e0d4826615bc3b07",
+      "excerpt": "People – Silverman Laboratory | Skip to content | Silverman Laboratory | Civil, Urban & Environmental Engineering, NYU Tandon School of Engineering | Menu | Home | Projects | People | Publications | News | Press | People",
+      "error": null
+    },
+    {
+      "url": "https://wp.nyu.edu/hsr/",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "5fd61d18a77e811f3035e261cae3810fb952f7ed05b4624e903ea3def292ad73",
+      "excerpt": "Geotechnical Impact Engineering Laboratories – NYU Tandon Geotechnical Impact Engineering Laboratories | Skip to primary navigation | Skip to main content | Home | Resources | Ballistic Ranges | PDV | Geotechnical Lab | Drop Weight Apparatus | Transparent Soils | CPT | Simulations",
+      "error": null
+    },
+    {
+      "url": "https://hobertlab.org",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "190542c115afbcf2765497c70bd0d2ee720dae0c0902f9f95178e611cdc547e2",
+      "excerpt": "Hobert Lab | Skip to content | Home | Home | Home | Research | Lab Location | Publications | People | Lab Resources | Image Galleries | Back",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/jake-lee",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "c4a0674a815bbbdd6ea1cf81357b587c537f59e113b97172d1c2bdb1535b0de5",
+      "excerpt": "The Jake Lee Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatments, uncovering the causes of ",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/joo-hyeon-lee",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "9e728b8db4a382d6e9ad5bc16baef5018308a7d3828ca5603578f4b8f5fc2d65",
+      "excerpt": "The Joo-Hyeon Lee Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/christina-leslie",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "612f40fa9d6ead09fa8c6e453de83fb208797baa182b42616ae1f13ca6b348df",
+      "excerpt": "The Christina Leslie Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/ross-levine",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "4fbfb1c7bba9af882b1af0a0e067254dc10c46154f1dac9cef63006732686f28",
+      "excerpt": "The Ross Levine Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatments, uncovering the causes ",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/jason-lewis",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "5517fde37e892bf8ace734e85302c28cc9e5c58e08fd35fe610354b77027f594",
+      "excerpt": "The Jason Lewis Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/mengtong-li",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "f6a78632408b43be0202b471092b755381e1005a581f31232bf5b04d196f8a13",
+      "excerpt": "The Mengtong Li Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/ming-li",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "b69ba355b812574fa0547099063c8a5f162831f5b3aca02275ae086908f25658",
+      "excerpt": "The Ming Li Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/yueming-li",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "0e83640b4fc1f2abed015610cbea8fe13ddec761636383f263574069439bde38",
+      "excerpt": "The Yueming Li Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/johnson-lim",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "26b722011ab3e03f4d417682eaaa082196e3bc64bee844543eb42d7673f5b3c2",
+      "excerpt": "The Kojo Elenitoba-Johnson and Megan Lim Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatment",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/christopher-lima",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "946e6d23736f146fad1d46237ba18bce9bcfbcc9acc60c332e4ca768a1e5ca4d",
+      "excerpt": "The Christopher Lima Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research-areas/labs/piro-lito",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "deb2e89ffa6fc1611503c403d3fa51df92e15949874a1dd964a99c2888750017",
+      "excerpt": "The Piro Lito Lab | Memorial Sloan Kettering Cancer Center | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | Research | Changing how the world understands and treats cancer | Our scientists pursue every aspect of cancer research—from exploring the biology of genes and cells, to developing immune-based treatments, uncovering the causes of",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/stephen-long",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "72682ac7cc04a24ea490f19e06bf311c3e19046900cb0d38a3c40f164f06c112",
+      "excerpt": "The Stephen Long Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/scott-lowe",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "ce72c8d29c2402f59cdae3e66b395900c46feab42fe66932461abb100e1b5a17",
+      "excerpt": "The Scott Lowe Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/minkui-luo",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "91ef491e194384dac797704a708ae37262ab61475f7ab5e270a0b3f9994991d2",
+      "excerpt": "The Minkui Luo Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://www.mskcc.org/research/ski/labs/john-maciejowski",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "3ccc2241dfa3fdd371445777a53e34999c632e0bb18bd87d02a6a35ceed2ab30",
+      "excerpt": "The John Maciejowski Lab | Sloan Kettering Institute | Skip to main content | Skip to footer | Memorial Sloan Kettering Cancer Center | Sloan Kettering Institute | MSKCC.org Home | Find a Researcher | Contact Us | Search | What can we help you find today? | Search | About Us",
+      "error": null
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-lymphomagenesis-and-humanized-mouse-models",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "a4e1d209e0b65874d13937c4e446cd2e67e120a7c7fb6fb3bc8e5d2e85edbefa",
+      "excerpt": "Laboratory of Lymphomagenesis and Humanized Mouse Models | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach",
+      "error": null
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/laboratory-epigenetics-and-immunity",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "6222a78bd79f427f3c9cc3f7dd6a6da97f179bebee09dfc1defb82ca7362c316",
+      "excerpt": "Laboratory of Epigenetics and Immunity | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach",
+      "error": null
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/regulatory-noncoding-rna",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "63a2008ad291a4142dc260210df101d8376f24c803aa538e623884fe5e48de28",
+      "excerpt": "Regulatory Noncoding RNA | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach",
+      "error": null
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/metabolic-alterations-prostate-tumorigenesis",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "5edc4ae73eeb6811be4ba66e055ed3ba56b3b8a2fc7cc400e27a2f3372209e46",
+      "excerpt": "Metabolic Alterations in Prostate Tumorigenesis | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach",
+      "error": null
+    },
+    {
+      "url": "https://pathology.weill.cornell.edu/research/research-labs/computational-and-systems-pathology",
+      "final_url": null,
+      "status": 200,
+      "method": "http",
+      "sha256": "16152aebb83635ff566df4050d90fab1927c704b0a06eb8d5185494bffe16e3f",
+      "excerpt": "Computational and Systems Pathology | Pathology & Laboratory Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach",
+      "error": null
+    }
+  ]
+}
