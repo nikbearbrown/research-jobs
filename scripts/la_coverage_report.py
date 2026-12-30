@@ -57,14 +57,17 @@ def main():
             if em is not None and not EMAIL_RE.match(em):
                 errors.append(f"{lid}: invalid pi_email {em!r}")
             all_labs.append((sid, lab))
+        rlabs = [l for l in labs if l.get("kind") == "research-lab"]
+        fnolab = [l for l in labs if l.get("kind") == "faculty-no-lab"]
         per_source.append({
             "id": sid,
             "institution": src["institution"],
             "unit": src["unit"],
-            "labs": len(labs),
+            "labs": len(rlabs),
+            "faculty_no_lab": len(fnolab),
             "non_lab": len(non_lab),
-            "small": sum(1 for l in labs if l.get("member_count") is not None and l["member_count"] <= 10),
-            "known_size": sum(1 for l in labs if l.get("member_count") is not None),
+            "small": sum(1 for l in rlabs if l.get("member_count") is not None and l["member_count"] <= 10),
+            "known_size": sum(1 for l in rlabs if l.get("member_count") is not None),
             "emails": sum(1 for l in labs if l.get("pi_email")),
             "admins": sum(1 for l in labs if l.get("admin_name") or l.get("admin_email")),
             "join_pages": sum(1 for l in labs if l.get("join_page_url")),
@@ -77,7 +80,8 @@ def main():
             print(" -", e)
         raise SystemExit(1)
 
-    total_labs = len(all_labs)
+    total_labs = sum(s["labs"] for s in per_source)
+    total_fnolab = sum(s["faculty_no_lab"] for s in per_source)
     total_small = sum(s["small"] for s in per_source)
     total_known = sum(s["known_size"] for s in per_source)
     total_emails = sum(s["emails"] for s in per_source)
@@ -88,7 +92,7 @@ def main():
 
     bt = chr(96)
     md = [
-        "# Los Angeles Region Coverage Report — Batch 1–3 (2026-12-30)",
+        "# Los Angeles Region Coverage Report — Batch 1–4 (2026-12-30)",
         "",
         f"Region: **Los Angeles ({bt}los-angeles{bt})**, rank 3 in {bt}data/regions.csv{bt} (Los Angeles–Long Beach–Anaheim MSA: Los Angeles + Orange counties; FY2024 HERD $4.44B across 11 named institutions, $916,289/sq mi; supplemented by NASA JPL and Aerospace Corp. FFRDCs). Owner: {bt}gronk{bt}. Status: {bt}in-progress{bt} (partial first batch; not complete).",
         "",
@@ -96,7 +100,7 @@ def main():
         "",
         f"- **Discovered institutions in {bt}data/targets.csv{bt}:** {len(institutions)} ({', '.join(institutions)})",
         f"- **Targets catalogued:** {len(t_rows)} total ({len(attempted)} attempted/partial, {len(remaining)} remaining {bt}todo{bt})",
-        f"- **Distinct research labs collected:** {total_labs} (across {len(per_source)} source JSON files)",
+        f"- **Distinct research labs collected:** {total_labs} (plus {total_fnolab} {bt}faculty-no-lab{bt} directory records kept separate, across {len(per_source)} source JSON files)",
         f"- **Verified small labs (<=10 current members incl. PI):** {total_small}",
         f"- **Known-size labs:** {total_known} / {total_labs} ({known_pct:.1f}%) — all unknown sizes explicitly kept {bt}null{bt}",
         f"- **Verified professional PI emails:** {total_emails} ({100.0*total_emails/total_labs:.1f}%)",

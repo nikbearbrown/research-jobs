@@ -1,18 +1,18 @@
-# Los Angeles Region Coverage Report — Batch 1–3 (2026-12-30)
+# Los Angeles Region Coverage Report — Batch 1–4 (2026-12-30)
 
 Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angeles–Long Beach–Anaheim MSA: Los Angeles + Orange counties; FY2024 HERD $4.44B across 11 named institutions, $916,289/sq mi; supplemented by NASA JPL and Aerospace Corp. FFRDCs). Owner: `gronk`. Status: `in-progress` (partial first batch; not complete).
 
 ## Summary metrics
 
 - **Discovered institutions in `data/targets.csv`:** 19 (California State University, Long Beach, Caltech, Carnegie Science, Cedars-Sinai Medical Center, Chapman University, Children's Hospital Los Angeles, City of Hope, Harvey Mudd College, Huntington Medical Research Institutes, J. Paul Getty Trust, Keck Graduate Institute, Milken Institute, NASA / Caltech, RAND Corporation, The Aerospace Corporation, The Lundquist Institute, UC Irvine, UCLA, USC)
-- **Targets catalogued:** 46 total (27 attempted/partial, 19 remaining `todo`)
-- **Distinct research labs collected:** 1114 (across 27 source JSON files)
+- **Targets catalogued:** 46 total (32 attempted/partial, 14 remaining `todo`)
+- **Distinct research labs collected:** 1118 (plus 139 `faculty-no-lab` directory records kept separate, across 32 source JSON files)
 - **Verified small labs (<=10 current members incl. PI):** 16
-- **Known-size labs:** 29 / 1114 (2.6%) — all unknown sizes explicitly kept `null`
-- **Verified professional PI emails:** 453 (40.7%)
+- **Known-size labs:** 29 / 1118 (2.6%) — all unknown sizes explicitly kept `null`
+- **Verified professional PI emails:** 453 (40.5%)
 - **Lab administrators recorded:** 181
-- **Join / positions pages recorded:** 157 (14.1%)
-- **Verified dated current openings:** 0 (all 157 recorded join pages are general prospective-student/postdoc/careers pages without explicit posting dates or deadlines; distinguished from dated vacancies)
+- **Join / positions pages recorded:** 263 (23.5%)
+- **Verified dated current openings:** 0 (all 263 recorded join pages are general prospective-student/postdoc/careers pages without explicit posting dates or deadlines; distinguished from dated vacancies)
 - **People / team pages discovered:** 152
 
 ## Breakdown by source file
@@ -26,11 +26,13 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 | `caltech-gps` | Caltech | Division of Geological and Planetary Sciences | 17 | 21 | 0 | 0 | 7 | 17 | 0 | 0 |
 | `caltech-hss` | Caltech | Division of the Humanities and Social Sciences | 11 | 13 | 0 | 0 | 8 | 11 | 0 | 0 |
 | `ucla-cs` | UCLA | Department of Computer Science | 40 | 0 | 12 | 6 | 13 | 0 | 22 | 18 |
+| `ucla-ece` | UCLA | Department of Electrical and Computer Engineering | 0 | 0 | 0 | 0 | 0 | 0 | 41 | 0 |
 | `ucla-bioengineering` | UCLA | Department of Bioengineering | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ucla-mae` | UCLA | Department of Mechanical and Aerospace Engineering | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ucla-chemistry` | UCLA | Department of Chemistry and Biochemistry | 88 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ucla-mcdb` | UCLA | Department of Molecular, Cell and Developmental Biology | 26 | 0 | 0 | 0 | 26 | 0 | 0 | 0 |
 | `ucla-physics-astronomy` | UCLA | Department of Physics and Astronomy | 59 | 25 | 0 | 0 | 59 | 0 | 0 | 0 |
+| `ucla-statistics` | UCLA | Department of Statistics and Data Science | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ucla-luskin` | UCLA | Luskin School of Public Affairs — Research Centers | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `usc-cs` | USC | Thomas Lord Department of Computer Science | 43 | 102 | 0 | 0 | 42 | 0 | 24 | 29 |
 | `usc-isi` | USC | Information Sciences Institute (ISI) | 14 | 0 | 3 | 3 | 5 | 0 | 14 | 11 |
@@ -38,11 +40,14 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 | `usc-ece` | USC | Ming Hsieh Department of Electrical and Computer Engineering | 45 | 17 | 0 | 0 | 45 | 0 | 0 | 0 |
 | `usc-ict` | USC | Institute for Creative Technologies (ICT) | 17 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | `usc-chemistry` | USC | Department of Chemistry | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `usc-bisc` | USC | Department of Biological Sciences (HEB, MEB, MCB, Neurobiology) | 0 | 12 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `usc-keck-stem-cell` | USC | Department of Stem Cell Biology and Regenerative Medicine (Broad Center) | 94 | 2 | 0 | 0 | 0 | 0 | 10 | 0 |
 | `uci-bme` | UC Irvine | Department of Biomedical Engineering | 26 | 5 | 0 | 0 | 26 | 0 | 0 | 0 |
 | `uci-eecs` | UC Irvine | Department of Electrical Engineering and Computer Science | 36 | 4 | 0 | 0 | 36 | 0 | 0 | 0 |
 | `uci-chemistry` | UC Irvine | Department of Chemistry | 69 | 21 | 0 | 0 | 68 | 0 | 0 | 0 |
+| `uci-physics` | UC Irvine | Department of Physics and Astronomy | 0 | 0 | 0 | 0 | 0 | 0 | 48 | 0 |
 | `hmc-cs` | Harvey Mudd College | Department of Computer Science | 15 | 3 | 0 | 0 | 15 | 0 | 0 | 0 |
+| `chapman-fowler-engineering` | Chapman University | Fowler School of Engineering | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | `cedars-sinai-research-labs` | Cedars-Sinai Medical Center | Research Laboratories | 185 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `hmri-pasadena` | Huntington Medical Research Institutes | Research Laboratories | 6 | 0 | 0 | 0 | 0 | 0 | 6 | 6 |
 | `nasa-jpl` | NASA / Caltech | Jet Propulsion Laboratory (JPL) — Science Division | 20 | 0 | 0 | 0 | 0 | 0 | 20 | 20 |
