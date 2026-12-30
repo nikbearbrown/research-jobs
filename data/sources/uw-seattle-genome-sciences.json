@@ -66,13 +66,13 @@
       "location": null,
       "lab_website": "https://dewitt-lab.github.io/",
       "members_page_url": "https://dewitt-lab.github.io/people/index.html",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 7,
+      "member_breakdown": "1 PI, 1 postdoc, 3 students, 1 REU student, 1 research scientist (eye-verified current-only; visitors and alumni excluded)",
       "join_page_url": "https://dewitt-lab.github.io/join.html",
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/william-dewitt/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-maitreya-dunham",
@@ -148,19 +148,19 @@
       "pi_title": null,
       "pi_email": "dfowler@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Raining Wang",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "https://fowlerlab.gs.washington.edu/",
       "members_page_url": "https://fowlerlab.gs.washington.edu/people",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 19,
+      "member_breakdown": "1 PI plus 18 current members listed before former lab members (eye-verified current-only)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/douglas-fowler/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-philip-green",
@@ -198,13 +198,13 @@
       "location": null,
       "lab_website": "https://www.hamazaki-lab.com/",
       "members_page_url": "https://www.hamazaki-lab.com/team",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 8,
+      "member_breakdown": "1 PI plus 7 current members, excluding the visiting PhD student (eye-verified current-only)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/nobuhiko-nobu-hamazaki/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-kelley-harris",
@@ -236,19 +236,19 @@
       "pi_title": null,
       "pi_email": "rdhawk@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Eric Waddell",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "http://www.hawkinslab.org/index.html",
       "members_page_url": "http://www.hawkinslab.org/people.html",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 9,
+      "member_breakdown": "1 PI plus 8 current lab members (eye-verified current-only; lab alumni excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/r-david-hawkins/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-gail-jarvik",
@@ -302,19 +302,19 @@
       "pi_title": null,
       "pi_email": "maccoss@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Gennifer Merrihew",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "https://www.maccosslab.org/",
       "members_page_url": "https://www.maccosslab.org/people/",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 13,
+      "member_breakdown": "1 PI, 6 research scientists, 2 postdoctoral fellows, 4 graduate students (eye-verified current-only; Nunn Lab, UWPR, visiting scientists, Skyline team and former members excluded)",
       "join_page_url": "https://www.maccosslab.org/positions/",
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/michael-maccoss/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-samuel-miller",
@@ -374,13 +374,13 @@
       "location": null,
       "lab_website": "http://depts.washington.edu/lablp/",
       "members_page_url": "http://depts.washington.edu/lablp/people.htm",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 6,
+      "member_breakdown": "6 named people on the people page (eye-verified; no alumni section)",
       "join_page_url": "http://depts.washington.edu/lablp/positions.htm",
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/leo-pallanck/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-christine-queitsch",
@@ -396,13 +396,13 @@
       "location": null,
       "lab_website": "http://queitschlab.gs.washington.edu/",
       "members_page_url": "http://queitschlab.gs.washington.edu/#people",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 10,
+      "member_breakdown": "2 co-PIs plus 8 current members, excluding the visiting scholar (eye-verified current-only; lab alumni excluded). Shared Queitsch/Cuperus lab.",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/christine-queitsch/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-saori-sakaue",
@@ -418,13 +418,13 @@
       "location": null,
       "lab_website": "https://saorisakaue.github.io/",
       "members_page_url": "https://saorisakaue.github.io/team",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 8,
+      "member_breakdown": "1 PI plus 7 current lab members (eye-verified current-only)",
       "join_page_url": "https://saorisakaue.github.io/openings",
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/saori-sakaue/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-devin-schweppe",
@@ -478,19 +478,19 @@
       "pi_title": null,
       "pi_email": "lstarita@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Nahum Smith",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "http://staritalab.org/",
       "members_page_url": "http://staritalab.org/our-team",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 20,
+      "member_breakdown": "1 lead PI plus 19 current team members listed before alumni (eye-verified current-only)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/lea-starita/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-andrew-stergachis",
@@ -506,13 +506,13 @@
       "location": null,
       "lab_website": "https://stergachislab.org/",
       "members_page_url": "https://stergachislab.org/people",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 21,
+      "member_breakdown": "1 PI, 7 staff scientists/research team, 3 postdoctoral fellows, 10 graduate students (eye-verified current-only; former lab members excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/andrew-stergachis/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-willie-swanson",
@@ -544,19 +544,19 @@
       "pi_title": null,
       "pi_email": "coletrap@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Dana Jackson",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "http://cole-trapnell-lab.github.io/",
       "members_page_url": "http://cole-trapnell-lab.github.io/team/",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 23,
+      "member_breakdown": "23 current members including the PI, lab manager and Professor Emeritus David Kimelman (eye-verified current-only; past members excluded)",
       "join_page_url": "http://cole-trapnell-lab.github.io/misc/join/",
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/cole-trapnell/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-judit-vill-n",
@@ -572,13 +572,13 @@
       "location": null,
       "lab_website": "http://villenlab.gs.washington.edu/",
       "members_page_url": "https://villenlab.gs.washington.edu/wordpress/index.php/people/",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 8,
+      "member_breakdown": "1 PI, 2 software engineers, 1 senior scientist, 2 graduate students, 2 postdocs (eye-verified current-only; Taco and alumni excluded)",
       "join_page_url": "https://villenlab.gs.washington.edu/wordpress/index.php/open-positions/",
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/judit-villen/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-chia-lin-wei",
@@ -594,13 +594,13 @@
       "location": null,
       "lab_website": "https://www.weilaboratory.com/",
       "members_page_url": "https://www.weilaboratory.com/team-4",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 18,
+      "member_breakdown": "18 named team members including the PI (eye-verified; no alumni section on the team page)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/chia-lin-wei/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-janis-abkowitz",
@@ -660,13 +660,13 @@
       "location": null,
       "lab_website": "https://bedford.io/",
       "members_page_url": "https://bedford.io/team/",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 9,
+      "member_breakdown": "9 current members including the investigator (eye-verified current-only; past members excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/trevor-bedford/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-alice-berger",
@@ -698,19 +698,19 @@
       "pi_title": null,
       "pi_email": "jbloom@fhcrc.org",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Lindsey Doyle",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "https://jbloomlab.org/",
       "members_page_url": "https://jbloomlab.org/people/",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 19,
+      "member_breakdown": "4 graduate students, 1 master's student, 6 postdocs, 8 staff including the PI and lab manager (eye-verified current-only; alumni excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/jesse-bloom/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-robert-bradley",
@@ -858,13 +858,13 @@
       "location": null,
       "lab_website": "http://matsen.fhcrc.org/",
       "members_page_url": "http://matsen.fhcrc.org/team.html",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 11,
+      "member_breakdown": "1 PI plus 10 current staff, programmers, project manager, postdocs and PhD student (eye-verified current-only; alumni excluded)",
       "join_page_url": "http://matsen.fhcrc.org/joining.html",
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/frederick-erick-matsen/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-john-jt-mccrone",
@@ -880,13 +880,13 @@
       "location": null,
       "lab_website": "https://mccronelab.github.io/",
       "members_page_url": "https://mccronelab.github.io/people/",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 4,
+      "member_breakdown": "4 current members including the PI (eye-verified current-only; past members excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/john-jt-mccrone/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-danny-miller",
@@ -896,19 +896,19 @@
       "pi_title": null,
       "pi_email": "dm1@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Joy Goffena",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "https://millerlaboratory.com/",
       "members_page_url": "https://millerlaboratory.com/#People",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 14,
+      "member_breakdown": "14 team members including the PI, listed before lab alumni (eye-verified current-only)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/danny-miller/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-pejman-mohammadi",
@@ -946,13 +946,13 @@
       "location": null,
       "lab_website": "http://www.quantbiology.org/",
       "members_page_url": "http://www.quantbiology.org/index.php/about-us",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 4,
+      "member_breakdown": "1 PI, 1 graduate student, 2 research scientists (eye-verified current-only; lab alumni excluded; page last updated 14 August 2024)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/shao-en-ong/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-david-raible",
@@ -1028,19 +1028,19 @@
       "pi_title": null,
       "pi_email": "sanjay@fredhutch.org",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Marcella Menegale",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "https://www.srivatsan-lab.com/",
       "members_page_url": "https://www.srivatsan-lab.com/about.html",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 14,
+      "member_breakdown": "1 PI, 2 postdocs, 6 graduate students, 3 technicians, 1 research administrator, 1 research fellow (eye-verified current-only; visiting investigator and alumni excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/sanjay-srivatsan/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-christina-termini",
@@ -1072,19 +1072,19 @@
       "pi_title": null,
       "pi_email": "paulnv@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Eli Kaufman",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "https://sites.google.com/view/valdmanislab",
       "members_page_url": "https://sites.google.com/view/valdmanislab/people",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 9,
+      "member_breakdown": "1 PI, 1 postdoc, 1 lab manager, 2 research scientists, 1 PhD candidate, 3 undergraduates (eye-verified current-only; alumni excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/paul-valdmanis/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Other Training Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-josh-cuperus",
@@ -1144,13 +1144,13 @@
       "location": null,
       "lab_website": "http://www.environmentalproteomics.org/",
       "members_page_url": "http://www.environmentalproteomics.org/people.html",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 5,
+      "member_breakdown": "1 PI plus 4 current lab group members (eye-verified current-only; collaborators and former members excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/brook-nunn/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Research Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Research Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-sudarshan-pinglay",
@@ -1166,13 +1166,13 @@
       "location": null,
       "lab_website": "https://www.pinglay-lab.com/",
       "members_page_url": "https://www.pinglay-lab.com/people",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 10,
+      "member_breakdown": "1 PI plus 9 current members listed before alumni (eye-verified current-only; rotation students excluded)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/sudarshan-pinglay/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Research Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Research Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-hannah-jordt",
@@ -1204,19 +1204,19 @@
       "pi_title": null,
       "pi_email": "caberg@uw.edu",
       "accepting_grad_students": null,
-      "admin_name": null,
+      "admin_name": "Sandra Zimmerman",
       "admin_email": null,
       "phone": null,
       "location": null,
       "lab_website": "https://depts.washington.edu/cberglab/wordpress/",
       "members_page_url": "http://depts.washington.edu/cberglab/wordpress/people/",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 7,
+      "member_breakdown": "1 PI, 1 research scientist/lab manager, 1 postdoc, 1 graduate student, 3 undergraduates (eye-verified current-only)",
       "join_page_url": null,
       "join_notes": null,
       "research_summary": null,
       "profile_url": "https://www.gs.washington.edu/about/directory/faculty/celeste-berg/",
-      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Senior Faculty)."
+      "notes": "Collected from https://www.gs.washington.edu/about/directory/faculty/ (section: Senior Faculty). Depth pass: member_count eye-verified from the lab people page, current members only."
     },
     {
       "id": "uw-seattle-genome-sciences-bonny-brewer",
