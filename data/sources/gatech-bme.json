@@ -1,0 +1,80 @@
+{
+  "source_id": "gatech-bme",
+  "institution": "Georgia Institute of Technology",
+  "unit": "Wallace H. Coulter Department of Biomedical Engineering (GT/Emory)",
+  "city": "Atlanta",
+  "checked_on": "2026-12-30",
+  "source_urls": [
+    "https://bme.gatech.edu/bme/faculty"
+  ],
+  "labs": [
+    {
+      "id": "gatech-bme-ackun-farmmer-lab",
+      "name": "Ackun-Farmmer Lab",
+      "kind": "research-lab",
+      "pi": "Marian Ackun-Farmmer",
+      "pi_email": "mackunfarmmer3@gatech.edu",
+      "lab_admin": null,
+      "lab_admin_email": null,
+      "url": "https://sites.gatech.edu/ackunfarmmerlab/",
+      "people_url": null,
+      "join_url": null,
+      "openings_url": null,
+      "members_count": null,
+      "members_note": null,
+      "research": "The goal of the lab is to develop selective drug delivery systems to modulate innate and adaptive immunity. Strategies to achieve these goals are derived from the rational design of polymer-based materials and self-assembled complexes. We expand upon these mat",
+      "notes": "Collected from https://bme.gatech.edu/bio/marian-ackun-farmmer."
+    },
+    {
+      "id": "gatech-bme-botchwey-laboratory",
+      "name": "Botchwey Laboratory",
+      "kind": "research-lab",
+      "pi": "Edward Botchwey",
+      "pi_email": "edward.botchwey@bme.gatech.edu",
+      "lab_admin": null,
+      "lab_admin_email": null,
+      "url": "http://botchweylab.gatech.edu/",
+      "people_url": null,
+      "join_url": null,
+      "openings_url": null,
+      "members_count": null,
+      "members_note": null,
+      "research": "Dr. Botchwey's research investigates how bioactive lipid signaling — particularly sphingolipid and pro-resolving mediator pathways — can be harnessed through engineered biomaterials to reprogram immune responses and promote tissue regeneration. His laboratory ",
+      "notes": "Collected from https://bme.gatech.edu/bio/edward-botchwey."
+    },
+    {
+      "id": "gatech-bme-chan-lab",
+      "name": "Chan Lab",
+      "kind": "research-lab",
+      "pi": "Leslie Chan",
+      "pi_email": "leslie.chan@gatech.edu",
+      "lab_admin": null,
+      "lab_admin_email": null,
+      "url": "https://leslie-chan.com/chan-lab/",
+      "people_url": null,
+      "join_url": null,
+      "openings_url": null,
+      "members_count": null,
+      "members_note": null,
+      "research": "My lab focuses on the development of bioresponsive nanomaterials that are delivered in vivo to harness biochemical cues in diseased tissue as triggers for disease readouts or site-specific therapeutic activity. We are especially interested in developing these ",
+      "notes": "Collected from https://bme.gatech.edu/bio/leslie-chan."
+    },
+    {
+      "id": "gatech-bme-danziger-lab",
+      "name": "Danziger Lab",
+      "kind": "research-lab",
+      "pi": "Zachary Danziger",
+      "pi_email": "zachary.danziger@emory.edu",
+      "lab_admin": null,
+      "lab_admin_email": null,
+      "url": "https://scholarblogs.emory.edu/danziger/",
+      "people_url": null,
+      "join_url": null,
+      "openings_url": null,
+      "members_count": null,
+      "members_note": null,
+      "research": "Prof. Danziger's research focuses on the neural mechanisms underlying motor control, sensorimotor integration, and brain-machine interfaces. His work combines experimental neurophysiology with computational models to investigate how neural circuits encode and ",
+      "notes": "Collected from https://bme.gatech.edu/bio/zachary-danziger."
+    }
+  ]
+}
