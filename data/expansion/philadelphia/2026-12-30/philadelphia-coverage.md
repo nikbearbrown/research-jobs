@@ -3,11 +3,11 @@
 - **Region:** `philadelphia` (Rank 5 — Philadelphia–Camden–Wilmington MSA; Princeton excluded)
 - **Owner:** Gronk
 - **Branch / PR:** `gronk/philadelphia-batch1` (claim PR #7 `gronk/claim-philadelphia`)
-- **Targets catalogued:** 36 targets across 14 institutions (13 partial, 0 blocked, 23 todo)
-- **Verified research labs:** 170 (plus 0 core facilities and 222 `faculty-no-lab` records)
+- **Targets catalogued:** 36 targets across 14 institutions (24 partial, 5 blocked, 7 todo)
+- **Verified research labs:** 277 (plus 0 core facilities and 491 `faculty-no-lab` records)
 - **Verified small labs (<=10 current members incl. PI):** 11
-- **Known size:** 21/170 (12.4%)
-- **PI emails:** 346 | **Admin contacts:** 0 | **Join pages:** 31 | **People pages:** 45 | **Dated openings:** 0
+- **Known size:** 21/277 (7.6%)
+- **PI emails:** 585 | **Admin contacts:** 0 | **Join pages:** 31 | **People pages:** 81 | **Dated openings:** 0
 
 ## Per-source breakdown
 
@@ -25,8 +25,18 @@
 | `upenn-neuroscience` | University of Pennsylvania | 12 | 0 | 4 | 0 | 0 | 16 | 0 | 0 | 0 |
 | `upenn-grasp` | University of Pennsylvania | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `drexel-biomed` | Drexel University | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| `temple-bioengineering` | Temple University | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **13 sources** | **170** | **0** | **222** | **11** | **21** | **346** | **0** | **31** | **45** |
+| `drexel-biology` | Drexel University | 0 | 0 | 22 | 0 | 0 | 22 | 0 | 0 | 0 |
+| `temple-cis` | Temple University | 0 | 0 | 74 | 0 | 0 | 74 | 0 | 0 | 0 |
+| `temple-bioengineering` | Temple University | 6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `jefferson-biochemistry` | Thomas Jefferson University | 10 | 0 | 19 | 0 | 0 | 28 | 0 | 0 | 0 |
+| `jefferson-neuroscience` | Thomas Jefferson University | 7 | 0 | 4 | 0 | 0 | 11 | 0 | 0 | 0 |
+| `udel-cis` | University of Delaware | 15 | 0 | 28 | 0 | 0 | 43 | 0 | 0 | 0 |
+| `udel-bme` | University of Delaware | 27 | 0 | 14 | 0 | 0 | 41 | 0 | 0 | 0 |
+| `udel-cbe` | University of Delaware | 0 | 0 | 20 | 0 | 0 | 20 | 0 | 0 | 0 |
+| `swarthmore-cs` | Swarthmore College | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `wistar-institute` | The Wistar Institute | 0 | 0 | 53 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `fox-chase-cancer` | Fox Chase Cancer Center | 42 | 0 | 35 | 0 | 0 | 0 | 0 | 0 | 36 |
+| **Total** | **23 sources** | **277** | **0** | **491** | **11** | **21** | **585** | **0** | **31** | **81** |
 
 ## Notes & next priority
 
