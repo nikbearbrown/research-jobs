@@ -30,6 +30,20 @@ DIVISIONS = {
         "listing_url": "https://www.bbe.caltech.edu/people/faculty",
         "careers_url": "https://www.bbe.caltech.edu/about/jobs",
     },
+    "pma": {
+        "id": "caltech-pma",
+        "unit": "Division of Physics, Mathematics and Astronomy",
+        "listing_url": "https://pma.caltech.edu/people/faculty",
+        "careers_url": "https://pma.caltech.edu/about/positions-available",
+        "dedup_against": ["caltech-cms", "caltech-bbe"],
+    },
+    "eas": {
+        "id": "caltech-eas",
+        "unit": "Division of Engineering and Applied Science",
+        "listing_url": "https://www.eas.caltech.edu/people/faculty",
+        "careers_url": "https://www.eas.caltech.edu/about/positions-available",
+        "dedup_against": ["caltech-cms", "caltech-bbe", "caltech-pma"],
+    },
 }
 
 NON_LAB_TITLE_RE = re.compile(r"\b(emeritus|emerita|lecturer|teaching professor|instructor|visiting|adjunct|in memoriam)\b", re.I)
@@ -162,6 +176,18 @@ def build_division(key: str):
     if soup is None:
         raise SystemExit(f"Missing cached listing for {key}: {listing_url}")
 
+    existing_pis = {}
+    existing_sites = {}
+    for prev_id in cfg.get("dedup_against", []):
+        prev_p = ROOT / "data" / "sources" / f"{prev_id}.json"
+        if prev_p.exists():
+            prev_d = json.loads(prev_p.read_text())
+            for pl in prev_d.get("labs", []):
+                if pl.get("pi_name"):
+                    existing_pis[re.sub(r"\s+", " ", pl["pi_name"].lower()).strip()] = (prev_id, pl["id"])
+                if pl.get("lab_website"):
+                    existing_sites[pl["lab_website"].rstrip("/").lower()] = (prev_id, pl["id"])
+
     labs = []
     non_lab = []
     seen_ids = set()
@@ -176,6 +202,11 @@ def build_division(key: str):
         name_el = card.find(["h2", "h3", "h4", "a"])
         pi_name = re.sub(r"\s+", " ", (links[0][0] if links else name_el.get_text(" ", strip=True))).strip()
         if not pi_name:
+            continue
+        pi_key = re.sub(r"\s+", " ", pi_name.lower()).strip()
+        if pi_key in existing_pis:
+            prev_src, prev_lid = existing_pis[pi_key]
+            non_lab.append({"name": pi_name, "title": "", "email": None, "why": f"cross-appointed; already recorded in {prev_src} ({prev_lid})"})
             continue
 
         # Extract title from card text minus name and link labels

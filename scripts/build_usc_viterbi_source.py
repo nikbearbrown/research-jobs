@@ -28,6 +28,11 @@ DEPTS = {
         "unit": "Thomas Lord Department of Computer Science",
         "listing_url": "https://www.cs.usc.edu/directory/faculty/",
     },
+    "ece": {
+        "id": "usc-ece",
+        "unit": "Ming Hsieh Department of Electrical and Computer Engineering",
+        "listing_url": "https://minghsiehece.usc.edu/directory/faculty/",
+    },
 }
 
 NON_LAB_TITLE_RE = re.compile(r"\b(emeritus|emerita|lecturer|adjunct|practice|teaching|part-time|instructional|visiting)\b", re.I)

@@ -112,7 +112,7 @@
       "research_summary": "Our laboratory is interested in immune recognition of viral pathogens. We are investigating the immune responses against HIV-1 and other viruses, most recently SARS-CoV-2, in order to develop improved therapeutics and/or vaccines.",
       "member_count": null,
       "member_breakdown": null,
-      "members_page_url": "https://www.bbe.caltech.edu/people/faculty",
+      "members_page_url": null,
       "join_page_url": "https://www.bbe.caltech.edu/resources/internal-faculty-only/meetings-recruiting-events-schedule_26-27",
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/pamela-j-bjorkman",
@@ -178,7 +178,7 @@
       "research_summary": "A hallmark of cancer cells, in addition to uncontrolled proliferation, is genomic instability, which appears in the form of chromosome loss or gain, gross chromosomal rearrangements, deletions, or amplifications.",
       "member_count": null,
       "member_breakdown": null,
-      "members_page_url": "https://www.bbe.caltech.edu/people/faculty",
+      "members_page_url": null,
       "join_page_url": "https://www.bbe.caltech.edu/resources/internal-faculty-only/meetings-recruiting-events-schedule_26-27",
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/judith-l-campbell",
@@ -305,16 +305,16 @@
       "lab_website": "http://www.gharib.caltech.edu/",
       "location": null,
       "phone": "626-395-4453",
-      "admin_name": null,
+      "admin_name": "Sarah Pontes",
       "admin_email": null,
       "research_summary": "Please email [email protected] for matters related to the Office of the Vice Provost.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 19,
+      "member_breakdown": "1 PI, 1 administrative assistant, 3 research staff, 6 research engineers, 4 postdocs, 2 graduate students, 2 undergraduates (visitors excluded)",
       "members_page_url": "http://www.gharib.caltech.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/morteza-gharib",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current team roster on Gharib Research Group page on 2026-12-30."
     },
     {
       "id": "caltech-bbe-david-glover",
@@ -352,13 +352,13 @@
       "admin_name": null,
       "admin_email": "nhuezo@caltech.edu",
       "research_summary": "We are curious about how biological systems are built. We want to understand the engineering principles and the molecular mechanisms of how things are built and how things function.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 6,
+      "member_breakdown": "1 PI, 1 postdoc, 4 graduate students",
       "members_page_url": "http://goentoro.caltech.edu/people.html",
       "join_page_url": "http://goentoro.caltech.edu/",
       "join_notes": "Opening for a lab technician. We are looking for a technician to work on regeneration research. The project will be an opportunity to gain experience in molecular and cell biology techniques, and participate in fundamental discoveries in regeneration biology. There will also be opportunities to do experiments with a variety of unusual, non-model organisms, such as jellyfish, beetles, and leeches. We are looking fo...",
       "profile_url": "https://www.bbe.caltech.edu/people/lea-a-goentoro",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current roster on Goentoro Lab people page on 2026-12-30 (alumni excluded; small lab)."
     },
     {
       "id": "caltech-bbe-viviana-gradinaru",
@@ -528,13 +528,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Our laboratory investigates the mechanisms by which the coordinated activity of neurons connected to each other in circuits gives rise to brain function.",
-      "member_count": null,
-      "member_breakdown": null,
-      "members_page_url": "http://theloislab.squarespace.com/people",
+      "member_count": 9,
+      "member_breakdown": "1 PI, 4 graduate students, 4 staff",
+      "members_page_url": "https://www.loislab.org/people",
       "join_page_url": "http://theloislab.squarespace.com/join",
       "join_notes": "Prospective students must be admitted into a Caltech graduate degree program, including (but not limited to) Biology , Bioengineering , Computation and Neural Systems , and Neurobiology . More information on Caltech's graduate options can be found here . Prospective students are encouraged to contact Carlos early in the process by sending a cover letter describing their scientific background and their scientific i...",
       "profile_url": "https://www.bbe.caltech.edu/people/carlos-lois",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current roster on Lois Lab people page on 2026-12-30 (former lab members excluded; small lab)."
     },
     {
       "id": "caltech-bbe-stephen-l-steve-mayo",
@@ -594,13 +594,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Our research program has two major focuses: 1) host-bacterial symbiosis; and 2) the 'design' of tissues that interact with light.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 10,
+      "member_breakdown": "2 co-PIs (Margaret McFall-Ngai & Ned Ruby), 2 lab managers, 1 lab assistant, 1 research technician, 3 postdocs, 1 graduate student",
       "members_page_url": "https://www.glowingsquid.org/people_current.php",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/margaret-j-mcfall-ngai",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified joint McFall-Ngai & Ruby Lab (Glowing Squid) current roster on 2026-12-30 (small lab; shared with co-PI Ned Ruby)."
     },
     {
       "id": "caltech-bbe-andrew-mcmahon",
@@ -776,7 +776,7 @@
       "join_page_url": "http://pachterlab.github.io/positions.html",
       "join_notes": "If you are interested in joining the Pachter lab, email ckim2 at caltech fullstop edu with a CV, research statement, and with the names of three references.",
       "profile_url": "https://www.bbe.caltech.edu/people/lior-s-pachter",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Cross-appointed with Caltech CMS; current roster (5 members, small lab) counted on caltech-cms-lior-pachter to avoid double-counting."
     },
     {
       "id": "caltech-bbe-joseph-parker",
@@ -811,16 +811,16 @@
       "lab_website": "http://www.rpgroup.caltech.edu/",
       "location": null,
       "phone": null,
-      "admin_name": null,
+      "admin_name": "Melanie Tiangco",
       "admin_email": "mtiangco@caltech.edu",
       "research_summary": null,
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 9,
+      "member_breakdown": "1 PI, 1 administrative assistant, 1 staff scientist, 1 postdoc, 5 graduate students",
       "members_page_url": "http://www.rpgroup.caltech.edu/people/index.html",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/rob-phillips",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current roster on RP Group people page on 2026-12-30 (former members excluded; small lab)."
     },
     {
       "id": "caltech-bbe-niles-a-pierce",
@@ -952,7 +952,7 @@
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/ned-edward-ruby",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Co-PI of joint McFall-Ngai & Ruby Lab (Glowing Squid; 10 current members counted on caltech-bbe-margaret-j-mcfall-ngai to avoid double-counting)."
     },
     {
       "id": "caltech-bbe-ueli-rutishauser",
@@ -1124,7 +1124,7 @@
       "research_summary": "PDF of 2007 article about using DNA deletions for targeting cancer cells (Varshavsky (2007) Targeting the absence: homozygous DNA deletions as immutable signposts for cancer therapy . PNAS 104, 14935-14940).",
       "member_count": null,
       "member_breakdown": null,
-      "members_page_url": "http://www.bbe.caltech.edu/people/faculty",
+      "members_page_url": null,
       "join_page_url": "http://www.bbe.caltech.edu/resources/internal-faculty-only/meetings-recruiting-events-schedule_26-27",
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/alexander-varshavsky",
@@ -1188,13 +1188,13 @@
       "admin_name": "Natalia Huezo",
       "admin_email": "nhuezo@caltech.edu",
       "research_summary": "The genome serves as the blueprint of every organism on earth.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 20,
+      "member_breakdown": "1 PI, 4 staff (incl. lab manager & admin), 4 postdocs, 10 graduate students, 1 undergraduate",
       "members_page_url": "https://wanglab.caltech.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/kaihang-wang",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current roster on Wang Lab people page on 2026-12-30."
     },
     {
       "id": "caltech-bbe-erik-winfree",

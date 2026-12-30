@@ -44,13 +44,13 @@
       "admin_name": "Catherine Awad",
       "admin_email": "cawad@caltech.edu",
       "research_summary": "Professor Ames' research interests center on robotics, nonlinear control, hybrid systems and cyber-physical systems, with special emphasis on foundational theory and experimental realization on robotic systems; his lab designs, builds and tests novel bipedal robots and prosthesis.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 21,
+      "member_breakdown": "1 PI, 8 postdocs, 12 PhD students",
       "members_page_url": "http://www.bipedalrobotics.com/people.html",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.cms.caltech.edu/people/adames",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current AMBER Lab roster on http://www.bipedalrobotics.com/people.html on 2026-12-30 (alumni excluded)."
     },
     {
       "id": "caltech-cms-animashree-anima-anandkumar",
@@ -90,7 +90,7 @@
       "research_summary": "Professor Barr's research involves (1) mathematical simulation methods for computer graphics (2) developing new types of mathematical and computational methods for the study of biophysical behaviors and structures, and (3) technological leveraging for medical health care and new .",
       "member_count": null,
       "member_breakdown": null,
-      "members_page_url": "http://www.gg.caltech.edu/research_areas.html",
+      "members_page_url": null,
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.cms.caltech.edu/people/barr",
@@ -305,16 +305,16 @@
       "lab_website": "http://netlab.caltech.edu",
       "location": null,
       "phone": null,
-      "admin_name": "Christine M. Ortega",
+      "admin_name": "Christine Ortega",
       "admin_email": "cortega@caltech.edu",
       "research_summary": "Power systems, cyber-physical systems, network architecture, energy-efficient networking.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 7,
+      "member_breakdown": "1 PI, 4 graduate students, 1 visiting student, 1 administrative assistant (faculty collaborators and alumni excluded)",
       "members_page_url": "http://netlab.caltech.edu/people/",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.cms.caltech.edu/people/slow",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current Netlab roster on http://netlab.caltech.edu/people/ on 2026-12-30 (small lab)."
     },
     {
       "id": "caltech-cms-matilde-marcolli",
@@ -437,16 +437,16 @@
       "lab_website": "http://pachterlab.github.io/",
       "location": null,
       "phone": null,
-      "admin_name": null,
+      "admin_name": "Charlene Kim",
       "admin_email": null,
       "research_summary": "Professor Patcher is a computational biologist working in genomics. His career began in comparative genomics, and initially was interested in genome alignment, annotation, and the determination of conserved regions using phylogenetic methods.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 5,
+      "member_breakdown": "1 PI, 1 lab manager, 3 graduate students (past visitors and graduated students excluded)",
       "members_page_url": "http://pachterlab.github.io/group.html",
       "join_page_url": "http://pachterlab.github.io/positions.html",
       "join_notes": "If you are interested in joining the Pachter lab, email ckim2 at caltech fullstop edu with a CV, research statement, and with the names of three references.",
       "profile_url": "https://www.cms.caltech.edu/people/lpachter",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current roster on http://pachterlab.github.io/group.html on 2026-12-30 (small lab; cross-appointed with Caltech BBE)."
     },
     {
       "id": "caltech-cms-niles-a-pierce",
@@ -499,7 +499,7 @@
       "pi_name": "Joel A. Tropp",
       "pi_title": "Steele Family Professor of Applied and Computational Mathematics; Executive Officer for Computing and Mathematical Sciences",
       "pi_email": "jtropp@caltech.edu",
-      "accepting_grad_students": null,
+      "accepting_grad_students": false,
       "lab_website": "https://tropp.caltech.edu/",
       "location": null,
       "phone": null,
@@ -512,7 +512,7 @@
       "join_page_url": "https://tropp.caltech.edu/",
       "join_notes": "Owing to the volume of email, I cannot reply to all inquiries. In particular, I will ignore any message that contains large amounts of boilerplate text or that appears to be written with LLM assistance. Research positions: Please see my group page .",
       "profile_url": "https://www.cms.caltech.edu/people/jtropp",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Group page (https://tropp.caltech.edu/group.html) explicitly states no funding available for grad/postdoc positions starting AY 2026 or AY 2027 and no undergraduate/SURF positions at present."
     },
     {
       "id": "caltech-cms-christopher-umans",
@@ -550,13 +550,13 @@
       "admin_name": "Jolene Brink",
       "admin_email": "jbrink@caltech.edu",
       "research_summary": "Adam Wierman's research strives to make the networked systems that govern our world sustainable and resilient.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 11,
+      "member_breakdown": "1 PI, 3 postdocs, 7 graduate students",
       "members_page_url": "https://adamwierman.com/group/",
       "join_page_url": "https://adamwierman.com/join/",
       "join_notes": "I do have any positions for high school students from outside of the PUSD school district. My research opportunities are limited to students from local public schools through the Summer Research Connection program at Caltech. Students should apply through those programs directly and those programs will work to match students with faculty according to their interest. I consider non-Caltech students primarily throug...",
       "profile_url": "https://www.cms.caltech.edu/people/adamw",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Verified current roster on https://adamwierman.com/group/ on 2026-12-30 (alumni excluded)."
     },
     {
       "id": "caltech-cms-erik-winfree",
