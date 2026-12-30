@@ -43,7 +43,20 @@ def size_of(lab):
     return "small" if n <= SMALL else "medium" if n <= MEDIUM else "large"
 
 
+def check_targets():
+    """Fail the build when data/targets.csv has blank-id rows, wrong column counts or duplicate ids."""
+    import subprocess, sys
+    script = pathlib.Path(__file__).resolve().parent / "check_targets.py"
+    targets = ROOT / "data" / "targets.csv"
+    if script.exists() and targets.exists():
+        res = subprocess.run([sys.executable, str(script), str(targets)], capture_output=True, text=True)
+        print(res.stdout.strip())
+        if res.returncode != 0:
+            raise SystemExit("targets.csv failed validation:" + chr(10) + res.stdout + res.stderr)
+
+
 def main():
+    check_targets()
     labs = []
     for f in sorted((ROOT / "data" / "sources").glob("*.json")):
         src = json.loads(f.read_text())
