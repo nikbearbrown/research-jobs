@@ -782,7 +782,7 @@ uchicago-pme,Pritzker School of Molecular Engineering,,,,,https://pme.uchicago.e
 uchicago-chemistry,Department of Chemistry,,,,,https://chemistry.uchicago.edu/people/faculty,,,1,yes,,Chicago region (Rank 7),todo
 uchicago-physics,Department of Physics,,,,,https://physics.uchicago.edu/people/,,,1,yes,,Chicago region (Rank 7),partial
 uchicago-statistics,Department of Statistics,,,,,https://stat.uchicago.edu/people/,,,1,yes,,Chicago region (Rank 7),partial
-uchicago-biochemistry,Department of Biochemistry and Molecular Biology,,,,,https://bmb.uchicago.edu/people/faculty,,,1,yes,,Chicago region (Rank 7),todo
+uchicago-biochemistry,Department of Biochemistry and Molecular Biology,,,,,https://bmb.uchicago.edu/people/faculty,,,1,yes,,Chicago region (Rank 7) — https://bmb.uchicago.edu/ returns ERR_CONNECTION_CLOSED; recorded and not bypassed.,blocked
 uchicago-human-genetics,Department of Human Genetics,,,,,https://genes.uchicago.edu/people/faculty,,,1,yes,,Chicago region (Rank 7),todo
 uchicago-neurobiology,Department of Neurobiology,,,,,https://neurobiology.uchicago.edu/people/faculty,,,1,yes,,Chicago region (Rank 7),todo
 uchicago-mgcb,Department of Molecular Genetics and Cell Biology,,,,,https://mgcb.uchicago.edu/people/faculty,,,1,yes,,Chicago region (Rank 7),todo
@@ -793,11 +793,11 @@ northwestern-ece,Department of Electrical and Computer Engineering (McCormick),,
 northwestern-me,Department of Mechanical Engineering (McCormick),,,,,https://www.mccormick.northwestern.edu/mechanical/people/faculty/,,,1,yes,,Chicago region (Rank 7),partial
 northwestern-mse,Department of Materials Science and Engineering (McCormick),,,,,https://www.mccormick.northwestern.edu/materials-science/people/faculty/,,,1,yes,,Chicago region (Rank 7),partial
 northwestern-chbe,Department of Chemical and Biological Engineering (McCormick),,,,,https://www.mccormick.northwestern.edu/chemical-biological/people/faculty/,,,1,yes,,Chicago region (Rank 7),partial
-northwestern-chemistry,Department of Chemistry,,,,,https://chemistry.northwestern.edu/people/core-faculty/index.html,,,1,yes,,Chicago region (Rank 7),todo
+northwestern-chemistry,Department of Chemistry,,,,,https://chemistry.northwestern.edu/people/core-faculty/index.html,,,1,yes,,"Chicago region (Rank 7) — faculty directory URLs (/people/core-faculty/index.html, /people/faculty/index.html) return Page Not Found.",blocked
 northwestern-physics,Department of Physics and Astronomy,,,,,https://physics.northwestern.edu/people/faculty/core-faculty/index.html,,,1,yes,,Chicago region (Rank 7),partial
 northwestern-molecular-biosciences,Department of Molecular Biosciences,,,,,https://molbiosci.northwestern.edu/people/core-faculty/index.html,,,1,yes,,Chicago region (Rank 7),partial
 northwestern-neurobiology,Department of Neurobiology,,,,,https://neurobiology.northwestern.edu/people/core-faculty/index.html,,,1,yes,,Chicago region (Rank 7),partial
-northwestern-feinberg-biochem,Department of Biochemistry and Molecular Genetics (Feinberg),,,,,https://www.feinberg.northwestern.edu/sites/bmg/faculty/index.html,,,1,yes,,Chicago region (Rank 7),todo
+northwestern-feinberg-biochem,Department of Biochemistry and Molecular Genetics (Feinberg),,,,,https://www.feinberg.northwestern.edu/sites/bmg/faculty/index.html,,,1,yes,,Chicago region (Rank 7) — /sites/bmg/faculty/index.html returns Page Not Found.,blocked
 northwestern-feinberg-micro-imm,Department of Microbiology-Immunology (Feinberg),,,,,https://www.feinberg.northwestern.edu/sites/microbiology-immunology/faculty/a-z.html,,,1,yes,,Chicago region (Rank 7),partial
 uic-cs,Department of Computer Science,,,,,https://cs.uic.edu/faculty-staff/faculty/,,,1,yes,,Chicago region (Rank 7),partial
 uic-bme,Richard and Loan Hill Department of Biomedical Engineering,,,,,https://bme.uic.edu/faculty-and-staff/faculty/,,,1,yes,,Chicago region (Rank 7),partial
@@ -811,6 +811,6 @@ rush-research,Rush University Research Faculty,,,,,https://www.rushu.rush.edu/re
 loyola-biology,Department of Biology,,,,,https://www.luc.edu/biology/people/,,,2,yes,,Chicago region (Rank 7),todo
 depaul-cdm,Jarvis College of Computing and Digital Media,,,,,https://www.cdm.depaul.edu/Faculty-and-Staff/Pages/Faculty.aspx,,,2,yes,,Chicago region (Rank 7),todo
 ttic,TTIC Research Faculty,,,,,https://www.ttic.edu/faculty/,,,1,yes,,Chicago region (Rank 7),partial
-argonne-national-lab,Research Divisions & Groups,,,,,https://www.anl.gov/research,,,1,yes,,Chicago region (Rank 7),todo
-fermilab,Research Divisions & Experiments,,,,,https://www.fnal.gov/pub/science/index.html,,,1,yes,,Chicago region (Rank 7),todo
+argonne-national-lab,Research Divisions & Groups,,,,,https://www.anl.gov/research,,,1,yes,,Chicago region (Rank 7) — national lab site lists broad divisions/research areas without a PI-led lab directory; no labs inferred.,partial
+fermilab,Research Divisions & Experiments,,,,,https://www.fnal.gov/pub/science/index.html,,,1,yes,,Chicago region (Rank 7) — national lab site lists experiments/divisions without a PI-led lab directory; no labs inferred.,partial
 shirley-ryan-abilitylab,Research Labs,,,,,https://www.sralab.org/research,,,1,yes,,Chicago region (Rank 7),partial
