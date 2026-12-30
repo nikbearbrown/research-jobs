@@ -1,0 +1,34 @@
+{
+  "source_id": "bcm-mcb",
+  "institution": "Baylor College of Medicine",
+  "unit": "Department of Molecular and Cellular Biology",
+  "city": "Houston",
+  "checked_on": "2026-12-30",
+  "source_urls": [
+    "https://www.bcm.edu/research/faculty-labs"
+  ],
+  "labs": [
+    {
+      "id": "bcm-mcb-rachel-arey-lab",
+      "kind": "research-lab",
+      "lab_name": "Rachel Arey Lab",
+      "pi_name": "Rachel Arey",
+      "pi_title": null,
+      "pi_email": null,
+      "accepting_grad_students": null,
+      "admin_name": null,
+      "admin_email": null,
+      "phone": null,
+      "location": null,
+      "lab_website": "https://www.bcm.edu/research/faculty-labs/rachel-arey-lab",
+      "members_page_url": "https://www.bcm.edu/research/faculty-labs/rachel-arey-lab/lab-members",
+      "member_count": null,
+      "member_breakdown": null,
+      "join_page_url": "https://www.bcm.edu/careers",
+      "join_notes": null,
+      "research_summary": "Research in the Arey lab focuses on the molecular underpinnings of complex behavior, primarily learning and memory, and the mechanisms underlying age-related cognitive decline. We use the short-lived model organism C. elegans, which shares many aging traits, i",
+      "profile_url": "https://www.bcm.edu/research/faculty-labs/rachel-arey-lab",
+      "notes": "Collected from https://www.bcm.edu/research/faculty-labs/rachel-arey-lab."
+    }
+  ]
+}
