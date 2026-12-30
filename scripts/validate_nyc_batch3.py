@@ -34,6 +34,16 @@ NYC_SOURCES = [
     "hunter-physics",
     "hunter-computer-science",
     "csi-psychology",
+    "fordham-psychology",
+    "fordham-cis",
+    "brooklyn-college-biology",
+    "brooklyn-college-psychology",
+    "brooklyn-college-health-nutrition",
+    "brooklyn-college-physics",
+    "lehman-speech",
+    "queens-college-psychology",
+    "st-johns-pharmacy",
+    "st-johns-health-data-science",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -77,6 +87,16 @@ NYC_PREFIXES = (
     "hunter-physics-",
     "hunter-computer-science-",
     "csi-psychology-",
+    "fordham-psychology-",
+    "fordham-cis-",
+    "brooklyn-college-biology-",
+    "brooklyn-college-psychology-",
+    "brooklyn-college-health-nutrition-",
+    "brooklyn-college-physics-",
+    "lehman-speech-",
+    "queens-college-psychology-",
+    "st-johns-pharmacy-",
+    "st-johns-health-data-science-",
 )
 
 
@@ -116,7 +136,7 @@ def main() -> int:
         src = json.loads(path.read_text())
         if src.get("city") != "New York, NY":
             fail(errors, f"{stem}: city {src.get('city')!r}")
-        if src.get("checked_on") != "2026-12-29":
+        if src.get("checked_on") not in {"2026-12-29", "2026-12-30"}:
             fail(errors, f"{stem}: checked_on {src.get('checked_on')!r}")
         for lab in src["labs"]:
             nyc_labs.append(lab)

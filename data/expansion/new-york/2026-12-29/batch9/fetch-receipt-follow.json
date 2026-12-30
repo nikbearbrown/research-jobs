@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:04:22.398774+00:00",
+  "note": "Follow-up official pages for PI names. Concise excerpts only.",
+  "urls": [
+    {
+      "url": "https://www.stjohns.edu/academics/schools/college-pharmacy-and-health-sciences/research/reznik-lab",
+      "status": 200,
+      "method": "http",
+      "sha256": "f6dae1df35331c95cdb5b127c6280a8930f472ad922f98683bb2bffbb472c33f",
+      "excerpt": "Reznik Lab | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    },
+    {
+      "url": "https://www.stjohns.edu/academics/faculty/syed-ahmad-chan-bukhari",
+      "status": 200,
+      "method": "http",
+      "sha256": "6a2dfe24b5b42c84a5d5b3a4bd29f1f0973e967fa41acfe1ac2734343c011692",
+      "excerpt": "Syed Ahmad Chan Bukhari | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/growing-minds/",
+      "status": 200,
+      "method": "http",
+      "sha256": "3633d4be138fb16ec6ad8f7dc23749e97da091085c548302ed207635bb998b08",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.stjohns.edu/academics/schools/college-pharmacy-and-health-sciences/research/research-interests",
+      "status": 200,
+      "method": "http",
+      "sha256": "5ea12f689ecf851e69169166757b282195006fddbe00dc2c6b816282f83768fe",
+      "excerpt": "Research Interests | St. John's University | Skip to main site navigation | Skip to main content | Open the main menu | News & Media | Events | Alumni & Friends | Athletics | Offices & Departments | Information For | Accepted Students | Current Students"
+    }
+  ]
+}

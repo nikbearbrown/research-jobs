@@ -1,0 +1,35 @@
+{
+ "id": "fordham-cis",
+ "institution": "Fordham University",
+ "unit": "Department of Computer and Information Science",
+ "city": "New York, NY",
+ "checked_on": "2026-12-30",
+ "listing_urls": [
+  "https://www.fordham.edu/academics/departments/computer-and-information-science/research/research-labs/"
+ ],
+ "labs": [
+  {
+   "id": "fordham-cis-frank-hsu",
+   "kind": "research-lab",
+   "lab_name": "Laboratory for Informatics and Data Mining",
+   "pi_name": "Frank Hsu",
+   "pi_title": "Clavius Distinguished Professor of Science",
+   "pi_email": null,
+   "accepting_grad_students": null,
+   "lab_website": null,
+   "location": null,
+   "phone": null,
+   "admin_name": null,
+   "admin_email": null,
+   "research_summary": "Studies computational intelligence, data mining, and informatics at Fordham.",
+   "member_count": null,
+   "member_breakdown": null,
+   "members_page_url": null,
+   "join_page_url": null,
+   "join_notes": "CIS research-labs page checked 2026-12-30 says the lab is looking for Fordham students to join. This is a recruiting statement, not a verified dated vacancy.",
+   "profile_url": "https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/frank-hsu/",
+   "notes": "Official listing https://www.fordham.edu/academics/departments/computer-and-information-science/research/research-labs/ checked 2026-12-30. Recorded PI Frank Hsu from the official listing or the linked official page. Evidence read: The lab, led by Dr. Frank Hsu. No separate lab website was recorded. Roster was not counted, so member_count stays null. No PI email was recorded. CIS research-labs page checked 2026-12-30 says the lab is looking for Fordham students to join. This is a recruiting statement, not a verified dated vacancy."
+  }
+ ],
+ "non_lab_people": []
+}

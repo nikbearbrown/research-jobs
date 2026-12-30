@@ -34,6 +34,16 @@ NYC_SOURCES = [
     "hunter-physics",
     "hunter-computer-science",
     "csi-psychology",
+    "fordham-psychology",
+    "fordham-cis",
+    "brooklyn-college-biology",
+    "brooklyn-college-psychology",
+    "brooklyn-college-health-nutrition",
+    "brooklyn-college-physics",
+    "lehman-speech",
+    "queens-college-psychology",
+    "st-johns-pharmacy",
+    "st-johns-health-data-science",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -143,7 +153,7 @@ def main() -> int:
         src = load_source(stem)
         if src.get("id") != stem:
             fail(errors, f"{stem}: source id mismatch {src.get('id')!r}")
-        if src.get("checked_on") != "2026-12-29":
+        if src.get("checked_on") not in {"2026-12-29", "2026-12-30"}:
             fail(errors, f"{stem}: checked_on is {src.get('checked_on')!r}")
         if src.get("city") != "New York, NY":
             fail(errors, f"{stem}: city is {src.get('city')!r}")
@@ -238,6 +248,16 @@ def main() -> int:
             "hunter-physics-",
             "hunter-computer-science-",
             "csi-psychology-",
+            "fordham-psychology-",
+            "fordham-cis-",
+            "brooklyn-college-biology-",
+            "brooklyn-college-psychology-",
+            "brooklyn-college-health-nutrition-",
+            "brooklyn-college-physics-",
+            "lehman-speech-",
+            "queens-college-psychology-",
+            "st-johns-pharmacy-",
+            "st-johns-health-data-science-",
         )
         prior = [l for l in labs if not l["id"].startswith(nyc_prefixes)]
         if len(prior) != BASELINE_LABS:
@@ -253,7 +273,7 @@ def main() -> int:
     for row in nyc_targets:
         if row["status"] != "partial":
             fail(errors, f"target {row['id']} status {row['status']!r}, expected partial")
-        if row["id"] not in NYC_SOURCES and row["id"] != "cuny-asrc":
+        if row["id"] not in NYC_SOURCES and row["id"] not in {"cuny-asrc", "ccny-research-labs"}:
             fail(errors, f"unexpected NYC target id {row['id']}")
         if not is_http_url(row["start_url"]):
             fail(errors, f"target {row['id']} bad start_url")

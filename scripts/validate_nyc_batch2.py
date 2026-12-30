@@ -34,6 +34,16 @@ NYC_SOURCES = [
     "hunter-physics",
     "hunter-computer-science",
     "csi-psychology",
+    "fordham-psychology",
+    "fordham-cis",
+    "brooklyn-college-biology",
+    "brooklyn-college-psychology",
+    "brooklyn-college-health-nutrition",
+    "brooklyn-college-physics",
+    "lehman-speech",
+    "queens-college-psychology",
+    "st-johns-pharmacy",
+    "st-johns-health-data-science",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -125,7 +135,7 @@ def main() -> int:
         src = json.loads(path.read_text())
         if src.get("city") != "New York, NY":
             fail(errors, f"{stem}: city {src.get('city')!r}")
-        if src.get("checked_on") != "2026-12-29":
+        if src.get("checked_on") not in {"2026-12-29", "2026-12-30"}:
             fail(errors, f"{stem}: checked_on {src.get('checked_on')!r}")
         for lab in src["labs"]:
             nyc_labs.append(lab)
@@ -206,6 +216,16 @@ def main() -> int:
         or l["id"].startswith("hunter-physics-")
         or l["id"].startswith("hunter-computer-science-")
         or l["id"].startswith("csi-psychology-")
+        or l["id"].startswith("fordham-psychology-")
+        or l["id"].startswith("fordham-cis-")
+        or l["id"].startswith("brooklyn-college-biology-")
+        or l["id"].startswith("brooklyn-college-psychology-")
+        or l["id"].startswith("brooklyn-college-health-nutrition-")
+        or l["id"].startswith("brooklyn-college-physics-")
+        or l["id"].startswith("lehman-speech-")
+        or l["id"].startswith("queens-college-psychology-")
+        or l["id"].startswith("st-johns-pharmacy-")
+        or l["id"].startswith("st-johns-health-data-science-")
     )]
     if len(prior) != BASELINE_LABS:
         fail(errors, f"prior generated labs {len(prior)}, expected {BASELINE_LABS}")

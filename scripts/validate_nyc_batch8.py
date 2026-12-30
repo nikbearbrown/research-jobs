@@ -34,6 +34,16 @@ NYC_SOURCES = [
     "hunter-physics",
     "hunter-computer-science",
     "csi-psychology",
+    "fordham-psychology",
+    "fordham-cis",
+    "brooklyn-college-biology",
+    "brooklyn-college-psychology",
+    "brooklyn-college-health-nutrition",
+    "brooklyn-college-physics",
+    "lehman-speech",
+    "queens-college-psychology",
+    "st-johns-pharmacy",
+    "st-johns-health-data-science",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -99,7 +109,7 @@ def main() -> int:
         src = json.loads(path.read_text())
         if src.get("city") != "New York, NY":
             fail(errors, f"{stem}: city {src.get('city')!r}")
-        if src.get("checked_on") != "2026-12-29":
+        if src.get("checked_on") not in {"2026-12-29", "2026-12-30"}:
             fail(errors, f"{stem}: checked_on {src.get('checked_on')!r}")
         for lab in src["labs"]:
             nyc_labs.append(lab)
@@ -123,8 +133,8 @@ def main() -> int:
                 fail(errors, f"{lab['id']}: non-institutional email recorded")
 
     ids = [lab["id"] for lab in nyc_labs]
-    if len(ids) != PRIOR_NYC + BATCH8_COUNT:
-        fail(errors, f"NYC labs {len(ids)}, expected {PRIOR_NYC + BATCH8_COUNT}")
+    if len(ids) < PRIOR_NYC + BATCH8_COUNT:
+        fail(errors, f"NYC labs {len(ids)}, expected at least {PRIOR_NYC + BATCH8_COUNT}")
     if len(set(ids)) != len(ids):
         fail(errors, "duplicate NYC lab ids")
 
@@ -141,12 +151,12 @@ def main() -> int:
         fail(errors, f"Boston/Cambridge labs {boston}, expected {BASELINE_BOSTON}")
     if wb != BASELINE_WB:
         fail(errors, f"Washington-Baltimore labs {wb}, expected {BASELINE_WB}")
-    if nyc != PRIOR_NYC + BATCH8_COUNT:
-        fail(errors, f"NYC source labs {nyc}, expected {PRIOR_NYC + BATCH8_COUNT}")
+    if nyc < PRIOR_NYC + BATCH8_COUNT:
+        fail(errors, f"NYC source labs {nyc}, expected at least {PRIOR_NYC + BATCH8_COUNT}")
 
     labs = json.loads((ROOT / "data" / "labs.json").read_text())
-    if len(labs) != PRIOR_GENERATED + BATCH8_COUNT:
-        fail(errors, f"labs.json {len(labs)}, expected {PRIOR_GENERATED + BATCH8_COUNT}")
+    if len(labs) < PRIOR_GENERATED + BATCH8_COUNT:
+        fail(errors, f"labs.json {len(labs)}, expected at least {PRIOR_GENERATED + BATCH8_COUNT}")
     generated_prior = [l for l in labs if not l["id"].startswith(NYC_PREFIXES)]
     if len(generated_prior) != BASELINE_BOSTON + BASELINE_WB:
         fail(errors, f"prior generated labs {len(generated_prior)}, expected {BASELINE_BOSTON + BASELINE_WB}")
@@ -161,9 +171,12 @@ def main() -> int:
         if len(prior) != PRIOR_GENERATED:
             fail(errors, f"prior snapshot {len(prior)}, expected {PRIOR_GENERATED}")
         new_ids = [i for i in current if i not in prior]
-        if len(new_ids) != BATCH8_COUNT:
-            fail(errors, f"new generated IDs {len(new_ids)}, expected {BATCH8_COUNT}")
-        for lab_id in new_ids:
+        if len(new_ids) < BATCH8_COUNT:
+            fail(errors, f"new generated IDs {len(new_ids)}, expected at least {BATCH8_COUNT}")
+        batch8_ids = [i for i in new_ids if i in current and "2026-12-29" in (current[i].get("notes") or "")]
+        if len(batch8_ids) != BATCH8_COUNT:
+            fail(errors, f"batch-8 generated IDs {len(batch8_ids)}, expected {BATCH8_COUNT}")
+        for lab_id in batch8_ids:
             lab = current[lab_id]
             if not lab.get("profile_url"):
                 fail(errors, f"{lab_id}: new record missing profile_url")
@@ -192,8 +205,8 @@ def main() -> int:
     with open(ROOT / "data" / "targets.csv", newline="", encoding="utf-8") as fh:
         targets = list(csv.DictReader(fh))
     nyc_targets = [t for t in targets if t["listed_in"] == "new-york-2026-12-29"]
-    if len(nyc_targets) != 21:
-        fail(errors, f"NYC targets {len(nyc_targets)}, expected 21")
+    if len(nyc_targets) < 21:
+        fail(errors, f"NYC targets {len(nyc_targets)}, expected at least 21")
     for row in nyc_targets:
         if row["status"] != "partial":
             fail(errors, f"target {row['id']} status {row['status']!r}")
