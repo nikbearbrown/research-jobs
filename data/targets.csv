@@ -777,19 +777,19 @@ national-academies,National Academies of Sciences Engineering and Medicine,think
 cato-institute,Cato Institute,think-tank,Cato Institute,Washington,https://www.cato.org/,,,search,2,"Research leads, staff page, careers/RA/internship page",washington-baltimore-2026-12-29,Unverified URL,todo
 center-american-progress,Center for American Progress,think-tank,Center for American Progress,Washington,https://www.americanprogress.org/,,,search,2,"Research leads, staff page, careers/RA/internship page",washington-baltimore-2026-12-29,Unverified URL,todo
 new-america,New America,think-tank,New America,Washington,https://www.newamerica.org/,,,search,2,"Research leads, staff page, careers/RA/internship page",washington-baltimore-2026-12-29,Unverified URL,todo
-,,,,,,,,,,,,,done
-,,,,,,,,,,,,,done
-,,,,,,,,,,,,,done
-,,,,,,,,,,,,,done
-,,,,,,,,,,,,,done
-,,,,,,,,,,,,,done
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
-,,,,,,,,,,,,,queued
+bti-faculty,Research Faculty,science-institute,Boyce Thompson Institute,Ithaca,https://btiscience.org/our-research/faculty/,https://btiscience.org/our-research/faculty/,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/bti-faculty.json. Checked 2026-12-30.,partial
+cornell-aep,School of Applied and Engineering Physics,school,Cornell University,Ithaca,https://www.aep.cornell.edu/faculty-directory,https://www.aep.cornell.edu/faculty-directory,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-aep.json. Checked 2026-12-30.,partial
+cornell-bme,Meinig School of Biomedical Engineering,university-department,Cornell University,Ithaca,https://www.bme.cornell.edu/faculty-directory,https://www.bme.cornell.edu/faculty-directory,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-bme.json. Checked 2026-12-30.,partial
+cornell-cbe,R.F. Smith School of Chemical and Biomolecular Engineering,university-department,Cornell University,Ithaca,https://www.cheme.cornell.edu/faculty-directory,https://www.cheme.cornell.edu/faculty-directory,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-cbe.json. Checked 2026-12-30.,partial
+cornell-cee,School of Civil and Environmental Engineering,school,Cornell University,Ithaca,https://www.cee.cornell.edu/faculty-directory,https://www.cee.cornell.edu/faculty-directory,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-cee.json. Checked 2026-12-30.,partial
+cornell-chemistry,Department of Chemistry and Chemical Biology,university-department,Cornell University,Ithaca,https://chemistry.cornell.edu/faculty,https://chemistry.cornell.edu/faculty,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-chemistry.json. Checked 2026-12-30.,partial
+cornell-ece,School of Electrical and Computer Engineering,school,Cornell University,Ithaca,https://www.ece.cornell.edu/faculty-directory,https://www.ece.cornell.edu/faculty-directory,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-ece.json. Checked 2026-12-30.,partial
+cornell-mae,Sibley School of Mechanical and Aerospace Engineering,university-department,Cornell University,Ithaca,https://www.mae.cornell.edu/faculty-directory,https://www.mae.cornell.edu/faculty-directory,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-mae.json. Checked 2026-12-30.,partial
+cornell-mbg,Department of Molecular Biology and Genetics,university-department,Cornell University,Ithaca,https://mbg.cornell.edu/people/faculty,https://mbg.cornell.edu/people/faculty,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-mbg.json. Checked 2026-12-30.,partial
+cornell-mse,Department of Materials Science and Engineering,university-department,Cornell University,Ithaca,https://www.mse.cornell.edu/faculty-directory,https://www.mse.cornell.edu/faculty-directory,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-mse.json. Checked 2026-12-30.,partial
+cornell-nbb,Department of Neurobiology and Behavior,university-department,Cornell University,Ithaca,https://nbb.cornell.edu/faculty,https://nbb.cornell.edu/faculty,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-nbb.json. Checked 2026-12-30.,partial
+cornell-physics,Department of Physics,university-department,Cornell University,Ithaca,https://physics.cornell.edu/faculty,https://physics.cornell.edu/faculty,,checked,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/sources/cornell-physics.json. Checked 2026-12-30.,partial
+cornell-vet-basic-sciences,Cornell Veterinary Medicine basic sciences,university-department,Cornell University,Ithaca,https://vet.cornell.edu/research/faculty,https://vet.cornell.edu/research/faculty,,,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/expansion/ithaca/2026-12-30/ithaca-coverage.md. Returned HTTP 404.,partial
+cornell-cs,Computer Science,university-department,Cornell University,Ithaca,https://cs.cornell.edu/directory/index,https://cs.cornell.edu/directory/index,,,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/expansion/ithaca/2026-12-30/ithaca-coverage.md. No static faculty rows were parsed.,partial
+cornell-microbiology,Microbiology,university-department,Cornell University,Ithaca,https://micro.cornell.edu/people/faculty-directory,https://micro.cornell.edu/people/faculty-directory,,,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/expansion/ithaca/2026-12-30/ithaca-coverage.md. Directory had no static email links; follow-up needed.,partial
+ithaca-college-stem,Ithaca College STEM,university-department,Ithaca College,Ithaca,,,,,1,PI-led labs,ithaca-2026-12-30,Reconstructed from data/expansion/ithaca/2026-12-30/ithaca-coverage.md. Ithaca College faculty and staff directory showed no named PI research labs; exact URL was not recorded.,partial
