@@ -1,0 +1,103 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T03:43:38.521232+00:00",
+  "note": "Concise excerpts, URLs, retrieval dates and SHA-256 of cached HTML. Full pages are not dumped. Known blocked CCNY, Barnard, Columbia biology, Columbia engineering, NYU chemistry and physics, and Weill Brain and Mind hosts were not re-probed.",
+  "urls": [
+    {
+      "url": "https://www.cancer.columbia.edu/research/laboratories",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5da208668b45ea7120a9d0eaa46fda13746b5ac1ece04a9f4e7c60e0048a311a",
+      "excerpt": "Laboratories | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Skip to content | Columbia University Irving Medical Center | Herbert Irving Comprehensive Cancer Center (HICCC) - New York | Refer a Patient | Giving | Locations | Contact | Make an Appointment | Search | About Us | About Us"
+    },
+    {
+      "url": "https://weissman.baruch.cuny.edu/weissman-academic-departments/the-department-of-psychology/psychology-research-labs/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f4aea951c831a598bdd7b396ace41f41d5d3302a4a4e2bee73cef562457c92cf",
+      "excerpt": "Psychology Research Labs - Weissman School of Arts and Sciences | Skip to content | Apply Now | Undergraduate Programs | Graduate Programs | Weissman Strategic Plan | Baruch college | | City University of New York | Weissman School of Arts and Sciences | Menu | Home | Chair’s Welcome"
+    },
+    {
+      "url": "https://biochem.weill.cornell.edu/directory/primary-faculty",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5a332393dcb60e10c200706ab2a9ad0d024c57711d4ddf9a96292d0e05a2aa02",
+      "excerpt": "Primary Faculty | Department of Biochemistry & Biophysics | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://pharmacology.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d36c71c1dd4e23c9b6563504e025246333334b2dbc4ba471dd23e1fa602942b8",
+      "excerpt": "Research | Pharmacology | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/biological-sciences/faculty-and-staff/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ecf84209468b80ffc9f031fdf5c2acca88606d874e6a4fa05913b723a2a66557",
+      "excerpt": "Biological Sciences Faculty and Staff | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.lehman.edu/academics/natural-social-sciences/psychology/reneu-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6e4c7351fde7cfd2d6d491296cee458981d0b5ea8f66b33b3bd8d61dd02921d8",
+      "excerpt": "ReNeu Lab | Lehman College | Search Lehman | Open Main Menu | Open Secondary Menu | About | With six schools offering dozens of majors and minors, students have infinite possibilities to determine their future. | About Lehman | A-Z (Quick Links) | About | Accreditation & Membership | Lehman Facts | Maps & Directions"
+    },
+    {
+      "url": "https://tech.cornell.edu/people/faculty/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a8ccd6a24b284c34cce713e8cb81ff5eac19f9377dad436b11b417158449d011",
+      "excerpt": "Cornell Tech - Faculty | Skip to Main Content | Academics | Master's Programs | Overview | Jacobs Technion-Cornell Dual MS Degrees – Connective Media Concentration | Jacobs Technion-Cornell Dual MS Degrees – Health Tech Concentration | Jacobs Technion-Cornell Dual MS Degrees – Urban Tech Concentration | Johnson Cornell Tech MBA | Johnson Cornell Tech MBA Future Tech Leaders Program | Master of Eng"
+    },
+    {
+      "url": "https://tech.cornell.edu/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "edd153605a047617f8c0a857ab3c42be48d0a418ed12745586a46d52dca0a9f2",
+      "excerpt": "Cornell Tech - Research | Skip to Main Content | Academics | Master's Programs | Overview | Jacobs Technion-Cornell Dual MS Degrees – Connective Media Concentration | Jacobs Technion-Cornell Dual MS Degrees – Health Tech Concentration | Jacobs Technion-Cornell Dual MS Degrees – Urban Tech Concentration | Johnson Cornell Tech MBA | Johnson Cornell Tech MBA Future Tech Leaders Program | Master of En"
+    },
+    {
+      "url": "https://tech.cornell.edu/research/labs-initiatives/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "27bc46c627754f05757a4be4183a58a572be67d8a6913ff189e10750786fa09c",
+      "excerpt": "Page not found - Cornell Tech | Your privacy choices | We and our partners use cookies to analyze traffic and personalize ads. Opt out anytime via the link below or view our | Cookie Policy. | Do Not Share My Personal Information | Opt-out Preferences | We use third-party cookies that help us analyze how you use this website, store your preferences, and provide the content and advertisements that "
+    },
+    {
+      "url": "https://microbiology.weill.cornell.edu/our-faculty",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://microbiology.weill.cornell.edu/our-faculty\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://microbiology.weill.cornell.edu/our-faculty\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://www.csi.cuny.edu/academics-and-research/research-centers",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "86dd24c614a2d977b3b5bb36944a9c4578b239401276dc888c28f1ccbcede0b0",
+      "excerpt": "Research Centers | Academics and Research | College of Staten Island Website | Skip to main content | Search | Admissions & Aid | Admissions & Aid | See all | Find Your Fit | Explore CSI | Visit CSI | Paying for College | Financial Aid | Request Information"
+    },
+    {
+      "url": "https://geneticmedicine.weill.cornell.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e8566eb71f5f44ad3a9c658c14f83b472fbbd3cf3cdb24267b017f7a099c5f90",
+      "excerpt": "Research | Genetic Medicine | Skip to main content | Enter the terms you wish to search for. | This Site | All WCM Sites | Directory | Genetic Medicine | About Us | About Us | The Department of Genetic Medicine at Weill Cornell leads a dynamic and innovative translational research program, advancing diverse fields such as Genetic Therapy and Personalized Medicine. | Our Department | Contact Us"
+    }
+  ]
+}

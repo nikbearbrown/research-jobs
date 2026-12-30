@@ -1,0 +1,87 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T03:54:13.735959+00:00",
+  "note": "Evidence-only re-read of existing NYC roster or join routes. Existing records are not overwritten.",
+  "urls": [
+    {
+      "url": "https://www.biochem.cuimc.columbia.edu/research/research-labs/hendrickson-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "41012038dd0aea9f0df6d2b749f657a32b64fccfb9068f799a10f2106e111eb0",
+      "excerpt": "Hendrickson Lab | Biochemistry and Molecular Biophysics | Skip to content | Columbia University Irving Medical Center | Biochemistry and Molecular Biophysics | Faculty | Contact Us | Search | About Us | Research Faculty | Education | Research | Seminars"
+    },
+    {
+      "url": "https://www.biochem.cuimc.columbia.edu/research/research-labs/kandel-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "107318e73abdb42060fd3796aa31e5e1ca51d0ae5d4786f8acd1a8b7377b77e6",
+      "excerpt": "Kandel Lab | Biochemistry and Molecular Biophysics | Skip to content | Columbia University Irving Medical Center | Biochemistry and Molecular Biophysics | Faculty | Contact Us | Search | About Us | Research Faculty | Education | Research | Seminars"
+    },
+    {
+      "url": "https://causalai.net/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3e2f5f1667156b75d179e0898e6232a478923dffd5602553f1c046d663ae41e2",
+      "excerpt": "Elias Bareinboim | Elias Bareinboim | Professor, Department of Computer Science | Director, | Causal Artificial Intelligence Lab | CausalAI Laboratory | Columbia University | [ | summary | – | news | –"
+    },
+    {
+      "url": "https://ceal.cs.columbia.edu/people",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "dd72dedc7f60193bf14b5d3773225d42414770d9bf6cf2c72e2e6b8846f62ec0",
+      "excerpt": "People | CEAL | Skip to main content | Home | People | Projects | Publications | More | Datasets | Software | Sponsors | Contact Us | Join CEAL"
+    },
+    {
+      "url": "http://stech.nyc/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c58797cdaa191be1fe15dd4b74e4bfd13b63ad99ef351483f234e7d573981003",
+      "excerpt": "Social Technologies Lab @ Cornell Tech | People | Projects | Publications | Contact | × | People | Projects | Publications | Contact | We | technologies that support a healthy and trustworthy information ecosystem."
+    },
+    {
+      "url": "https://www.matteroftechlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "210b25a6280684e85bb92117d4c94d68dbdecdaa2a21a99f4e6c8c85e69b85ee",
+      "excerpt": "Matter of Tech Lab | Matter of Tech | Team | News | Publications | Teaching | Applications | Contact | Matter of Tech Lab | Cornell Tech, NYC | We envision a future in which digital fabrication provides real value to end-uses. | Machines have gotten more capable and affordable leading to broad adoption by enthusiasts."
+    },
+    {
+      "url": "https://liquetaylor.wixstudio.com/airlab/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "eb26131165bce70ff3053631fb75fd0fdae15b7864849dbe9c1d9d8b27b5aa24",
+      "excerpt": "People | top of page | Built on | Home | Projects | People | Publications | Activities | Teaching | Introduction to Human-Robot Inte | Practical Applications in ML | Contact"
+    },
+    {
+      "url": "https://forms.gle/Lr1ajCUpRnVGsS467",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "b5d4c8074603331dc75031bbf9cddb17edac512dd3b1972e362b530fcdf1fe12",
+      "excerpt": "Google Forms | Sign in | to continue to Google Forms | Email or phone | Forgot email? | Not your computer? Use a private browsing window to sign in. | Learn more about using Guest mode | Next | Create account | Afrikaans | azərbaycan | bosanski"
+    },
+    {
+      "url": "https://wan-research-group.github.io/join.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7d65d762970b64e93152ed16b8b08baa8fe2cdebde8aa68e998e13e895dbd5ef",
+      "excerpt": "Join Us | Wan Lab | Join Us | Build computing systems for AI, and AI for computing systems | The Wan Lab at Columbia University builds computing systems for emerging AI, and develops agentic AI that designs | computing systems, across computer architecture, computer systems, and VLSI. | Students work with high-impact project opportunities and close mentorship, get hands-on with real | hardware (FP"
+    },
+    {
+      "url": "http://www.canmanlab.com/people",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "392d8bc5d6ab097db1d34450613534dc059df3975b3f8d985f0fba0230060482",
+      "excerpt": "People — Canman Lab | Research | People | Lab Pictures | Publications | Contact | Openings | Menu | Department of Pathology and Cell Biology | Canman Lab | Columbia University | Illuminating CYtokinesis one cell at a time"
+    }
+  ]
+}

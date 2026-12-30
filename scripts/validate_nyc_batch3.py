@@ -64,6 +64,10 @@ NYC_SOURCES = [
     "icahn-brain-body",
     "weill-cornell-dermatology",
     "einstein-systems-computational-biology",
+    "columbia-hiccc",
+    "baruch-psychology",
+    "lehman-psychology",
+    "weill-cornell-biochemistry",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -137,6 +141,10 @@ NYC_PREFIXES = (
             "icahn-brain-body-",
             "weill-cornell-dermatology-",
             "einstein-systems-computational-biology-",
+            "columbia-hiccc-",
+            "baruch-psychology-",
+            "lehman-psychology-",
+            "weill-cornell-biochemistry-",
 )
 
 
