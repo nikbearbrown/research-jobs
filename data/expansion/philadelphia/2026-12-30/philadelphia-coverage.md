@@ -3,11 +3,11 @@
 - **Region:** `philadelphia` (Rank 5 — Philadelphia–Camden–Wilmington MSA; Princeton excluded)
 - **Owner:** Gronk
 - **Branch / PR:** `gronk/philadelphia-batch1` (claim PR #7 `gronk/claim-philadelphia`)
-- **Targets catalogued:** 36 targets across 14 institutions (7 partial, 0 blocked, 29 todo)
-- **Verified research labs:** 76 (plus 0 core facilities and 173 `faculty-no-lab` records)
+- **Targets catalogued:** 36 targets across 14 institutions (13 partial, 0 blocked, 23 todo)
+- **Verified research labs:** 170 (plus 0 core facilities and 222 `faculty-no-lab` records)
 - **Verified small labs (<=10 current members incl. PI):** 11
-- **Known size:** 21/76 (27.6%)
-- **PI emails:** 228 | **Admin contacts:** 0 | **Join pages:** 31 | **People pages:** 45 | **Dated openings:** 0
+- **Known size:** 21/170 (12.4%)
+- **PI emails:** 346 | **Admin contacts:** 0 | **Join pages:** 31 | **People pages:** 45 | **Dated openings:** 0
 
 ## Per-source breakdown
 
@@ -19,8 +19,14 @@
 | `upenn-meam` | University of Pennsylvania | 3 | 0 | 25 | 1 | 1 | 28 | 0 | 2 | 3 |
 | `upenn-cbe` | University of Pennsylvania | 11 | 0 | 6 | 0 | 0 | 17 | 0 | 3 | 9 |
 | `upenn-mse` | University of Pennsylvania | 2 | 0 | 7 | 0 | 0 | 9 | 0 | 0 | 0 |
+| `upenn-genetics` | University of Pennsylvania | 42 | 0 | 31 | 0 | 0 | 63 | 0 | 0 | 0 |
+| `upenn-microbiology` | University of Pennsylvania | 9 | 0 | 6 | 0 | 0 | 15 | 0 | 0 | 0 |
+| `upenn-biochemistry-biophysics` | University of Pennsylvania | 16 | 0 | 8 | 0 | 0 | 24 | 0 | 0 | 0 |
+| `upenn-neuroscience` | University of Pennsylvania | 12 | 0 | 4 | 0 | 0 | 16 | 0 | 0 | 0 |
+| `upenn-grasp` | University of Pennsylvania | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `drexel-biomed` | Drexel University | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 0 |
-| **Total** | **7 sources** | **76** | **0** | **173** | **11** | **21** | **228** | **0** | **31** | **45** |
+| `temple-bioengineering` | Temple University | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **13 sources** | **170** | **0** | **222** | **11** | **21** | **346** | **0** | **31** | **45** |
 
 ## Notes & next priority
 
