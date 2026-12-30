@@ -76,7 +76,7 @@ def main():
     pct = (100.0 * tot["known"] / tot["labs"]) if tot["labs"] else 0.0
 
     lines = [
-        "# Philadelphia Region Coverage Report — Batch 1 (2026-12-30)",
+        "# Philadelphia Region Coverage Report — Batches 1–2 + Depth Pass (2026-12-30)",
         "",
         "- **Region:** `philadelphia` (Rank 5 — Philadelphia–Camden–Wilmington MSA; Princeton excluded)",
         "- **Owner:** Gronk",
@@ -99,7 +99,7 @@ def main():
     lines.append("## Notes & next priority")
     lines.append("")
     lines.append("- Strict Boston schema enforced: never infer a lab from a faculty title alone; cross-appointed UPenn SEAS PIs deduplicated across departments.")
-    lines.append("- Next batch priority: depth pass (People/Join discovery + eye-verified rosters) on Batch 1 lab websites, plus UPenn Perelman School of Medicine (Genetics, Microbiology, Biochemistry & Biophysics, Neuroscience), UPenn SAS (Biology, Chemistry, Physics), Temple, Thomas Jefferson, University of Delaware, CHOP Research Institute, Wistar Institute, Fox Chase Cancer Center, and Monell Center.")
+    lines.append("- Blocked sources recorded (never bypassed): `upenn-biology`, `upenn-chemistry`, `upenn-physics-astronomy`, and `monell-center` return HTTP 403 Forbidden; `usda-errc` reports website update in progress with no people directory. `fpri-research` is a policy think tank with no PI-led research labs meeting the Boston schema. Remaining todo targets: Drexel CS/ECE, Temple Biology/Chemistry, Villanova CS, Swarthmore CS, CHOP Research Institute (JS directory timeout), Lankenau LIMR.")
     lines.append("")
 
     out_path = OUT_DIR / "philadelphia-coverage.md"
