@@ -44,6 +44,20 @@ DIVISIONS = {
         "careers_url": "https://www.eas.caltech.edu/about/positions-available",
         "dedup_against": ["caltech-cms", "caltech-bbe", "caltech-pma"],
     },
+    "gps": {
+        "id": "caltech-gps",
+        "unit": "Division of Geological and Planetary Sciences",
+        "listing_url": "https://www.gps.caltech.edu/people/professorial-faculty",
+        "careers_url": "https://www.gps.caltech.edu/about/positions-available",
+        "dedup_against": ["caltech-cms", "caltech-bbe", "caltech-pma", "caltech-eas"],
+    },
+    "hss": {
+        "id": "caltech-hss",
+        "unit": "Division of the Humanities and Social Sciences",
+        "listing_url": "https://www.hss.caltech.edu/people/professorial-faculty",
+        "careers_url": "https://www.hss.caltech.edu/about/positions-available",
+        "dedup_against": ["caltech-cms", "caltech-bbe", "caltech-pma", "caltech-eas", "caltech-gps"],
+    },
 }
 
 NON_LAB_TITLE_RE = re.compile(r"\b(emeritus|emerita|lecturer|teaching professor|instructor|visiting|adjunct|in memoriam)\b", re.I)

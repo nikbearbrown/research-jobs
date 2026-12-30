@@ -126,12 +126,20 @@ def _fetch_http(url):
 
 
 def _fetch_playwright(url):
-    from playwright.sync_api import sync_playwright
+    from playwright.sync_api import sync_playwright, TimeoutError as PwTimeout
 
     with sync_playwright() as p:
         browser = p.chromium.launch()
         page = browser.new_page(user_agent=_user_agent_for(url))
-        page.goto(url, wait_until="networkidle", timeout=30000)
+        try:
+            page.goto(url, wait_until="networkidle", timeout=15000)
+        except PwTimeout:
+            # Sites with persistent analytics/beacons may never reach networkidle;
+            # politely capture the already-loaded DOM after a short settle wait.
+            page.wait_for_timeout(1500)
+            if len(page.content()) < 500:
+                page.goto(url, wait_until="domcontentloaded", timeout=20000)
+                page.wait_for_timeout(2500)
         html = page.content()
         browser.close()
         return 200, html

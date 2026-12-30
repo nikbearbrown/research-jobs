@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TARGETS_CSV = ROOT / "data" / "targets.csv"
-LA_SOURCES = ["caltech-cms", "caltech-bbe", "caltech-pma", "caltech-eas", "ucla-cs", "ucla-mcdb", "usc-isi", "usc-bme", "usc-ece", "usc-cs", "hmc-cs", "cedars-sinai-research-labs"]
+LA_SOURCES = None  # dynamically loaded from targets.csv listed_in == los-angeles-2026-12-30
 OUT_DIR = ROOT / "data" / "expansion" / "los-angeles" / "2026-12-30"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -28,7 +28,8 @@ def main():
     per_source = []
     seen_ids = set()
 
-    for sid in LA_SOURCES:
+    source_ids = [r["id"] for r in t_rows if (ROOT / "data" / "sources" / f"{r['id']}.json").exists()]
+    for sid in source_ids:
         p = ROOT / "data" / "sources" / f"{sid}.json"
         if not p.exists():
             errors.append(f"Missing source file: {p}")
@@ -87,7 +88,7 @@ def main():
 
     bt = chr(96)
     md = [
-        "# Los Angeles Region Coverage Report — Batch 1+2 (2026-12-30)",
+        "# Los Angeles Region Coverage Report — Batch 1–3 (2026-12-30)",
         "",
         f"Region: **Los Angeles ({bt}los-angeles{bt})**, rank 3 in {bt}data/regions.csv{bt} (Los Angeles–Long Beach–Anaheim MSA: Los Angeles + Orange counties; FY2024 HERD $4.44B across 11 named institutions, $916,289/sq mi; supplemented by NASA JPL and Aerospace Corp. FFRDCs). Owner: {bt}gronk{bt}. Status: {bt}in-progress{bt} (partial first batch; not complete).",
         "",
@@ -118,7 +119,7 @@ def main():
         "",
         f"- **robots.txt blocked (2 targets + 9 individual Caltech lab websites):** {bt}caltech-cce{bt} (https://www.cce.caltech.edu/people), {bt}uci-cs{bt} (https://cs.ics.uci.edu/people/faculty/), and 9 individual Caltech lab sites returned {bt}blocked-by-robots{bt} to {bt}research-jobs-bot/0.1{bt}. Left untouched per robots.txt policy.",
         f"- **Playwright installed ({bt}/workspace/pw-venv{bt}) & resolved:** {bt}caltech-pma{bt}, {bt}caltech-eas{bt}, {bt}usc-ece{bt}, {bt}usc-cs{bt}, {bt}ucla-mcdb{bt}, and {bt}cedars-sinai-research-labs{bt} (185 unique named labs from official directory) are now collected; {bt}science.jpl.nasa.gov/people/{bt}, {bt}obs.carnegiescience.edu/people{bt}, and {bt}uci-bme/eecs/chemistry/physics{bt} rendered via Playwright and are cached for next-batch parsing.",
-        f"- **Blocked / timed-out / unavailable (honestly recorded, never bypassed):** {bt}rand-corporation{bt} (CloudFront block page), {bt}lundquist-institute{bt} (empty 60-byte body), {bt}uci-bio-sciences{bt} (ERR_CONNECTION_CLOSED), {bt}city-of-hope-beckman{bt}, {bt}chla-saban{bt}, and individual {bt}cedars-sinai-research-labs{bt} lab pages (Playwright 30s networkidle timeout); {bt}ucla-ece{bt} (/people/, /research-labs/), {bt}ucla-bioengineering{bt} (/research-labs/), and {bt}ucla-chemistry{bt} (/faculty/) returned 404 at catalogued URLs and need updated official directory URLs.",
+        f"- **Blocked / Cloudflare / unavailable (honestly recorded, never bypassed):** {bt}rand-corporation{bt} (CloudFront block page), {bt}aerospace-corp{bt} (Cloudflare challenge), {bt}chla-saban{bt} (Cloudflare challenge), {bt}lundquist-institute{bt} (empty 60-byte body), {bt}uci-bio-sciences{bt} (ERR_CONNECTION_CLOSED). Individual {bt}cedars-sinai-research-labs{bt} lab pages now load with Playwright domcontentloaded fallback rather than timing out, though sampled URLs returned 404 on the current site.",
         "",
         "## Next priority",
         "",
