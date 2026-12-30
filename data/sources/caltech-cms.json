@@ -268,7 +268,7 @@
       "member_breakdown": null,
       "members_page_url": null,
       "join_page_url": "https://vkostina.caltech.edu/openings",
-      "join_notes": "I am looking for strong students and postdocs to join my research group. Prospective students: I apologize I am unable to respond to all inquiries — please do apply online and mention my name as a possible research advisor. I supervise students from the Computing and Mathematical Sciences (CMS) , Control and Dynamical Systems (CDS) , and Electrical Engineering (EE) PhD programs. Prospective postdocs: please apply...",
+      "join_notes": "I am looking for strong students and postdocs to join my research group. Prospective students: I apologize I am unable to respond to all inquiries \u2014 please do apply online and mention my name as a possible research advisor. I supervise students from the Computing and Mathematical Sciences (CMS) , Control and Dynamical Systems (CDS) , and Electrical Engineering (EE) PhD programs. Prospective postdocs: please apply...",
       "profile_url": "https://www.cms.caltech.edu/people/vkostina",
       "notes": "No verified current-only roster count in sources checked; member_count null."
     },
@@ -507,7 +507,7 @@
       "admin_email": "jbrink@caltech.edu",
       "research_summary": "Joel Tropp's work lies at the interface of applied mathematics, electrical engineering, computer science, and statistics. This research concerns the theoretical and computational aspects of data analysis, sparse modeling, randomized linear algebra, and random matrix theory.",
       "member_count": 2,
-      "member_breakdown": "1 PI (Joel A. Tropp), 1 PhD student (Chris Camaño); alumni excluded",
+      "member_breakdown": "1 PI (Joel A. Tropp), 1 PhD student (Chris Cama\u00f1o); alumni excluded",
       "members_page_url": "https://tropp.caltech.edu/group.html",
       "join_page_url": "https://tropp.caltech.edu/",
       "join_notes": "Owing to the volume of email, I cannot reply to all inquiries. In particular, I will ignore any message that contains large amounts of boilerplate text or that appears to be written with LLM assistance. Research positions: Please see my group page .",
@@ -642,7 +642,7 @@
       "member_breakdown": "1 PI, 1 postdoc, 7 PhD students, 1 ML engineer, 1 group administrator",
       "members_page_url": "http://www.vision.caltech.edu/team",
       "join_page_url": "http://www.vision.caltech.edu/openings",
-      "join_notes": "If you are interested in joining the lab as a PhD student, the first step is to apply for admission to Caltech’s PhD program in Electrical Engineering , Computation and Neural Systems , Computer Science , Computing and Mathematical Sciences , or Control and Dynamical Systems . Application forms and other useful information may be found on Caltech’s graduate admissions page . Unfortunately, we are unable to respond...",
+      "join_notes": "If you are interested in joining the lab as a PhD student, the first step is to apply for admission to Caltech\u2019s PhD program in Electrical Engineering , Computation and Neural Systems , Computer Science , Computing and Mathematical Sciences , or Control and Dynamical Systems . Application forms and other useful information may be found on Caltech\u2019s graduate admissions page . Unfortunately, we are unable to respond...",
       "profile_url": "https://www.cms.caltech.edu/people/perona",
       "notes": "Verified current roster on http://www.vision.caltech.edu/team on 2026-12-30 (alumni excluded)."
     },
@@ -681,14 +681,14 @@
       "phone": null,
       "admin_name": null,
       "admin_email": null,
-      "research_summary": "The Qian lab is interested in designing and constructing nucleic-acid systems from scratch that exhibit programmable behaviors – at the basic level, such as recognizing molecular events from the environment, processing information, making decisions and taking actions; at the adva.",
-      "member_count": null,
-      "member_breakdown": null,
+      "research_summary": "The Qian lab is interested in designing and constructing nucleic-acid systems from scratch that exhibit programmable behaviors \u2013 at the basic level, such as recognizing molecular events from the environment, processing information, making decisions and taking actions; at the adva.",
+      "member_count": 14,
+      "member_breakdown": "1 PI, 1 admin assistant, 3 postdocs, 4 grad students, 3 undergrads, 1 high school student, 1 visitor",
       "members_page_url": "http://www.qianlab.caltech.edu/people.html",
       "join_page_url": "http://www.qianlab.caltech.edu/positions.html",
       "join_notes": null,
       "profile_url": "https://www.cms.caltech.edu/people/luluqian",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Cross-appointed with caltech-bbe-lulu-qian; current-only roster eye-verified 2026-12-30 from qianlab.caltech.edu/people.html (Past members excluded)."
     },
     {
       "id": "caltech-cms-omer-tamuz",

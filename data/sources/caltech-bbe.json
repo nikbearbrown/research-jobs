@@ -44,13 +44,13 @@
       "admin_name": null,
       "admin_email": "pejsa@vis.caltech.edu",
       "research_summary": "Director of the Tianqiao and Chrissy Chen Brain-Machine Interface Center",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 17,
+      "member_breakdown": "1 PI, 4 visiting associates, 5 postdocs, 5 grad students, 2 staff",
       "members_page_url": "http://www.vis.caltech.edu/people",
       "join_page_url": "http://www.vis.caltech.edu/openings",
       "join_notes": "It is not always possible to predict openings in the lab. Many factors affect whether we'll be hiring, and if so, who will join: available funding, whether I meet excellent individuals that are a good fit for our lab, and whether there are openings on projects that align with those individuals' interests. Exceptional postdoc candidates will always be considered. If you are interested in a post-doctoral position in...",
       "profile_url": "https://www.bbe.caltech.edu/people/richard-a-andersen",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from vis.caltech.edu/people (Alumni on separate page)."
     },
     {
       "id": "caltech-bbe-david-j-anderson",
@@ -66,13 +66,13 @@
       "admin_name": null,
       "admin_email": "lchavarr@caltech.edu",
       "research_summary": "Director, Tianqiao and Chrissy Chen Institute for Neuroscience",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 19,
+      "member_breakdown": "1 PI, 6 postdocs, 5 grad students, 7 staff",
       "members_page_url": "http://davidandersonlab.caltech.edu/people",
       "join_page_url": "http://davidandersonlab.caltech.edu/resources/open-positions",
       "join_notes": "For inquiries regarding postdoctoral or staff positions, please contact: Liliana Chavarria [email protected]",
       "profile_url": "https://www.bbe.caltech.edu/people/david-j-anderson",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from davidandersonlab.caltech.edu/people (Alumni on separate page)."
     },
     {
       "id": "caltech-bbe-frances-h-arnold",
@@ -158,7 +158,7 @@
       "member_breakdown": null,
       "members_page_url": "https://spatial.caltech.edu/team/",
       "join_page_url": "https://spatial.caltech.edu/",
-      "join_notes": "Our methods answer the technical challenge of how to comprehensively image cell activity within its native environment. We’re able to apply our technologies to some of the most challenging problems in developmental biology, immunology, neuroscience, cancer biology, and microbiology.",
+      "join_notes": "Our methods answer the technical challenge of how to comprehensively image cell activity within its native environment. We\u2019re able to apply our technologies to some of the most challenging problems in developmental biology, immunology, neuroscience, cancer biology, and microbiology.",
       "profile_url": "https://www.bbe.caltech.edu/people/long-cai",
       "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
     },
@@ -242,13 +242,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Dr. Chou is interested in understanding the mechanisms of disease causing mutations of p97/VCP ATPase, a key player in cell proteasome and autophagy function, and has used p97 inhibitors as tools to develop pathway-specific inhibitors.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 8,
+      "member_breakdown": "1 PI, 2 staff scientists, 1 postdoc, 2 grad students, 1 staff, 1 visiting associate",
       "members_page_url": "https://tfchoulab.caltech.edu/team",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/tsui-fen-chou",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from tfchoulab.caltech.edu/team (small lab <=10)."
     },
     {
       "id": "caltech-bbe-michael-h-dickinson",
@@ -462,13 +462,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Dual appointments in Biological Engineering and Medical Engineering",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 19,
+      "member_breakdown": "1 PI, 2 research scientists/leads, 1 postdoc, 9 grad students, 2 undergrads, 4 staff/admin",
       "members_page_url": "http://ismagilovlab.caltech.edu/lab-members",
       "join_page_url": "http://ismagilovlab.caltech.edu/positions",
       "join_notes": "We are recruiting 2 graduate students and 2 postdoctoral scholars across our NIH- and DARPA-funded research ! Join us to 1) develop new computational and experimental technologies to analyze and discover rare and novel RNA and DNA molecules from microbes and humans and 2) use these technologies to advance our understanding of human health and disease. We are actively recruiting across the following projects: Send...",
       "profile_url": "https://www.bbe.caltech.edu/people/rustem-f-ismagilov",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from ismagilovlab.caltech.edu/lab-members."
     },
     {
       "id": "caltech-bbe-mary-b-kennedy",
@@ -499,20 +499,20 @@
       "pi_name": "Henry A. Lester",
       "pi_title": "Professor of Biology",
       "pi_email": "lester@caltech.edu",
-      "accepting_grad_students": null,
+      "accepting_grad_students": false,
       "lab_website": "http://henrylesterresearchgroup.caltech.edu",
       "location": null,
       "phone": null,
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Henry Lester is on leave for the 2026-27 academic year, including the summer of 2027, and is not accepting trainees.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 5,
+      "member_breakdown": "1 PI, 1 grad student, 1 lab admin, 1 visitor, 1 volunteer",
       "members_page_url": "http://henrylesterresearchgroup.caltech.edu/lab-members",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/henry-a-lester",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from henrylesterresearchgroup.caltech.edu/lab-members (small lab <=10). Page explicitly states: 'Henry Lester is not taking new undergraduate or graduate students in 2026-27'."
     },
     {
       "id": "caltech-bbe-carlos-lois",
@@ -550,13 +550,13 @@
       "admin_name": null,
       "admin_email": "mtiangco@caltech.edu",
       "research_summary": "The focus of the lab has been the coupling of theoretical, computational, and experimental approaches for the study of structural biology.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 14,
+      "member_breakdown": "1 PI, 1 scientific researcher, 7 grad students, 3 undergrads, 2 staff",
       "members_page_url": "http://www.mayo.caltech.edu/lab-members",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/stephen-l-steve-mayo",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from mayo.caltech.edu/lab-members (Alumni on separate page)."
     },
     {
       "id": "caltech-bbe-sarkis-mazmanian",
@@ -637,14 +637,14 @@
       "phone": null,
       "admin_name": null,
       "admin_email": null,
-      "research_summary": "The Meyerowitz lab is working to understand how plants grow and develop. Much of this work is directed to the shoot apical meristems of flowering plants – the collection of stem cells at the tip of each branch that is the source for the cells that make stems, leaves, and flowers.",
-      "member_count": null,
-      "member_breakdown": null,
+      "research_summary": "The Meyerowitz lab is working to understand how plants grow and develop. Much of this work is directed to the shoot apical meristems of flowering plants \u2013 the collection of stem cells at the tip of each branch that is the source for the cells that make stems, leaves, and flowers.",
+      "member_count": 11,
+      "member_breakdown": "1 PI, 7 postdocs, 1 lab manager, 2 research technicians",
       "members_page_url": "http://www.its.caltech.edu/~plantlab/people.html",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/elliot-meyerowitz",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from its.caltech.edu/~plantlab/people.html (Former members on separate page)."
     },
     {
       "id": "caltech-bbe-richard-m-murray",
@@ -748,13 +748,13 @@
       "admin_name": "Kacey N. Gibson",
       "admin_email": "kaceyk@caltech.edu",
       "research_summary": null,
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 22,
+      "member_breakdown": "1 PI, 1 lab manager, 1 research scientist, 6 postdocs/visitors/researchers, 11 grad students, 2 undergrads",
       "members_page_url": "http://orphanlab.caltech.edu/people",
       "join_page_url": "http://orphanlab.caltech.edu/join-us",
       "join_notes": "Interested in joining the lab as a graduate student? Professor Orphan is a joint member of the Geological and Planetary Sciences and Biology and Biological Engineering Divisions. She primarily accepts graduate students through the BBE graduate program, or Geobiology, Environmental Science and Engineering, and Geochemistry options, but students from other programs are also welcome. Graduate students accepted into t...",
       "profile_url": "https://www.bbe.caltech.edu/people/victoria-j-orphan",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from orphanlab.caltech.edu/people (Alumni on separate page)."
     },
     {
       "id": "caltech-bbe-lior-s-pachter",
@@ -770,13 +770,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "The Pachter Lab develops computational and experimental methods for genomics . We are currently focused on the development of single cell sequencing based technologies and their application to RNA biology.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 5,
+      "member_breakdown": "1 PI, 1 lab manager, 3 grad students",
       "members_page_url": "http://pachterlab.github.io/group.html",
       "join_page_url": "http://pachterlab.github.io/positions.html",
       "join_notes": "If you are interested in joining the Pachter lab, email ckim2 at caltech fullstop edu with a CV, research statement, and with the names of three references.",
       "profile_url": "https://www.bbe.caltech.edu/people/lior-s-pachter",
-      "notes": "Cross-appointed with Caltech CMS; current roster (5 members, small lab) counted on caltech-cms-lior-pachter to avoid double-counting."
+      "notes": "Current-only roster eye-verified 2026-12-30 from pachterlab.github.io/group.html (small lab <=10; past visitors 2008-2022 and Graduated students section excluded)."
     },
     {
       "id": "caltech-bbe-joseph-parker",
@@ -792,13 +792,13 @@
       "admin_name": null,
       "admin_email": "lilianp@caltech.edu",
       "research_summary": "The Parker lab explores how organisms interact across species boundaries, and how and why these interactions have emerged during evolution, shaping the biosphere around us.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 11,
+      "member_breakdown": "1 PI, 4 postdocs, 4 grad students, 2 staff",
       "members_page_url": "https://www.beetles.caltech.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/joseph-parker",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from beetles.caltech.edu/people (Former lab members excluded)."
     },
     {
       "id": "caltech-bbe-rob-phillips",
@@ -880,13 +880,13 @@
       "admin_name": null,
       "admin_email": "avasque3@caltech.edu",
       "research_summary": "To construct sophisticated biochemical circuits from scratch, one needs to understand how simple the building blocks can be and how robustly such circuits can scale up.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 14,
+      "member_breakdown": "1 PI, 1 admin assistant, 3 postdocs, 4 grad students, 3 undergrads, 1 high school student, 1 visitor",
       "members_page_url": "http://www.qianlab.caltech.edu/people.html",
       "join_page_url": "http://www.qianlab.caltech.edu/positions.html",
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/lulu-qian",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from qianlab.caltech.edu/people.html (Past members excluded)."
     },
     {
       "id": "caltech-bbe-ellen-rothenberg",
@@ -902,13 +902,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "The Rothenberg group studies the molecular mechanisms that are responsible for developmental lineage choice as hematopoietic stem cells differentiate into T lymphocytes.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 9,
+      "member_breakdown": "1 PI, 3 postdocs, 2 grad students, 3 research staff",
       "members_page_url": "https://rothenberglab.caltech.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/ellen-rothenberg",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from rothenberglab.caltech.edu/people (small lab <=10)."
     },
     {
       "id": "caltech-bbe-michael-l-roukes",
@@ -1038,7 +1038,7 @@
       "member_breakdown": null,
       "members_page_url": "http://wormlab.caltech.edu/labmembers",
       "join_page_url": "http://wormlab.caltech.edu/",
-      "join_notes": "We seek to understand how are the properties of an organism – its development, physiology and behavior – are encoded in its genome. We primarily use molecular genetics of the nematode Caenorhabditis elegans but also apply proteomics, computational biology, biochemistry, cell biology, imaging, behavioral analysis, optogenetics, synthetic biology to not only C. elegans but also parasitic nematodes most notably Stein...",
+      "join_notes": "We seek to understand how are the properties of an organism \u2013 its development, physiology and behavior \u2013 are encoded in its genome. We primarily use molecular genetics of the nematode Caenorhabditis elegans but also apply proteomics, computational biology, biochemistry, cell biology, imaging, behavioral analysis, optogenetics, synthetic biology to not only C. elegans but also parasitic nematodes most notably Stein...",
       "profile_url": "https://www.bbe.caltech.edu/people/paul-w-sternberg",
       "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
     },
@@ -1056,13 +1056,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "In the lab, we work at the intersection of biochemistry, biology, optics, and evolution. We investigate non-model amphibians that exhibit remarkable optical traits such as whole-body transparency, high infrared reflectance, and near-infrared fluorescence.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 12,
+      "member_breakdown": "1 PI, 3 postdocs, 5 PhD students, 2 lab techs, 1 undergrad",
       "members_page_url": "https://taboadalab.com/team.html",
       "join_page_url": "https://taboadalab.com/join.html",
       "join_notes": null,
       "profile_url": "https://www.bbe.caltech.edu/people/carlos-taboada",
-      "notes": "People page discovered on lab website; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from taboadalab.com/team.html."
     },
     {
       "id": "caltech-bbe-matt-thomson",

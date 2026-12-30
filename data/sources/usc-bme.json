@@ -176,13 +176,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": null,
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 10,
+      "member_breakdown": "1 PI, 3 PhD students, 2 MS students, 2 research lab specialists, 1 ophthalmology resident, 1 undergrad",
       "members_page_url": "https://www.liulongweilab.com/lab-members",
       "join_page_url": "https://www.liulongweilab.com/openings",
       "join_notes": "More Home Research Lab Members Publications News Teaching Openings",
       "profile_url": "https://bme.usc.edu/directory/faculty/profile/?lname=Liu&fname=Longwei",
-      "notes": "People page cached; member_count null pending verified current-only roster count."
+      "notes": "Current-only roster eye-verified 2026-12-30 from liulongweilab.com/lab-members (small lab <=10)."
     },
     {
       "id": "usc-bme-gerald-e-loeb",
@@ -202,7 +202,7 @@
       "member_breakdown": null,
       "members_page_url": null,
       "join_page_url": "https://mddf.usc.edu/",
-      "join_notes": "Email: gloeb@usc.edu Dr. Loeb’s CV",
+      "join_notes": "Email: gloeb@usc.edu Dr. Loeb\u2019s CV",
       "profile_url": "https://bme.usc.edu/directory/faculty/profile/?lname=Loeb&fname=Gerald",
       "notes": "No verified current-only roster count in sources checked; member_count null."
     },
