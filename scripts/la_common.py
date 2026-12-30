@@ -71,7 +71,7 @@ def extract_emails(soup: BeautifulSoup, domain_hint: str | None = None) -> list[
     for m in EMAIL_RE.findall(txt):
         found.append(m.lower())
     # Also handle explicitly obfuscated emails like "user [at] cs [dot] ucla [dot] edu"
-    for m in re.finditer(r"\b([A-Za-z0-9._%+-]+)\s*(?:\[at\]|\(at\)|\sat\s)\s*([A-Za-z0-9.-]+(?:\s*(?:\[dot\]|\(dot\)|\.)\s*[A-Za-z]{2,})+)\b", txt):
+    for m in re.finditer(r"\b([A-Za-z0-9._%+-]+)\s*(?:\[at\]|\(at\)|\sat\s)\s*([A-Za-z0-9.-]+(?:\s*(?:\[dot\]|\(dot\)|\.)\s*[A-Za-z0-9-]+)*\s*(?:\[dot\]|\(dot\)|\.)\s*(?:edu|org|com|gov|net|io|ai))\b", txt, re.I):
         dom = re.sub(r"\s*(?:\[dot\]|\(dot\))\s*", ".", m.group(2)).replace(" ", "")
         cand = f"{m.group(1)}@{dom}".lower()
         if EMAIL_RE.fullmatch(cand):

@@ -95,17 +95,26 @@ def parse_caltech_sidebar(soup: BeautifulSoup):
                 if not cand.lower().startswith(("email", "phone", "research")):
                     info["admin_name"] = cand[:80]
 
-    # Assign emails: first decoded email before admin block is PI, second (if admin block exists) is admin
-    if decoded_emails:
-        if in_admin and len(decoded_emails) >= 2:
-            info["pi_email"] = decoded_emails[0][0]
-            info["admin_email"] = decoded_emails[1][0]
+    # Assign each decoded email strictly by whether it belongs to the Administrative Assistant block
+    for dec_email, el in decoded_emails:
+        # Walk up a few parents to see if this email is inside an admin/assistant block
+        is_admin_el = False
+        cur = el
+        for _ in range(4):
+            if cur is None:
+                break
+            cls = " ".join(cur.get("class", [])).lower()
+            txt_p = cur.get_text(" ", strip=True).lower()
+            if "admin" in cls or "assistant" in cls or "administrative assistant" in txt_p[:80]:
+                is_admin_el = True
+                break
+            cur = cur.parent
+        if is_admin_el:
+            if not info["admin_email"]:
+                info["admin_email"] = dec_email
         else:
-            info["pi_email"] = decoded_emails[0][0]
-    else:
-        plain_emails = extract_emails(main, "caltech.edu")
-        if plain_emails:
-            info["pi_email"] = plain_emails[0]
+            if not info["pi_email"]:
+                info["pi_email"] = dec_email
 
     return info
 

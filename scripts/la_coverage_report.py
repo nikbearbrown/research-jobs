@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TARGETS_CSV = ROOT / "data" / "targets.csv"
-LA_SOURCES = ["caltech-cms", "caltech-bbe", "ucla-cs", "usc-isi", "usc-bme"]
+LA_SOURCES = ["caltech-cms", "caltech-bbe", "ucla-cs", "usc-isi", "usc-bme", "hmc-cs"]
 OUT_DIR = ROOT / "data" / "expansion" / "los-angeles" / "2026-12-30"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

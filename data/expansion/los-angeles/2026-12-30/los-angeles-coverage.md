@@ -5,13 +5,13 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 ## Summary metrics
 
 - **Discovered institutions in `data/targets.csv`:** 19 (California State University, Long Beach, Caltech, Carnegie Science, Cedars-Sinai Medical Center, Chapman University, Children's Hospital Los Angeles, City of Hope, Harvey Mudd College, Huntington Medical Research Institutes, J. Paul Getty Trust, Keck Graduate Institute, Milken Institute, NASA / Caltech, RAND Corporation, The Aerospace Corporation, The Lundquist Institute, UC Irvine, UCLA, USC)
-- **Targets catalogued:** 46 total (5 attempted/partial, 41 remaining `todo`)
-- **Distinct research labs collected:** 166 (across 5 source JSON files)
+- **Targets catalogued:** 46 total (6 attempted/partial, 40 remaining `todo`)
+- **Distinct research labs collected:** 181 (across 6 source JSON files)
 - **Verified small labs (<=10 current members incl. PI):** 3
-- **Known-size labs:** 8 / 166 (4.8%) — all unknown sizes explicitly kept `null`
-- **Verified professional PI emails:** 124 (74.7%)
-- **Lab administrators recorded:** 30
-- **Join / positions pages recorded:** 80 (48.2%)
+- **Known-size labs:** 8 / 181 (4.4%) — all unknown sizes explicitly kept `null`
+- **Verified professional PI emails:** 106 (58.6%)
+- **Lab administrators recorded:** 56
+- **Join / positions pages recorded:** 80 (44.2%)
 - **Verified dated current openings:** 0 (all 80 recorded join pages are general prospective-student/postdoc/careers pages without explicit posting dates or deadlines; distinguished from dated vacancies)
 - **People / team pages discovered:** 100
 
@@ -19,11 +19,12 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 
 | Source ID | Institution | Unit | Labs | Non-lab excluded | Known size | Small (<=10) | PI emails | Admins | Join pages | People pages |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `caltech-cms` | Caltech | Department of Computing + Mathematical Sciences | 32 | 21 | 2 | 0 | 25 | 25 | 11 | 15 |
-| `caltech-bbe` | Caltech | Division of Biology and Biological Engineering | 59 | 10 | 2 | 1 | 52 | 5 | 22 | 39 |
-| `ucla-cs` | UCLA | Department of Computer Science | 40 | 0 | 4 | 2 | 21 | 0 | 22 | 19 |
+| `caltech-cms` | Caltech | Department of Computing + Mathematical Sciences | 32 | 21 | 2 | 0 | 9 | 27 | 11 | 15 |
+| `caltech-bbe` | Caltech | Division of Biology and Biological Engineering | 59 | 10 | 2 | 1 | 43 | 29 | 22 | 39 |
+| `ucla-cs` | UCLA | Department of Computer Science | 40 | 0 | 4 | 2 | 13 | 0 | 22 | 19 |
 | `usc-isi` | USC | Information Sciences Institute (ISI) | 14 | 0 | 0 | 0 | 5 | 0 | 14 | 11 |
 | `usc-bme` | USC | Alfred E. Mann Department of Biomedical Engineering | 21 | 5 | 0 | 0 | 21 | 0 | 11 | 16 |
+| `hmc-cs` | Harvey Mudd College | Department of Computer Science | 15 | 3 | 0 | 0 | 15 | 0 | 0 | 0 |
 
 ## Blocked / unresolved sources (honestly recorded, never bypassed)
 
