@@ -48,6 +48,11 @@ NYC_SOURCES = [
     "hunter-psychology",
     "hunter-undergraduate-research",
     "john-jay-psychology",
+    "nyu-psychology",
+    "einstein-biochemistry",
+    "hunter-chemistry",
+    "weill-cornell-radiation-oncology",
+    "icahn-regenerative-biology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -104,6 +109,11 @@ NYC_PREFIXES = (
     "hunter-psychology-",
     "hunter-undergraduate-research-",
     "john-jay-psychology-",
+    "nyu-psychology-",
+    "einstein-biochemistry-",
+    "hunter-chemistry-",
+    "weill-cornell-radiation-oncology-",
+    "icahn-regenerative-biology-",
 )
 
 

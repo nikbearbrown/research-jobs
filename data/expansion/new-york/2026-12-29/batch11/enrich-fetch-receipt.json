@@ -1,0 +1,167 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:36:05.267248+00:00",
+  "note": "Existing named lab sites audited for roster counts or join routes. Suggestions only; source records are not rewritten.",
+  "urls": [
+    {
+      "url": "http://forlanolab.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "88f59193e1fc73274d373ad1de16251c196173cad7ef24f968aa36aeddeb8def",
+      "excerpt": "Forlano Lab | Skip to content | Search for: | Home | Research | Lab Members | Publications | Resources | Contact Info | November 2026 | Tom, Adrian, Raven and Paul travel to Washington, D.C.: | Tom gives an oral presentation at the satellite meeting, J.B. Johnston Club for Evolutionary Neuroscience, Howard University"
+    },
+    {
+      "url": "https://amyikuilab.com/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "7f199e24d9419dca48635d71935e057b8411916571d8862673592a28ab670b30",
+      "excerpt": "403 - Forbidden | Access to this page is forbidden."
+    },
+    {
+      "url": "https://evolution.blog.brooklyn.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8d769c6917fbb931369738d63261be5dae72bb4ac29bf29e3a286ae35b302d20",
+      "excerpt": "Wilson Laboratory Evolutionary Biology – Wilson Laboratory @ Brooklyn College | Welcome | Team | Tony Wilson | Research Staff | Research Students | Lab Alumni | Publications | Lab Calendar | Media | Contact | Intranet"
+    },
+    {
+      "url": "https://www.SensoryNutritionBC.org",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "06fd0d5f19ad92865afb187c23883d700d872413c59171e165e36fd3832f0f70",
+      "excerpt": "Home | Mysite | top of page | OUR TEAM | RESEARCH | PUBLICATIONS | CONTACT US | Sensory Nutrition Lab | @CUNY, Brooklyn College | We are the Sensory Nutrition Lab at Brooklyn College. We strive to understand why we like the tastes and the foods we like. Our goal is to develop personalized strategies to improve our diet and health based on our own unique taste preferences. | See Our Work | JOIN OUR"
+    },
+    {
+      "url": "https://www.crumplab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "912689b3efec72fb18fe8146ff94b4b2abaa24594ca032f2cf6e664ef26f35d8",
+      "excerpt": "Computational Cognition Lab · Brooklyn College of CUNY – crumplab | crumplab | Home | People | Pubs | CV | Books | Courses | Apps | Join | Blog | Fun"
+    },
+    {
+      "url": "http://califano.c2b2.columbia.edu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dce3ab70c3bddc7102413ea09006c380290ba6e56c25634ce98886990006e013",
+      "excerpt": "Andrea Califano | Home | Research | Publications | Software | Networks | People | Openings | News | Media | Menu | Home"
+    },
+    {
+      "url": "http://www.thegreenelab.com",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "298c64381464496731eee85ef539cac821e8132a2c71bbc1d1631fe183eec01c",
+      "excerpt": "Dr. Eric C. Greene | Home | Our Work | Publications | Research Techniques | Video | About Us | People | News | Positions | Funding | Contact Us"
+    },
+    {
+      "url": "http://www.greenwaldlab.org",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f29a5ffc6afc8c663057192742bbfa32908224b3370efa30c05f7761d122d67c",
+      "excerpt": "Greenwald Lab | Iva | Greenwald | lab | Home | Research | People | Publications | Contacts | Links | No longer accepting Ph.D. students. | Overview"
+    },
+    {
+      "url": "http://honig.c2b2.columbia.edu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "546b9fbec23bf0d0b398104426669873dc1458f5853c00611c3aa4d09c07cfb7",
+      "excerpt": "Barry Honig | Home | Research | Publications | People | Software & Data | Contact Us | Menu | Home | Research | Publications | People"
+    },
+    {
+      "url": "https://www.biochem.cuimc.columbia.edu/research/research-labs/landweber-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8a7e570b9d9cf1d710fa3c2102e406c98d483dfaa2ec0591d749e93d271e3da5",
+      "excerpt": "Landweber Lab | Biochemistry and Molecular Biophysics | Skip to content | Columbia University Irving Medical Center | Biochemistry and Molecular Biophysics | Faculty | Contact Us | Search | About Us | Research Faculty | Education | Research | Seminars"
+    },
+    {
+      "url": "https://www.sternberglab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6f0c8a4c5424dec53e72e82d4ad325950abe895898238943ac6a4bce256dfc57",
+      "excerpt": "Sternberg Lab | Home | Research | Team | Sam Sternberg | Lab Members | Lab Alumni | Publications | News | 2026 | 2025 | 2024"
+    },
+    {
+      "url": "https://wan-research-group.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9fdd05c5f6df534e2deab4c60b1e8232f9ebff224f9e2b4459db1b02de6bcdbd",
+      "excerpt": "Wan Lab | Columbia University | Computing for | AI | , and AI for | Computing | . | We are the | Wan Lab | at Columbia University. | In one direction, we build cross-layer computing systems, spanning computer architecture, | software systems, and silicon, for emerging AI workloads including physical, embodied, neuro-symbolic, | and agentic AI. In the other, we develop agentic AI methods that desig"
+    },
+    {
+      "url": "https://daklab.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f6f6821c5bc71278a2cdf76ed6f97eb2b1456c72117c63f052b82aef241f169d",
+      "excerpt": "Knowles lab | Knowles lab | Machine learning and genomics | About | Research | People | Publications | Software | Reports/Abstracts/Presentations | Twitter | Github | Email"
+    },
+    {
+      "url": "https://www.cs.columbia.edu/~chilton",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f96348c107a2092e92840aeb0a4f26aede6f5f5db5797c51e4b83d28922c24b1",
+      "excerpt": "Computational Design Lab | Computational Design | • | Columbia | • | HCI | • | AI | The Computational Design Lab is a research group in | the Computer Science Department of Columbia University. | Its goal is to build | AI tools that enhance people's productivity"
+    },
+    {
+      "url": "http://www.cs.columbia.edu/~kaiser",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b689109ff0847a9d72b507dae3e1a11c7ab84aa849e21f77c56c5cb5a127205a",
+      "excerpt": "Home Page of Gail Kaiser | Gail Kaiser is a Professor of Computer Science in the | Computer Science Department | at | Columbia University | , where she is the Director of the | Programming Systems Lab | (PSL) and affiliated with the | Software Systems Lab | (SSL). Her  interests include  program analysis, software testing, software security, software systems, AI for software engineering (AI4SE) an"
+    },
+    {
+      "url": "http://www.cs.columbia.edu/~martha/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "126687e2874bef5bf92a18691deb92acf58a626b6e249e131547b1dcbc57cce1",
+      "excerpt": "Martha Kim | Martha Kim | Associate Professor, | Department of Computer Science | Data Science Institute Member | and | Center Co-Chair | Chair, | Computer Engineering Program | at | Columbia University | E-mail:"
+    },
+    {
+      "url": "http://www.cs.columbia.edu/~tal",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cc89a97033651e2e7ff7b3dfb7f0ed0134f5a27111fb2cf712bd50445c504aea",
+      "excerpt": "Tal Malkin's Home Page | Tal Malkin | Professor, | IACR Fellow | Department of | Computer Science | Columbia | University | Office: 514 CSB | 500 West 120th Street | New York, NY 10027 | Email: tm2118@columbia.edu"
+    },
+    {
+      "url": "http://www.cs.columbia.edu/~nayar/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "42d8a69ea426256997508eccb085728751883fdb9994ba00d6349a169af7e03c",
+      "excerpt": "Shree K. Nayar | Shree K. Nayar | Research | Publications | Lectures | Contact | Shree K. Nayar is the T. C. Chang Professor of Computer Science at Columbia University. He heads the Columbia Imaging and Vision Laboratory ( | CAVE | ), which develops computational imaging and computer vision systems. His research is focused on three areas - the creation of novel cameras that provide new forms of vi"
+    },
+    {
+      "url": "http://www.cs.columbia.edu/~itsik",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "37833762d3583e26d5397fc8b073dda5b68a8a012f1e04fcf7f3bbffe8ea0a9f",
+      "excerpt": "Pe'er Lab homepage | Pe | ' | er Lab · Columbia | Research | Publications | Software | Teaching | People | News | Contact | Computational Biology · Columbia University"
+    },
+    {
+      "url": "https://www.rayb.info/ariselab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "43207b2f9d7b0f36384ba2e43ae8c21aae76c12c3208f666f5d522e2bc4b4000",
+      "excerpt": "Home | ARiSE Lab | top of page | Baishakhi Ray | Teaching | PLT4115_Spring2023 | PLT4115_Fall2023 | PLT4115_Fall2024 | PLT4115_Fall2020 | PLT4115_Fall2021 | COMSE6998_Spring2021 | PLT4115 | PLT4115_FAQ"
+    }
+  ]
+}
