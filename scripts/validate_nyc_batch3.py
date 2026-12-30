@@ -44,6 +44,10 @@ NYC_SOURCES = [
     "queens-college-psychology",
     "st-johns-pharmacy",
     "st-johns-health-data-science",
+    "einstein-developmental-molecular-biology",
+    "hunter-psychology",
+    "hunter-undergraduate-research",
+    "john-jay-psychology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -97,6 +101,10 @@ NYC_PREFIXES = (
     "queens-college-psychology-",
     "st-johns-pharmacy-",
     "st-johns-health-data-science-",
+    "einstein-developmental-molecular-biology-",
+    "hunter-psychology-",
+    "hunter-undergraduate-research-",
+    "john-jay-psychology-",
 )
 
 

@@ -1,0 +1,103 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:18:06.649467+00:00",
+  "note": "Brooklyn College faculty profile bodies were empty in static HTML. Each profile was rendered once with Playwright. Suggestions only.",
+  "urls": [
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/jennifer-basil",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "59d6d099b3a406361468fe5c91fba7dedef10c5db54c231b7012e3008463cb28",
+      "excerpt": "Jennifer Basil | Brooklyn College | Hi, I'm Buster! | Hi, I'm an automated assistant who can help answer your questions. | How can I help you? | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admi"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/juergen-polle",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f3b4a61bc7c040df16d639054bf822c77a2053aa845e6cb8da8bcaaa523d49e5",
+      "excerpt": "Juergen Polle | Brooklyn College | Hi, I'm Buster! | Hi, I'm an automated assistant who can help answer your questions. | How can I help you? | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admis"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/luis-e-n-quadri",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "d16008d283947f09b78f13dd32d644e8d42bb66c1f0ad8373400291793b99a3c",
+      "excerpt": "Luis E.N. Quadri | Brooklyn College | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admissions, programs, and events. Some cookies are necessary for the website to operate. Others help us underst"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/jorge-matias-caviglia",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "110ba85cd624c3a4787716390cebc32336e2cc0f052b606d83b057796f0707fd",
+      "excerpt": "Jorge Matias Caviglia | Brooklyn College | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admissions, programs, and events. Some cookies are necessary for the website to operate. Others help us un"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/garumma-tolu-feyissa",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "34f77a73e94e8b0bfba0a81741bad815589d5b495f6c69d035b66ed9cd3c2d19",
+      "excerpt": "Garumma Tolu Feyissa | Brooklyn College | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admissions, programs, and events. Some cookies are necessary for the website to operate. Others help us und"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/enrique-pouget/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "c0051d35e41e4c1dfc362ec503aaca51a39f43ea86835b2b610d8e90bfa1d250",
+      "excerpt": "Enrique Pouget | Brooklyn College | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admissions, programs, and events. Some cookies are necessary for the website to operate. Others help us understan"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/karl-sandeman",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "9e0873e29b6d43a7d01e66b1628dbd23ddead940b7832936b9bb293fb902da17",
+      "excerpt": "Karl Sandeman | Brooklyn College | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admissions, programs, and events. Some cookies are necessary for the website to operate. Others help us understand"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/sophia-n-suarez",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "db02e2ddfa3ff54e2df6a069c2c2d27f745c501f90dd48ddaf62c7c1d799820e",
+      "excerpt": "Sophia N. Suarez | Brooklyn College | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admissions, programs, and events. Some cookies are necessary for the website to operate. Others help us underst"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/elisabeth-brauner",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "1f419fb9365b60d8c3633ee2f9b8067e5cfd138bcf5c3ec6814208f3bd95e75e",
+      "excerpt": "Elisabeth Brauner | Brooklyn College | Hi, I'm Buster! | Hi, I'm an automated assistant who can help answer your questions. | How can I help you? | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to a"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/cheryl-carmichael",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "f0f399b37eb98aace663ab6eb2438a48c9bf2bea8a5d7c89dd34520a6b846e2e",
+      "excerpt": "Cheryl Carmichael | Brooklyn College | Hi, I'm Buster! | Hi, I'm an automated assistant who can help answer your questions. | How can I help you? | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to a"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/andrew-delamater",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "d6a5cbde3142cedeeaefee1e01c559429451bb1baa2224ec40cacd35fe77834a",
+      "excerpt": "Andrew Delamater | Brooklyn College | Hi, I'm Buster! | Hi, I'm an automated assistant who can help answer your questions. | How can I help you? | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to ad"
+    },
+    {
+      "url": "https://www.brooklyn.edu/faculty-staff/ana-gantman",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "13999ffb7a150f932fe03efba4287eb27643724831b1348696c9a10f0742040f",
+      "excerpt": "Ana Gantman | Brooklyn College | Hi, I'm Buster! | Hi, I'm an automated assistant who can help answer your questions. | How can I help you? | Consent | Details | [#IABV2SETTINGS#] | About | This website uses cookies | Brooklyn College uses cookies and similar technologies to ensure our website functions properly, to analyze site usage, and to support communications and marketing related to admissi"
+    }
+  ]
+}

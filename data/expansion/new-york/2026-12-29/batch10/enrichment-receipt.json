@@ -1,0 +1,417 @@
+{
+  "checked_on": "2026-12-30",
+  "purpose": "Evidence-only enrichment suggestions for 15 existing NYC profile-only records. Existing source records were not modified.",
+  "baseline_generated_records_unchanged": true,
+  "audited": 15,
+  "suggested_member_counts": 0,
+  "suggested_lab_websites": 1,
+  "suggested_join_notes": 1,
+  "suggested_pi_emails": 15,
+  "records": [
+    {
+      "id": "brooklyn-college-biology-jennifer-basil",
+      "pi_name": "Jennifer Basil",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/jennifer-basil",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/jennifer-basil",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "59d6d099b3a406361468fe5c91fba7dedef10c5db54c231b7012e3008463cb28",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "jbasil@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email jbasil@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-biology-juergen-polle",
+      "pi_name": "Juergen Polle",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/juergen-polle",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/juergen-polle",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "f3b4a61bc7c040df16d639054bf822c77a2053aa845e6cb8da8bcaaa523d49e5",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "jpolle@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email jpolle@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-biology-luis-quadri",
+      "pi_name": "Luis Quadri",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/luis-e-n-quadri",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/luis-e-n-quadri",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "d16008d283947f09b78f13dd32d644e8d42bb66c1f0ad8373400291793b99a3c",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "lquadri@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email lquadri@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The profile links Quadri Lab's Research to https://www.gc.cuny.edu/people/luis-quadri, a Graduate Center people page. It was not treated as a lab website and was not fetched.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-health-nutrition-jorge-matias-caviglia",
+      "pi_name": "Jorge Matias Caviglia",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/jorge-matias-caviglia",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/jorge-matias-caviglia",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "110ba85cd624c3a4787716390cebc32336e2cc0f052b606d83b057796f0707fd",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "jorgem.caviglia@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email jorgem.caviglia@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-health-nutrition-garumma-tolu-feyissa",
+      "pi_name": "Garumma Tolu Feyissa",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/garumma-tolu-feyissa",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/garumma-tolu-feyissa",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "34f77a73e94e8b0bfba0a81741bad815589d5b495f6c69d035b66ed9cd3c2d19",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "garumma.feyissa@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email garumma.feyissa@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-health-nutrition-enrique-rodriguez-pouget",
+      "pi_name": "Enrique Rodriguez Pouget",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/enrique-pouget/",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/enrique-pouget/",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "c0051d35e41e4c1dfc362ec503aaca51a39f43ea86835b2b610d8e90bfa1d250",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "enrique.pouget@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email enrique.pouget@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-physics-karl-sandeman",
+      "pi_name": "Karl Sandeman",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/karl-sandeman",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/karl-sandeman",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "9e0873e29b6d43a7d01e66b1628dbd23ddead940b7832936b9bb293fb902da17",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "karlsandeman@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email karlsandeman@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-physics-sophia-n-suarez",
+      "pi_name": "Sophia N. Suarez",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/sophia-n-suarez",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/sophia-n-suarez",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "db02e2ddfa3ff54e2df6a069c2c2d27f745c501f90dd48ddaf62c7c1d799820e",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": "https://thesuarezlab.com",
+        "pi_email": "snsuarez@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email snsuarez@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The profile labels Sophia N. Suarez's Website and links https://thesuarezlab.com. The address names a lab. The site was not fetched. Suggestion not applied.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-psychology-elisabeth-brauner",
+      "pi_name": "Elisabeth Brauner",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/elisabeth-brauner",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/elisabeth-brauner",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "1f419fb9365b60d8c3633ee2f9b8067e5cfd138bcf5c3ec6814208f3bd95e75e",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "ebrauner@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email ebrauner@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-psychology-cheryl-carmichael",
+      "pi_name": "Cheryl Carmichael",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/cheryl-carmichael",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/cheryl-carmichael",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "f0f399b37eb98aace663ab6eb2438a48c9bf2bea8a5d7c89dd34520a6b846e2e",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "ccarmichael@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email ccarmichael@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-psychology-andrew-delamater",
+      "pi_name": "Andrew Delamater",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/andrew-delamater",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/andrew-delamater",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "d6a5cbde3142cedeeaefee1e01c559429451bb1baa2224ec40cacd35fe77834a",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "andrewd@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email andrewd@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "brooklyn-college-psychology-ana-gantman",
+      "pi_name": "Ana Gantman",
+      "profile_url": "https://www.brooklyn.edu/faculty-staff/ana-gantman",
+      "audit_url": "https://www.brooklyn.edu/faculty-staff/ana-gantman",
+      "fetch": "render",
+      "status": 200,
+      "sha256": "13999ffb7a150f932fe03efba4287eb27643724831b1348696c9a10f0742040f",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "ana.gantman@brooklyn.cuny.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email ana.gantman@brooklyn.cuny.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The rendered profile shows contact details and publications, and does not show a roster, join page, or lab website.",
+      "applied": false
+    },
+    {
+      "id": "fordham-cis-frank-hsu",
+      "pi_name": "Frank Hsu",
+      "profile_url": "https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/frank-hsu/",
+      "audit_url": "https://www.fordham.edu/academics/departments/computer-and-information-science/faculty-and-administration/frank-hsu/",
+      "fetch": "static",
+      "status": 200,
+      "sha256": "165370d5877261861619a0c7576096414a46983cf32151666ffcc38d8e5936b3",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": "CIS research-labs page checked 2026-12-30 says the lab is looking for Fordham students to join. This is a recruiting statement, not a verified dated vacancy."
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "hsu@cis.fordham.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email hsu@cis.fordham.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The profile names the Laboratory of Informatics and Data Mining and does not link a separate lab website or roster.",
+      "applied": false
+    },
+    {
+      "id": "fordham-psychology-joshua-l-brown",
+      "pi_name": "Joshua L. Brown",
+      "profile_url": "https://www.fordham.edu/academics/departments/psychology/faculty-and-staff/joshua-l-brown/",
+      "audit_url": "https://www.fordham.edu/academics/departments/psychology/faculty-and-staff/joshua-l-brown/",
+      "fetch": "static",
+      "status": 200,
+      "sha256": "8a35250bacb13a2de73d6b769976cd2b2149617f8607bf2982eb4a39122bdf9d",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": "Faculty profile checked 2026-12-30 says Currently accepting students. This is a recruiting statement, not a verified dated vacancy.",
+        "lab_website": null,
+        "pi_email": "cjobrown@fordham.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email cjobrown@fordham.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. No separate join page URL was shown.",
+      "applied": false
+    },
+    {
+      "id": "weill-cornell-pathology-nicholas-brady",
+      "pi_name": "Nicholas Brady",
+      "profile_url": "https://pathology.weill.cornell.edu/research/research-labs/chromatin-regulators-prostate-cancer",
+      "audit_url": "https://pathology.weill.cornell.edu/research/research-labs/chromatin-regulators-prostate-cancer",
+      "fetch": "static",
+      "status": 200,
+      "sha256": "4e5600fb00434d47109be05deed53f137ce767d14756291357a7aa2cac1278c9",
+      "before": {
+        "pi_email": null,
+        "lab_website": null,
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null
+      },
+      "suggested": {
+        "member_count": null,
+        "members_page_url": null,
+        "join_page_url": null,
+        "join_notes": null,
+        "lab_website": null,
+        "pi_email": "njb2003@med.cornell.edu"
+      },
+      "notes": "No current-member roster was shown, so suggested member_count stays null. No lab-specific join page was shown. Suggested pi_email njb2003@med.cornell.edu is shown on the official page read on 2026-12-30. This suggestion was not applied. The lab page names Nicholas Brady and links a VIVO research profile, not a separate lab website. No member list was shown.",
+      "applied": false
+    }
+  ]
+}

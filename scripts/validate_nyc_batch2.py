@@ -44,6 +44,10 @@ NYC_SOURCES = [
     "queens-college-psychology",
     "st-johns-pharmacy",
     "st-johns-health-data-science",
+    "einstein-developmental-molecular-biology",
+    "hunter-psychology",
+    "hunter-undergraduate-research",
+    "john-jay-psychology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -226,6 +230,10 @@ def main() -> int:
         or l["id"].startswith("queens-college-psychology-")
         or l["id"].startswith("st-johns-pharmacy-")
         or l["id"].startswith("st-johns-health-data-science-")
+        or l["id"].startswith("einstein-developmental-molecular-biology-")
+        or l["id"].startswith("hunter-psychology-")
+        or l["id"].startswith("hunter-undergraduate-research-")
+        or l["id"].startswith("john-jay-psychology-")
     )]
     if len(prior) != BASELINE_LABS:
         fail(errors, f"prior generated labs {len(prior)}, expected {BASELINE_LABS}")
