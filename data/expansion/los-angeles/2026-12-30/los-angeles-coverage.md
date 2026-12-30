@@ -7,8 +7,8 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 - **Discovered institutions in `data/targets.csv`:** 19 (California State University, Long Beach, Caltech, Carnegie Science, Cedars-Sinai Medical Center, Chapman University, Children's Hospital Los Angeles, City of Hope, Harvey Mudd College, Huntington Medical Research Institutes, J. Paul Getty Trust, Keck Graduate Institute, Milken Institute, NASA / Caltech, RAND Corporation, The Aerospace Corporation, The Lundquist Institute, UC Irvine, UCLA, USC)
 - **Targets catalogued:** 46 total (32 attempted/partial, 14 remaining `todo`)
 - **Distinct research labs collected:** 1118 (plus 139 `faculty-no-lab` directory records kept separate, across 32 source JSON files)
-- **Verified small labs (<=10 current members incl. PI):** 16
-- **Known-size labs:** 29 / 1118 (2.6%) — all unknown sizes explicitly kept `null`
+- **Verified small labs (<=10 current members incl. PI):** 29
+- **Known-size labs:** 49 / 1118 (4.4%) — all unknown sizes explicitly kept `null`
 - **Verified professional PI emails:** 453 (40.5%)
 - **Lab administrators recorded:** 181
 - **Join / positions pages recorded:** 263 (23.5%)
@@ -19,13 +19,13 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 
 | Source ID | Institution | Unit | Labs | Non-lab excluded | Known size | Small (<=10) | PI emails | Admins | Join pages | People pages |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| `caltech-cms` | Caltech | Department of Computing + Mathematical Sciences | 32 | 21 | 6 | 2 | 9 | 28 | 11 | 14 |
-| `caltech-bbe` | Caltech | Division of Biology and Biological Engineering | 59 | 10 | 8 | 5 | 43 | 30 | 22 | 36 |
-| `caltech-pma` | Caltech | Division of Physics, Mathematics and Astronomy | 49 | 28 | 0 | 0 | 30 | 49 | 0 | 1 |
+| `caltech-cms` | Caltech | Department of Computing + Mathematical Sciences | 32 | 21 | 8 | 4 | 9 | 28 | 11 | 14 |
+| `caltech-bbe` | Caltech | Division of Biology and Biological Engineering | 59 | 10 | 10 | 6 | 43 | 30 | 22 | 36 |
+| `caltech-pma` | Caltech | Division of Physics, Mathematics and Astronomy | 49 | 28 | 1 | 1 | 30 | 49 | 0 | 1 |
 | `caltech-eas` | Caltech | Division of Engineering and Applied Science | 55 | 55 | 0 | 0 | 0 | 46 | 0 | 1 |
 | `caltech-gps` | Caltech | Division of Geological and Planetary Sciences | 17 | 21 | 0 | 0 | 7 | 17 | 0 | 0 |
 | `caltech-hss` | Caltech | Division of the Humanities and Social Sciences | 11 | 13 | 0 | 0 | 8 | 11 | 0 | 0 |
-| `ucla-cs` | UCLA | Department of Computer Science | 40 | 0 | 12 | 6 | 13 | 0 | 22 | 18 |
+| `ucla-cs` | UCLA | Department of Computer Science | 40 | 0 | 13 | 7 | 13 | 0 | 22 | 18 |
 | `ucla-ece` | UCLA | Department of Electrical and Computer Engineering | 0 | 0 | 0 | 0 | 0 | 0 | 41 | 0 |
 | `ucla-bioengineering` | UCLA | Department of Bioengineering | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ucla-mae` | UCLA | Department of Mechanical and Aerospace Engineering | 35 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -34,9 +34,9 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 | `ucla-physics-astronomy` | UCLA | Department of Physics and Astronomy | 59 | 25 | 0 | 0 | 59 | 0 | 0 | 0 |
 | `ucla-statistics` | UCLA | Department of Statistics and Data Science | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | `ucla-luskin` | UCLA | Luskin School of Public Affairs — Research Centers | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `usc-cs` | USC | Thomas Lord Department of Computer Science | 43 | 102 | 0 | 0 | 42 | 0 | 24 | 29 |
-| `usc-isi` | USC | Information Sciences Institute (ISI) | 14 | 0 | 3 | 3 | 5 | 0 | 14 | 11 |
-| `usc-bme` | USC | Alfred E. Mann Department of Biomedical Engineering | 21 | 5 | 0 | 0 | 21 | 0 | 11 | 16 |
+| `usc-cs` | USC | Thomas Lord Department of Computer Science | 43 | 102 | 5 | 2 | 42 | 0 | 24 | 29 |
+| `usc-isi` | USC | Information Sciences Institute (ISI) | 14 | 0 | 4 | 4 | 5 | 0 | 14 | 11 |
+| `usc-bme` | USC | Alfred E. Mann Department of Biomedical Engineering | 21 | 5 | 6 | 3 | 21 | 0 | 11 | 16 |
 | `usc-ece` | USC | Ming Hsieh Department of Electrical and Computer Engineering | 45 | 17 | 0 | 0 | 45 | 0 | 0 | 0 |
 | `usc-ict` | USC | Institute for Creative Technologies (ICT) | 17 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | `usc-chemistry` | USC | Department of Chemistry | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -49,7 +49,7 @@ Region: **Los Angeles (`los-angeles`)**, rank 3 in `data/regions.csv` (Los Angel
 | `hmc-cs` | Harvey Mudd College | Department of Computer Science | 15 | 3 | 0 | 0 | 15 | 0 | 0 | 0 |
 | `chapman-fowler-engineering` | Chapman University | Fowler School of Engineering | 0 | 0 | 0 | 0 | 0 | 0 | 17 | 0 |
 | `cedars-sinai-research-labs` | Cedars-Sinai Medical Center | Research Laboratories | 185 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `hmri-pasadena` | Huntington Medical Research Institutes | Research Laboratories | 6 | 0 | 0 | 0 | 0 | 0 | 6 | 6 |
+| `hmri-pasadena` | Huntington Medical Research Institutes | Research Laboratories | 6 | 0 | 2 | 2 | 0 | 0 | 6 | 6 |
 | `nasa-jpl` | NASA / Caltech | Jet Propulsion Laboratory (JPL) — Science Division | 20 | 0 | 0 | 0 | 0 | 0 | 20 | 20 |
 
 ## Blocked / unresolved sources (honestly recorded, never bypassed)

@@ -220,13 +220,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "The UCLA Connection Lab is designed to provide an environment that will support advanced research in technologies at the forefront of all things regarding connectivity.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 10,
+      "member_breakdown": "6 Leadership/Faculty (Leonard Kleinrock, Yehuda Afek, Steve Crocker, Songwu Lu, Rafail Ostrovsky, Vassilis Zikas), 4 Students (Rustem Can Aygun, Aditya Nagachandra, Chloe Tsai, Jason Huan)",
       "members_page_url": "https://uclaconnectionlab.org/about/our-people/",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://www.cs.ucla.edu/research-labs/",
-      "notes": "People page cached; member_count left null pending verified current-only roster count (alumni excluded)."
+      "notes": "People page cached; member_count left null pending verified current-only roster count (alumni excluded). Current-only roster eye-verified on 2026-12-30 from Connection Lab People page (10 members; small lab)."
     },
     {
       "id": "ucla-cs-milos-ercegovac",
