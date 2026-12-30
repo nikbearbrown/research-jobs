@@ -20,26 +20,26 @@
       "lab_website": "https://www.covert.stanford.edu/",
       "location": "Stanford, CA",
       "phone": null,
-      "admin_name": null,
+      "admin_name": "Kimberly Chin",
       "admin_email": null,
       "research_summary": "Our focus is on building computational models of complex biological processes, and using these models to guide an experimental program.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 14,
+      "member_breakdown": "1 PI, 1 postdoc, 7 PhD students, 1 undergraduate, 3 research/lab staff, 1 admin",
       "members_page_url": "https://www.covert.stanford.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/markus-covert",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Current-only roster eye-verified on 2026-12-30 (PI included, alumni excluded)."
     },
     {
       "id": "stanford-bioengineering-russ-b-altman",
-      "kind": "faculty-no-lab",
-      "lab_name": null,
+      "kind": "research-lab",
+      "lab_name": "Altman Lab",
       "pi_name": "Russ B. Altman",
       "pi_title": null,
       "pi_email": "Russ.Altman@stanford.edu",
       "accepting_grad_students": null,
-      "lab_website": null,
+      "lab_website": "https://helix.stanford.edu/",
       "location": "Stanford, CA",
       "phone": null,
       "admin_name": null,
@@ -51,7 +51,7 @@
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/russ-altman",
-      "notes": "No explicit Lab Website linked on Stanford Bioengineering faculty profile."
+      "notes": "No explicit Lab Website linked on Stanford Bioengineering faculty profile. Also affiliated with Stanford Department of Genetics."
     },
     {
       "id": "stanford-bioengineering-kwabena-boahen",
@@ -111,13 +111,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Jennifer Cochran is the Addie and Al Macovski Professor of Bioengineering and, by courtesy, of Chemical Engineering.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 13,
+      "member_breakdown": "1 PI, 2 scientists, 9 graduate students, 1 undergraduate",
       "members_page_url": "https://cochranlab.stanford.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/jennifer-cochran",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Current-only roster eye-verified on 2026-12-30 (PI included, alumni excluded)."
     },
     {
       "id": "stanford-bioengineering-karl-deisseroth",
@@ -243,13 +243,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Michael Lin, MD PhD, is Professor of Neurobiology and Bioengineering, and by courtesy, Chemical and Systems Biology.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 9,
+      "member_breakdown": "1 PI, 4 postdocs, 3 graduate students, 1 research assistant",
       "members_page_url": "https://linlab.stanford.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/michael-lin",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Current-only roster eye-verified on 2026-12-30 (PI included, alumni excluded)."
     },
     {
       "id": "stanford-bioengineering-joshua-makower",
@@ -353,13 +353,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Annelise E.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 14,
+      "member_breakdown": "1 PI, 4 staff scientists, 1 postdoc, 1 research engineer, 2 research professionals, 4 research assistants, 1 research intern",
       "members_page_url": "https://barronlabd10.sites.stanford.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/annelise-barron",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Current-only roster eye-verified on 2026-12-30 (PI included, alumni excluded)."
     },
     {
       "id": "stanford-bioengineering-lacramioara-bintu",
@@ -491,7 +491,7 @@
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/polly-fordyce",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Also affiliated with Chan Zuckerberg Biohub San Francisco."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Also affiliated with Chan Zuckerberg Biohub San Francisco. Also affiliated with Stanford Department of Genetics."
     },
     {
       "id": "stanford-bioengineering-jin-hyung-lee",
@@ -521,21 +521,21 @@
       "lab_name": "Liphardt Lab",
       "pi_name": "Jan Liphardt",
       "pi_title": "Associate Professor of Bioengineering",
-      "pi_email": null,
+      "pi_email": "jan.liphardt@stanford.edu",
       "accepting_grad_students": null,
       "lab_website": "http://liphardtlab.stanford.edu/",
       "location": "Stanford, CA",
       "phone": null,
-      "admin_name": null,
-      "admin_email": null,
+      "admin_name": "Lauren Miller",
+      "admin_email": "lamiller@stanford.edu",
       "research_summary": null,
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 8,
+      "member_breakdown": "1 PI, 1 postdoc, 3 graduate students, 2 research associates, 1 lab administrator",
       "members_page_url": "http://liphardtlab.stanford.edu/people.html",
       "join_page_url": "http://liphardtlab.stanford.edu/positions.html",
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/jan-liphardt",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Current-only roster eye-verified on 2026-12-30 (PI included, alumni excluded)."
     },
     {
       "id": "stanford-bioengineering-emma-lundberg",
@@ -711,7 +711,7 @@
       "join_page_url": "https://www.hl-lab.org/open-positions",
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/rogelio-hernandez-lopez",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Also affiliated with Chan Zuckerberg Biohub San Francisco."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Also affiliated with Chan Zuckerberg Biohub San Francisco. Also affiliated with Stanford Department of Genetics."
     },
     {
       "id": "stanford-bioengineering-vayu-hill-maini",
@@ -785,21 +785,21 @@
       "lab_name": "Thiam Lab",
       "pi_name": "Hawa Racine Thiam",
       "pi_title": "Contact",
-      "pi_email": null,
+      "pi_email": "hrthiam@stanford.edu",
       "accepting_grad_students": null,
       "lab_website": "https://sites.google.com/stanford.edu/hrthiamlab/home",
       "location": "Stanford, CA",
       "phone": null,
-      "admin_name": null,
-      "admin_email": null,
+      "admin_name": "Brandon Seale",
+      "admin_email": "bseale@stanford.edu",
       "research_summary": null,
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 13,
+      "member_breakdown": "1 PI, 4 postdocs, 7 PhD students, 1 admin",
       "members_page_url": "https://sites.google.com/stanford.edu/hrthiamlab/our-team",
       "join_page_url": "https://sites.google.com/stanford.edu/hrthiamlab/open-positions",
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/hawa-racine-thiam",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Also affiliated with Chan Zuckerberg Biohub San Francisco."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Also affiliated with Chan Zuckerberg Biohub San Francisco. Current-only roster eye-verified on 2026-12-30 (PI included, alumni excluded)."
     },
     {
       "id": "stanford-bioengineering-mark-a-skylar-scott",
@@ -859,13 +859,13 @@
       "admin_name": null,
       "admin_email": null,
       "research_summary": "Professor Swartz received his first lessons in resourcefulness and persistence growing up on a farm in South Dakota.",
-      "member_count": null,
-      "member_breakdown": null,
+      "member_count": 4,
+      "member_breakdown": "1 PI, 1 postdoc, 2 life science research professionals",
       "members_page_url": "https://swartzbiotechnologylab.sites.stanford.edu/people",
       "join_page_url": null,
       "join_notes": null,
       "profile_url": "https://bioengineering.stanford.edu/people/james-swartz",
-      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified."
+      "notes": "Collected from official Stanford Bioengineering faculty profile (2026-12-30); explicit Lab Website link verified. Current-only roster eye-verified on 2026-12-30 (PI included, alumni excluded)."
     }
   ],
   "non_lab_people": []

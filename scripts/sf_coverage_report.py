@@ -21,6 +21,7 @@ def main():
     institutions = sorted({r["parent"] for r in t_rows})
     attempted = [r for r in t_rows if r["status"] in ("partial", "done")]
     remaining = [r for r in t_rows if r["status"] == "todo"]
+    blocked = [r for r in t_rows if r["status"] == "blocked"]
 
     errors = []
     all_labs = []
@@ -90,12 +91,12 @@ def main():
     pct_known = (100.0 * tot_known / tot_labs) if tot_labs else 0.0
 
     md = [
-        "# SF Bay Area Region Coverage Report — Batch 1 (2026-12-30)",
+        "# SF Bay Area Region Coverage Report — Batches 1–2 (2026-12-30)",
         "",
         "- **Region:** `sf-bay-area` (Rank 4 — Nine-county Bay Area)",
         "- **Owner:** Gronk",
         "- **Branch / PR:** `gronk/sf-bay-area-batch1` (claim PR #5 `gronk/claim-sf-bay-area`)",
-        f"- **Targets catalogued:** {len(t_rows)} targets across {len(institutions)} institutions ({len(attempted)} attempted / partial, {len(remaining)} todo)",
+        f"- **Targets catalogued:** {len(t_rows)} targets across {len(institutions)} institutions ({len(attempted)} attempted / partial, {len(blocked)} blocked, {len(remaining)} todo)",
         f"- **Verified research labs:** {tot_labs} (plus {tot_core} core facilities and {tot_fnolab} `faculty-no-lab` records)",
         f"- **Verified small labs (<=10 current members incl. PI):** {tot_small}",
         f"- **Known size:** {tot_known}/{tot_labs} ({pct_known:.1f}%)",
@@ -114,8 +115,10 @@ def main():
         "## Notes & next priority",
         "",
         "- Strict Boston schema enforced: centers, clinical studies, fundraising campaigns, and non-lab faculty are excluded from `research-lab` counts.",
-        "- All 23 Buck Institute current-only rosters were eye-verified from official `CURRENT LAB MEMBERS` sections (14 verified small labs <=10).",
-        "- Next batch priority: `stanford-cs`, `stanford-ee`, `stanford-chemistry`, `stanford-biology`, `berkeley-chemistry`, `berkeley-mcb`, `berkeley-bioengineering`, `ucsf-bioengineering-therapeutic-sciences`, `gladstone-institutes`, `arc-institute`, `cz-biohub-sf`, and national labs (`lbnl-*`, `slac-research`, `llnl-research`, `nasa-ames`).",
+        "- 58 current-only rosters eye-verified across Buck Institute (23), Stanford Bioengineering (7), Berkeley EECS (2), UCSF Biochemistry & Biophysics (10), and UCSF Microbiology & Immunology (16) -> 36 verified small labs (<=10 current members incl. PI, alumni excluded).",
+        "- Cross-appointment deduplication enforced across Stanford/Berkeley/UCSF/Gladstone/BCHSI/CZ Biohub/Arc (99+ cross-appointed entries merged with affiliation notes; 75 non-Bay-Area CZ Biohub investigators excluded).",
+        "- Blocked sources recorded (not bypassed): `stanford-med-dbds` (WAF bot challenge `One moment, please...`). National labs (`lbnl-*`, `slac-research`, `llnl-research`, `nasa-ames`) probed — top pages list broad DOE/NASA divisions rather than PI-led lab directories.",
+        "- Next batch priority: discover People/Join pages and eye-verify current-only rosters for batch-2 lab websites (Stanford Biology/ME/EE/Chem/Genetics, Berkeley ME/BioE/Chem/MCB, UCSF BTS/CMP/BCHSI, Gladstone, CZ Biohub, Arc), plus remaining physics/statistics/regional targets (`stanford-physics`, `stanford-statistics`, `berkeley-physics`, `berkeley-statistics`, `sjsu-cs`, `scu-engineering`, `sfsu-biology`, `usf-cs`, `seti-institute`, `smith-kettlewell`).",
     ]
 
     out_file = OUT_DIR / "sf-bay-area-coverage.md"
