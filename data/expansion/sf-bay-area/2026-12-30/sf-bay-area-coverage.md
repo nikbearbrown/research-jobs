@@ -5,36 +5,36 @@
 - **Branch / PR:** `gronk/sf-bay-area-batch1` (claim PR #5 `gronk/claim-sf-bay-area`)
 - **Targets catalogued:** 40 targets across 19 institutions (21 attempted / partial, 1 blocked, 18 todo)
 - **Verified research labs:** 625 (plus 2 core facilities and 328 `faculty-no-lab` records)
-- **Verified small labs (<=10 current members incl. PI):** 37
-- **Known size:** 58/625 (9.3%)
-- **PI emails:** 215 | **Admin contacts:** 53 | **Join pages:** 45 | **People pages:** 90 | **Dated openings:** 0
+- **Verified small labs (<=10 current members incl. PI):** 78
+- **Known size:** 144/625 (23.0%)
+- **PI emails:** 271 | **Admin contacts:** 53 | **Join pages:** 162 | **People pages:** 405 | **Dated openings:** 0
 
 ## Per-source breakdown
 
 | Source ID | Institution | Research Labs | Core | Faculty-no-lab | Small (<=10) | Known Size | PI Emails | Admins | Join Pages | People Pages |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | `stanford-cs` | Stanford University | 8 | 0 | 61 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `stanford-ee` | Stanford University | 12 | 0 | 48 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `stanford-ee` | Stanford University | 12 | 0 | 48 | 3 | 4 | 2 | 0 | 5 | 9 |
 | `stanford-bioengineering` | Stanford University | 28 | 0 | 11 | 3 | 7 | 6 | 3 | 7 | 20 |
-| `stanford-me` | Stanford University | 24 | 0 | 14 | 0 | 0 | 2 | 0 | 0 | 0 |
-| `stanford-chemistry` | Stanford University | 23 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `stanford-biology` | Stanford University | 42 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `stanford-med-genetics` | Stanford University | 43 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `stanford-me` | Stanford University | 24 | 0 | 14 | 2 | 6 | 8 | 0 | 8 | 19 |
+| `stanford-chemistry` | Stanford University | 23 | 0 | 4 | 3 | 5 | 5 | 0 | 0 | 18 |
+| `stanford-biology` | Stanford University | 42 | 0 | 13 | 7 | 13 | 12 | 0 | 21 | 35 |
+| `stanford-med-genetics` | Stanford University | 43 | 0 | 8 | 0 | 3 | 3 | 0 | 3 | 14 |
 | `berkeley-eecs` | UC Berkeley | 19 | 0 | 0 | 1 | 2 | 0 | 0 | 2 | 6 |
-| `berkeley-bioengineering` | UC Berkeley | 38 | 0 | 4 | 0 | 0 | 42 | 0 | 0 | 0 |
-| `berkeley-me` | UC Berkeley | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `berkeley-chemistry` | UC Berkeley | 49 | 0 | 2 | 0 | 0 | 51 | 0 | 0 | 0 |
-| `berkeley-mcb` | UC Berkeley | 74 | 0 | 43 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `berkeley-bioengineering` | UC Berkeley | 38 | 0 | 4 | 4 | 8 | 42 | 0 | 10 | 24 |
+| `berkeley-me` | UC Berkeley | 32 | 0 | 0 | 4 | 6 | 5 | 0 | 7 | 25 |
+| `berkeley-chemistry` | UC Berkeley | 49 | 0 | 2 | 3 | 7 | 51 | 0 | 8 | 36 |
+| `berkeley-mcb` | UC Berkeley | 74 | 0 | 43 | 5 | 14 | 9 | 0 | 15 | 48 |
 | `ucsf-biochemistry-biophysics` | UCSF | 19 | 2 | 10 | 7 | 10 | 31 | 4 | 5 | 19 |
-| `ucsf-bioengineering-therapeutic-sciences` | UCSF | 18 | 0 | 7 | 0 | 0 | 2 | 0 | 0 | 0 |
-| `ucsf-cellular-molecular-pharmacology` | UCSF | 10 | 0 | 15 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `ucsf-bioengineering-therapeutic-sciences` | UCSF | 18 | 0 | 7 | 2 | 3 | 3 | 0 | 8 | 18 |
+| `ucsf-cellular-molecular-pharmacology` | UCSF | 10 | 0 | 15 | 1 | 2 | 1 | 0 | 3 | 5 |
 | `ucsf-microbiology-immunology` | UCSF | 22 | 0 | 19 | 12 | 16 | 39 | 2 | 7 | 22 |
-| `ucsf-bchsi` | UCSF | 47 | 0 | 63 | 0 | 0 | 0 | 0 | 0 | 0 |
-| `gladstone-institutes` | Gladstone Institutes | 28 | 0 | 6 | 0 | 0 | 34 | 24 | 0 | 0 |
+| `ucsf-bchsi` | UCSF | 47 | 0 | 63 | 5 | 5 | 5 | 0 | 12 | 20 |
+| `gladstone-institutes` | Gladstone Institutes | 28 | 0 | 6 | 0 | 0 | 34 | 24 | 1 | 6 |
 | `buck-institute` | Buck Institute for Research on Aging | 24 | 0 | 0 | 14 | 23 | 8 | 20 | 24 | 23 |
-| `cz-biohub-sf` | Chan Zuckerberg Biohub San Francisco | 58 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| `cz-biohub-sf` | Chan Zuckerberg Biohub San Francisco | 58 | 0 | 0 | 2 | 10 | 7 | 0 | 16 | 38 |
 | `arc-institute` | Arc Institute | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | **21 sources** | **625** | **2** | **328** | **37** | **58** | **215** | **53** | **45** | **90** |
+| **Total** | **21 sources** | **625** | **2** | **328** | **78** | **144** | **271** | **53** | **162** | **405** |
 
 ## Notes & next priority
 
