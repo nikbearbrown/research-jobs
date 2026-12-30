@@ -1,0 +1,167 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:46:59.212386+00:00",
+  "note": "Existing Washington-Baltimore baseline pages re-read for organization identity, freshness, roster counts, or join routes. Suggestions only; source records are not rewritten. Previously blocked UMD hosts were not re-probed.",
+  "urls": [
+    {
+      "url": "https://www.janelia.org/lab/hermundstad-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "729c7549ea34bb9e1f74d4aace9f705311d4ac60d746ed79e716c7fb839fb796",
+      "excerpt": "Hermundstad Lab | Janelia Research Campus | Skip to main content | Main Menu (Mobile)- Block | Search Janelia | Our Research | Group Leaders | Janelia Labs | Project & Support Teams | Tools & Data | Conferences & Workshops | Students & Postdocs at Janelia | Main Menu - Block"
+    },
+    {
+      "url": "https://www.janelia.org/lab/stringer-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4553127eacea7df91182d23cd7b097016c3eb7804ad44e9ca321c42e49c31959",
+      "excerpt": "Stringer Lab | Janelia Research Campus | Skip to main content | Main Menu (Mobile)- Block | Search Janelia | Our Research | Group Leaders | Janelia Labs | Project & Support Teams | Tools & Data | Conferences & Workshops | Students & Postdocs at Janelia | Main Menu - Block"
+    },
+    {
+      "url": "https://www.janelia.org/lab/betzig-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c4ded56ad5bd940237081c0a1f441cbfc902db7cb4012ab4ae941dd33e517821",
+      "excerpt": "Betzig Lab | Janelia Research Campus | Skip to main content | Main Menu (Mobile)- Block | Search Janelia | Our Research | Group Leaders | Janelia Labs | Project & Support Teams | Tools & Data | Conferences & Workshops | Students & Postdocs at Janelia | Main Menu - Block"
+    },
+    {
+      "url": "https://www.janelia.org/lab/rubin-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "458d85475f05e4bddeba24c66c55b32b5e09f633bb302d57a853383f621916be",
+      "excerpt": "Rubin Lab | Janelia Research Campus | Skip to main content | Main Menu (Mobile)- Block | Search Janelia | Our Research | Group Leaders | Janelia Labs | Project & Support Teams | Tools & Data | Conferences & Workshops | Students & Postdocs at Janelia | Main Menu - Block"
+    },
+    {
+      "url": "https://www.janelia.org/lab/hess-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a81d4f8d50e9db03a17df8d3445f67be681d83fd350130615cac615405b94d30",
+      "excerpt": "Hess Lab | Janelia Research Campus | Skip to main content | Main Menu (Mobile)- Block | Search Janelia | Our Research | Group Leaders | Janelia Labs | Project & Support Teams | Tools & Data | Conferences & Workshops | Students & Postdocs at Janelia | Main Menu - Block"
+    },
+    {
+      "url": "https://www.janelia.org/lab/shroff-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "37128ea6f61f8332729716c4c88ba890c7810404a9a3e57f180ccbcb113ac5c3",
+      "excerpt": "Shroff Lab | Janelia Research Campus | Skip to main content | Main Menu (Mobile)- Block | Search Janelia | Our Research | Group Leaders | Janelia Labs | Project & Support Teams | Tools & Data | Conferences & Workshops | Students & Postdocs at Janelia | Main Menu - Block"
+    },
+    {
+      "url": "https://www.janelia.org/lab/lippincott-schwartz-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a7a7fbb422a88706ae06c7f542acf4a9e610452c568d8772373d68ad8328f5bc",
+      "excerpt": "Lippincott-Schwartz Lab | Janelia Research Campus | Skip to main content | Main Menu (Mobile)- Block | Search Janelia | Our Research | Group Leaders | Janelia Labs | Project & Support Teams | Tools & Data | Conferences & Workshops | Students & Postdocs at Janelia | Main Menu - Block"
+    },
+    {
+      "url": "https://engineering.jhu.edu/faculty/adam-charles/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "4d1495046897e746bf416a30aeb983ee294d554bb1726434016fee41c959c765",
+      "excerpt": "Adam Charles - Johns Hopkins Whiting School of Engineering | Skip to main content | Skip to site alert | Secondary Navigation | About | Engineering Departments | Faculty Directory | News | Events | JHU Engineering Magazine | Menu | ﻿"
+    },
+    {
+      "url": "https://engineering.jhu.edu/faculty/alexis-battle/",
+      "status": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://engineering.jhu.edu/faculty/alexis-battle/\", waiting until \"networkidle\"\n",
+      "method": "playwright",
+      "error": "playwright-error: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://engineering.jhu.edu/faculty/alexis-battle/\", waiting until \"networkidle\"\n",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://engineering.jhu.edu/faculty/feilim-mac-gabhann/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "261d4e3b011e7864d09b0823e0fdb4313619cfe3bc2203a469bb9363cebd9970",
+      "excerpt": "Feilim Mac Gabhann - Johns Hopkins Whiting School of Engineering | Skip to main content | Skip to site alert | Secondary Navigation | About | Engineering Departments | Faculty Directory | News | Events | JHU Engineering Magazine | Menu | ﻿"
+    },
+    {
+      "url": "https://elisseefflab.jhu.edu/principal-investigator/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6023b1fbe02a2daa9e5d6cfea1979c5ee2a20db2a9ba8302c185b41c7781a7c7",
+      "excerpt": "Principal Investigator – Elisseeff Lab | Toggle navigation | About | PI | Research | Publications | People | Contact | PRINCIPAL INVESTIGATOR | Jennifer H. Elisseeff, PhD | Morton Goldberg Professor | Wilmer Eye Institute and Biomedical Engineering, Translational Tissue Engineering Center, Board of Maryland’s Technology Development Corporation (TEDCO)"
+    },
+    {
+      "url": "https://www.bme.jhu.edu/people/faculty/jordan-j-green/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "acb3aa474993f1f006d26efbaaa2c6c5dd58ccee2375fafb70db83543f60b800",
+      "excerpt": "Jordan J. Green - Johns Hopkins Biomedical Engineering | Skip to Content | Whiting School of Engineering | Johns Hopkins School of Medicine | Johns Hopkins Biomedical Engineering | Engineering | the | Future of Medicine | Apply | Prospective Students | Parents | Alumni"
+    },
+    {
+      "url": "https://thecullenlab.org/research/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c611b92dbe90a40823d200215edf26abc5f1fb2942772632c2a0f3b1829f7ddc",
+      "excerpt": "RESEARCH - Cullen Lab | Skip to content | HOME | PEOPLE | RESEARCH | PUBLICATIONS | NEWS & EVENTS | CURRENT NEWS | NEWS ARCHIVE | LAB PHOTOS | OPPORTUNITIES | Cullen Lab"
+    },
+    {
+      "url": "https://engineering.jhu.edu/faculty/michael-beer/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "39bcbdeabe3b6b23c6736933cfe31d9802aea1d623785a2846229fd4dc0f44a7",
+      "excerpt": "Michael Beer - Johns Hopkins Whiting School of Engineering | Skip to main content | Skip to site alert | Secondary Navigation | About | Engineering Departments | Faculty Directory | News | Events | JHU Engineering Magazine | Menu | ﻿"
+    },
+    {
+      "url": "https://pssg.cs.umd.edu/research",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a049d74d76f3b4a552b3670b8d8b8ae86fcc784fcfe412e7d3eaca2b3aff818e",
+      "excerpt": "Parallel Software and Systems Group | Skip links | Skip to primary navigation | Skip to content | Skip to footer | About | Research | Publications | Software | Blog | Team | Toggle menu"
+    },
+    {
+      "url": "https://zaoxing.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9a3690abb9c25d2790232e62cf6a0769486850425d652a96bed996b412a78547",
+      "excerpt": "Alan Zaoxing Liu - Homepage - University of Maryland | Future-Proof, Trustworthy AI Systems | Alan Liu | FrootLab | Publications | Teaching | Service | Projects | Funding | ◐ | ☀ | ☾"
+    },
+    {
+      "url": "https://furong-huang.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "33f4376f8d10e975545815736716702100b888621e946fc361fdd5c53351251c",
+      "excerpt": "Furong Huang — Machine learning and collective intelligence | Skip to content | Home | Research | Publications | People | News | Blog | Teaching | CV | Menu | ⌄"
+    },
+    {
+      "url": "https://smartlab.cs.umd.edu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "96a7ad0d380df7ea311d1cde8e3835b854e3e21d679e49ebade6e9aaa3aebac8",
+      "excerpt": "Home | Small Artifacts Lab | Research | People | News | Workshops | Generative AI to Advance Multisensory Interfaces@UIST26 | Future Paradigms for Sustainable Making@UIST23 | Gallery | Opportunities | Welcome to the Small Artifacts Lab, a.k.a. SMART Lab. | We advance interactive technologies by designing, prototyping, and evaluating novel embodied artifacts that are personal, intelligent, and ofte"
+    },
+    {
+      "url": "https://ragslab.ai",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6fcfd7cacf797ef62a64aebc9bf96c62f506470ee303f710d05cc8222255cbb9",
+      "excerpt": "RAGS Lab | Skip to main content | RAGS Lab | Research | People | Publications | Teaching | Collaborate | Resilient AI and | Grounded Sensing Lab | We study perception, reasoning, and learning in uncertain, changing environments. | Research"
+    },
+    {
+      "url": "https://combine-lab.github.io/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "78874ca67a1ec4c1db691c7d8ca22013c548b40be9900564d874891de251b6df",
+      "excerpt": "COMBINE-lab - Home | COMBINE-lab | Research | Publications | Resources | Team | Blog | Contact | We build methods and tools for analyzing high-throughput genomics data, with a focus on transcriptomics, single-cell assays, sequence indexing, and scalable inference. | Research areas | Software | Team"
+    }
+  ]
+}

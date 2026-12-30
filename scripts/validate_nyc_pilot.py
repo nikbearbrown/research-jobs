@@ -53,6 +53,8 @@ NYC_SOURCES = [
     "hunter-chemistry",
     "weill-cornell-radiation-oncology",
     "icahn-regenerative-biology",
+    "icahn-neuroscience",
+    "einstein-molecular-pharmacology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -276,6 +278,8 @@ def main() -> int:
             "hunter-chemistry-",
             "weill-cornell-radiation-oncology-",
             "icahn-regenerative-biology-",
+            "icahn-neuroscience-",
+            "einstein-molecular-pharmacology-",
         )
         prior = [l for l in labs if not l["id"].startswith(nyc_prefixes)]
         if len(prior) != BASELINE_LABS:

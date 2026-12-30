@@ -1,0 +1,143 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T01:48:18.579306+00:00",
+  "note": "Linked official lab or faculty pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://www.thebondlab.com/team",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3de6307da07caacac65200770bfffc3eb4766c20c80ce0a4d878bf8f81362ceb",
+      "excerpt": "Team — Bond Lab | 0 | Skip to Content | Bond Lab | Home | Research | Team | Publications | Allison | News | Contact Us | Open Menu"
+    },
+    {
+      "url": "https://www.denisecailab.com/team",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "16d1af0d486a386072d70740bdf14c29a4a305d1dc3ee94f7ea7210a4352013c",
+      "excerpt": "Team — Cai Lab | 0 | Skip to Content | Research | Team | Publications | Denise | Philosophy | Community | Secondary Nav | Tools & Resources | Funding"
+    },
+    {
+      "url": "https://www.elahilab.com/fanny-elahi",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fdeb7e1bb471d18066989cd5a8f69094cf114a1601c014d483fe2071bec39eb6",
+      "excerpt": "Fanny Elahi, MD PhD — Elahi Lab | 0 | Skip to Content | Studies | Science | What We Do | Publications | Media | Funding | About | Team | Director"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/holstein-lab/meet-the-team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "f7faa120b484196cac392af33d3f19fa941ee9ccb421885e92d8a649a7e0f932",
+      "excerpt": "Meet the Team | Holstein Laboratory | Menu | Skip to content | Menu | Holstein Laboratory | Research | Vestibulo-autonomic pathways | Age-related Changes in the Vestibular System | Studies of the peripheral vestibular system | Parkinson’s Disease | Meet the Team | Holstein Laboratory"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/roussos-lab/lab-members/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ba621a091636efe94921b9d6d76b9c85dcef794db2a2462e68020536290d2500",
+      "excerpt": "Lab Members | The Roussos Lab | The Roussos Lab | Home | Projects | Publications | Lab Members | Resources | Biography | Awards & Honors | Funding | Open Positions | Contact Us"
+    },
+    {
+      "url": "https://www.victor-lab.com/lab-members",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "32f2e1983e4e7972a001e747c81c404a82d338cb83d770792bbd02d6ab713e9d",
+      "excerpt": "Lab Members — Victor lab | 0 | Skip to Content | Victor lab | Research | Lab Members | Core Values | Publications | Beyond the Bench | Work with Us | Join our team | Open Menu"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/mcalpinelab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "741215c8d6b02113319d3ea0147c1956e6df3c364d35dcf1395db957d768104c",
+      "excerpt": "Team - McAlpine Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Research | Team | Publications | Lab news | Select Page | Team | Cameron McAlpine, PhD | Associate Professor"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/panagiotakoslab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "fb6b736309f76fa3aef0023f50951b0eac5c38b5054692b70029e7fd12684935",
+      "excerpt": "Team - Panagiotakos Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Research | Team | Publications | News | Select Page | Meet our Team | Georgia Panagiotakos, PhD | Principal Investigator/Associate Professor"
+    },
+    {
+      "url": "https://radulesculab.org/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "df2da4d9b8c5a282134fd60bcfa304e6c85d9500fad2d8e730a7f1f6943d3f51",
+      "excerpt": "Current Team | Radulescu Lab | Publications | Research | Mission & Values | People | Current Team | Alumni | News | Get Involved | Contact | Current Team | Principal Investigator"
+    },
+    {
+      "url": "http://www.crarylab.org/team-3-2-1-1",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "30dc30b2625d997390aec35e7623453a4ecb75a21455b1782adca6aaae13c1f8",
+      "excerpt": "Team — CRARY LAB | 0 | Skip to Content | CRARY LAB | Basic Research | Translational Research | Team | Contact | Donate | Open Menu | Close Menu | CRARY LAB"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/enamoradolab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "256049162d19584e85934e5799761400b30095a0e49b8496fe918023200a4c3c",
+      "excerpt": "Team - Enamorado Laboratory | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Team | Publications | News | Select Page | Meet Our Team | Michel Enamorado, PhD | Assistant Professor, Department of Dermatology | Assistant Professor, The Friedman Brain Institute | Assistant Professor, Precision Immunology Institute | Assistant Professor, Mark Lebwohl Center for Neuroinflamma"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/xulab/people/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ac46983bbd4c61fad440a72c0362067edf730ecc5322903ba011096649e63763",
+      "excerpt": "People | Xu Lab | Menu | Skip to content | Menu | Home | PROJECTS | Publications | People | Positions | Protocols | News | Gallery"
+    },
+    {
+      "url": "https://pintolab.mssm.edu/team.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c0f7462a556bef35bf3b9484fe176c4dd6740e849b9263fc8cb1b67d45fe17e8",
+      "excerpt": "Pinto Lab - Team | Toggle navigation | PINTO LAB | HOME | PAPERS | TEAM | PARTICIPATE! | For Patients & Families | For Physicians | REDCap Referral Form | REDCap Data Entry | ASD Survey (New!)"
+    },
+    {
+      "url": "https://labs.icahn.mssm.edu/chen-lab/team/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7b071d1c98b41450430a44bb2234c465bdfef675c0286ed59aa1ec11550fc5e0",
+      "excerpt": "Team - Chen Lab | Icahn School of Medicine at Mount Sinai | Mount Sinai Today Blog | Home | Projects | Publications | Team | Resources | Select Page | Meet Our Team | Shu-Hsia Chen, PhD | Principal Investigator"
+    },
+    {
+      "url": "https://www.yasminhurdlab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "852d35630165ea3049b2d05cda060e5e12ddbc2f38d6458efe4cecccdb512239",
+      "excerpt": "Hurd Lab | Research | Team | Philosophy | Publications | Papers | Book | Press/Media | Resources | Contact | Get in touch | join the lab"
+    },
+    {
+      "url": "https://www.wulab.bio/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7a9dafc84c6fd0e3828ee4e8d1cd1caa9bc3e0f197ea971b7faef23e074d5110",
+      "excerpt": "Wu Lab | 0 | Skip to Content | Wu Lab | Team | Research | Publications | Fun | Contact | Join | Open Menu | Close Menu"
+    },
+    {
+      "url": "https://www.castellanolab.org/investigator",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1eb07b64b5a7d62ccbc9f5f0df12ec84f5a6d078dd63332430a159896ed4e727",
+      "excerpt": "About the PI — Castellano Laboratory | Home | Research | Projects | Approaches & Techniques | Publications | Team | Lab Members | About the PI | Alumni | News | Lab Updates"
+    }
+  ]
+}

@@ -53,6 +53,8 @@ NYC_SOURCES = [
     "hunter-chemistry",
     "weill-cornell-radiation-oncology",
     "icahn-regenerative-biology",
+    "icahn-neuroscience",
+    "einstein-molecular-pharmacology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -115,6 +117,8 @@ NYC_PREFIXES = (
     "hunter-chemistry-",
     "weill-cornell-radiation-oncology-",
     "icahn-regenerative-biology-",
+    "icahn-neuroscience-",
+    "einstein-molecular-pharmacology-",
 )
 
 
