@@ -1,0 +1,34 @@
+{
+  "source_id": "uw-madison-bacteriology",
+  "institution": "University of Wisconsin\u2013Madison",
+  "unit": "Department of Bacteriology",
+  "city": "Madison",
+  "checked_on": "2026-12-30",
+  "source_urls": [
+    "https://bact.wisc.edu/people/research-faculty/"
+  ],
+  "labs": [
+    {
+      "id": "uw-madison-bacteriology-department-of-bacteriology",
+      "kind": "research-lab",
+      "lab_name": "amadornoguez@wisc.edu",
+      "pi_name": "Department of Bacteriology",
+      "pi_title": null,
+      "pi_email": "daniel amador-noguez",
+      "accepting_grad_students": null,
+      "admin_name": null,
+      "admin_email": null,
+      "phone": null,
+      "location": null,
+      "lab_website": "Amador-Noguez Lab",
+      "members_page_url": null,
+      "member_count": null,
+      "member_breakdown": null,
+      "join_page_url": null,
+      "join_notes": null,
+      "research_summary": "https://bact.wisc.edu/people/research-faculty/",
+      "profile_url": "https://danlab.bact.wisc.edu/",
+      "notes": "Collected from https://bact.wisc.edu/people/research-faculty/."
+    }
+  ]
+}
