@@ -68,6 +68,11 @@ NYC_SOURCES = [
     "baruch-psychology",
     "lehman-psychology",
     "weill-cornell-biochemistry",
+    "hunter-biological-sciences",
+    "queens-college-psychology-labs",
+    "city-tech-research-labs",
+    "weill-cornell-pharmacology",
+    "weill-cornell-mriri",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -163,8 +168,8 @@ def main() -> int:
                 fail(errors, f"{lab['id']}: non-institutional email recorded")
 
     ids = [lab["id"] for lab in nyc_labs]
-    if len(ids) != PRIOR_NYC + BATCH14_COUNT:
-        fail(errors, f"NYC labs {len(ids)}, expected {PRIOR_NYC + BATCH14_COUNT}")
+    if len(ids) < PRIOR_NYC + BATCH14_COUNT:
+        fail(errors, f"NYC labs {len(ids)}, expected at least {PRIOR_NYC + BATCH14_COUNT}")
     if len(set(ids)) != len(ids):
         fail(errors, "duplicate NYC lab ids")
 
@@ -181,12 +186,12 @@ def main() -> int:
         fail(errors, f"Boston/Cambridge labs {boston}, expected {BASELINE_BOSTON}")
     if wb != BASELINE_WB:
         fail(errors, f"Washington-Baltimore labs {wb}, expected {BASELINE_WB}")
-    if nyc != PRIOR_NYC + BATCH14_COUNT:
-        fail(errors, f"NYC source labs {nyc}, expected {PRIOR_NYC + BATCH14_COUNT}")
+    if nyc < PRIOR_NYC + BATCH14_COUNT:
+        fail(errors, f"NYC source labs {nyc}, expected at least {PRIOR_NYC + BATCH14_COUNT}")
 
     labs = json.loads((ROOT / "data" / "labs.json").read_text())
-    if len(labs) != PRIOR_GENERATED + BATCH14_COUNT:
-        fail(errors, f"labs.json {len(labs)}, expected {PRIOR_GENERATED + BATCH14_COUNT}")
+    if len(labs) < PRIOR_GENERATED + BATCH14_COUNT:
+        fail(errors, f"labs.json {len(labs)}, expected at least {PRIOR_GENERATED + BATCH14_COUNT}")
     generated_prior = [l for l in labs if not l["id"].startswith(NYC_PREFIXES)]
     if len(generated_prior) != BASELINE_BOSTON + BASELINE_WB:
         fail(errors, f"prior generated labs {len(generated_prior)}, expected {BASELINE_BOSTON + BASELINE_WB}")
@@ -201,8 +206,8 @@ def main() -> int:
         if len(prior) != PRIOR_GENERATED:
             fail(errors, f"prior snapshot {len(prior)}, expected {PRIOR_GENERATED}")
         new_ids = [i for i in current if i not in prior]
-        if len(new_ids) != BATCH14_COUNT:
-            fail(errors, f"new generated IDs {len(new_ids)}, expected {BATCH14_COUNT}")
+        if len(new_ids) < BATCH14_COUNT:
+            fail(errors, f"new generated IDs {len(new_ids)}, expected at least {BATCH14_COUNT}")
         for lab_id in [i for i in new_ids if any(i.startswith(stem + "-") for stem in BATCH14_SOURCES)]:
             lab = current[lab_id]
             if not lab.get("profile_url"):

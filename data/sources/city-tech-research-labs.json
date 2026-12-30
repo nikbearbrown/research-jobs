@@ -1,0 +1,57 @@
+{
+ "id": "city-tech-research-labs",
+ "institution": "New York City College of Technology",
+ "unit": "Research centers and labs",
+ "city": "New York, NY",
+ "checked_on": "2026-12-30",
+ "listing_urls": [
+  "https://www.citytech.cuny.edu/research/centers-labs.aspx"
+ ],
+ "labs": [
+  {
+   "id": "city-tech-research-labs-akm-samsur-rahman",
+   "kind": "research-lab",
+   "lab_name": "Composite and Bio Materials Lab",
+   "pi_name": "Akm Samsur Rahman",
+   "pi_title": null,
+   "pi_email": null,
+   "accepting_grad_students": null,
+   "lab_website": "https://openlab.citytech.cuny.edu/cbml/",
+   "location": null,
+   "phone": null,
+   "admin_name": null,
+   "admin_email": null,
+   "research_summary": "Develops functional composite and biomaterials.",
+   "member_count": null,
+   "member_breakdown": null,
+   "members_page_url": null,
+   "join_page_url": null,
+   "join_notes": null,
+   "profile_url": "https://openlab.citytech.cuny.edu/cbml/",
+   "notes": "Official listing https://www.citytech.cuny.edu/research/centers-labs.aspx checked 2026-12-30. Recorded PI Akm Samsur Rahman from the official listing or the linked official page. Evidence read: Akm Samsur Rahman. Lab site recorded: https://openlab.citytech.cuny.edu/cbml/. Roster was not counted, so member_count stays null. No PI email was recorded. No lab-specific join page was recorded. accepting_grad_students is null. The lab page says Principal Investor and Director. That wording was kept as shown and was not treated as a separate title field."
+  },
+  {
+   "id": "city-tech-research-labs-masato-r-nakamura",
+   "kind": "research-lab",
+   "lab_name": "Energy and Environmental Simulation Laboratory",
+   "pi_name": "Masato R. Nakamura",
+   "pi_title": null,
+   "pi_email": "mnakamura@citytech.cuny.edu",
+   "accepting_grad_students": null,
+   "lab_website": "https://openlab.citytech.cuny.edu/eesl/",
+   "location": null,
+   "phone": null,
+   "admin_name": null,
+   "admin_email": null,
+   "research_summary": "Runs the Energy and Environmental Simulation Laboratory in Mechanical Engineering Technology.",
+   "member_count": null,
+   "member_breakdown": null,
+   "members_page_url": null,
+   "join_page_url": null,
+   "join_notes": null,
+   "profile_url": "https://openlab.citytech.cuny.edu/eesl/",
+   "notes": "Official listing https://www.citytech.cuny.edu/research/centers-labs.aspx checked 2026-12-30. Recorded PI Masato R. Nakamura from the official listing or the linked official page. Evidence read: Masato R. Nakamura. Lab site recorded: https://openlab.citytech.cuny.edu/eesl/. Roster was not counted, so member_count stays null. PI email mnakamura@citytech.cuny.edu is shown on an official page read. No lab-specific join page was recorded. accepting_grad_students is null. The lab page shows mnakamura@citytech.cuny.edu in a dated student instruction. No current opening was recorded from that instruction."
+  }
+ ],
+ "non_lab_people": []
+}

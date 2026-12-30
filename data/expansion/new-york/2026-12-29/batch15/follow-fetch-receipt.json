@@ -1,0 +1,455 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T04:14:27.907816+00:00",
+  "note": "Combined follow receipt rebuilt from cache and recorded fetch outcomes. Later follow runs had overwritten the live follow receipt. Pages were not refetched for this receipt.",
+  "urls": [
+    {
+      "url": "https://gerilab.weill.cornell.edu/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "2bf5a8df1e44f8d6d8194a7e71b873c807f071170a6fbd48807350df253d9444",
+      "excerpt": "Geri Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "http://www.blenislab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "38e28748612f2388b950b38d822525ac015eddfd70d3f27af12e43efe8d0d142",
+      "excerpt": "Blenis Lab | 0 | Skip to Content | Home | Research | People | Current Lab Members | Alumni | Publications | Lab Fun | News | Contact Us"
+    },
+    {
+      "url": "https://pleillab.org/",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "http://www.cornellpharmacology.org/faculty/labs/gudas/index.htm",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "075af1de767cb552e00464b66249de9db1e20955a43e2eb0d1631b3881adab67",
+      "excerpt": "Gudas Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://radiology.weill.cornell.edu/research/molecular-imaging-innovations-institute-mi3/moustafa-gabr-laboratory",
+      "status": "timeout",
+      "method": null,
+      "error": "timeout",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://gradschool.weill.cornell.edu/faculty/virginia-pascual",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "fa8e995056b0684d28313caa3387136da749f27992b93592480f4cdc7447cfdb",
+      "excerpt": "Page Not Found | Graduate School of Medical Sciences | Skip to main content | Enter the terms you wish to search for. | This Site | All WCM Sites | Directory | Graduate School of Medical Sciences | A partnership with the Sloan Kettering Institute | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/people-faculty/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "19541dc5a31bbdcd0dd77df8bc0901daeee49d2dc495e985bbdb829525fd8bac",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/artsci/biological-sciences/faculty-and-staff/profile/jesus-angulo/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "db1222ba8015ee37b0c0e1a3e71f334fd23b8720fb6c8c15cfabc993ae427fc8",
+      "excerpt": "Jesus Angulo Profile | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://angulo.bioweb.hunter.cuny.edu",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://bargonetti.bioweb.hunter.cuny.edu/index.php",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://bratulab.wordpress.com/",
+      "status": "blocked-by-robots",
+      "method": null,
+      "error": "blocked-by-robots",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "http://feinstein.bioweb.hunter.cuny.edu",
+      "status": "empty response",
+      "method": null,
+      "error": "empty response",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://pereira.bioweb.hunter.cuny.edu/",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://foster.bioweb.hunter.cuny.edu/",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "http://FriedmanLaboratory.com",
+      "status": "blocked-by-robots",
+      "method": null,
+      "error": "blocked-by-robots",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://raper.bioweb.hunter.cuny.edu/",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://rockwell.bioweb.hunter.cuny.edu/",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://zhong.bioweb.hunter.cuny.edu/",
+      "status": "connection closed",
+      "method": null,
+      "error": "connection closed",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://openlab.citytech.cuny.edu/fashion/textile-lab/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "eca527c116c1ee260ec45ae2b15f9a80228674396917336b4e9d97f2c63c48fb",
+      "excerpt": "Textile Lab – Business and Technology of Fashion | OpenLab at City Tech | Sign In | OpenLab at City Tech | A place to learn, work, and share | Sign In | Need an account? | Sign Up | Skip to content | Business and Technology of Fashion | A City Tech OpenLab Project Site | Menu"
+    },
+    {
+      "url": "https://sites.google.com/view/biomind-ai-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "295a19c5c0460f8d8b8e8cf217938739ff0f93348ee85b07457a784ebe8de5b7",
+      "excerpt": "Google Drive: Sign-in | Sign in | to continue to Google Drive | Email or phone | Forgot email? | Not your computer? Use a private browsing window to sign in. | Learn more about using Guest mode | Next | Create account | Afrikaans | azərbaycan | bosanski"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/n_foldi/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b592bc286bc16786762fe30609e6532f8c1be37244c2be33c67b9f00375c91ff",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/t_ackerman/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "804f87b67ebf05dba5ac0aadfd2b9e9af81b54f1ee604b41408d79fe3e31fd00",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/u_barahmand/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e267726452be39a952c16783107dbf05e646421f43e1da50b04fe22f7d506e47",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/j_beeler/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0c81d35e8cdf28c97fda82952b12f3c9fee3060a2bd318aeb44723c3430df5ec",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/r_bodnar/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "536b00d4046d5739fce5a4fe5eb3729d2e9b22baafbd369a73962e3e90461dd0",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/c_brumbaugh/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1675037b1d8288a071826b4596028475e8f886cd24bd2984d981662f65325e05",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/j_brumberg/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3912258d20bdae1192c8190737fdabd20c94ba571c031cee041a8f51a356564d",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/d_byrd/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1c55fd43c1e5a803bc6f072e5b98121779024f2a49c5abbff5dc40d9c4835ae0",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/y_caro/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "a1edbecb38c185ed39a8b44cf242b72009d05d2e666f08cf6506f8b17e1e63a7",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/c_giuseppe/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3cdf405221a9534af25012c1368976e760f3d525ecd40d47a6af3e7f38134290",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/p_dateno/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b75d875a5e67903e7946540cef78a57ceb63dd42ca25efe085aeb57b111cca1b",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/j_fan/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "36ae3d00589635cc0228cfd76a342f985250c5788fe8102e414fe3e7283f0f1d",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/d_gaztambide/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3ed8ab408914cd13a7c1b8af1a36c9f0b4471ace7da2fda4133f5287ec7352e8",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/v_hinton/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c420051b4847a9974d31708f414f431fc1eadf4ce7d194c59f63009023f8ef1d",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/s_izquierdo/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "eb48b67782aaecdd9ea72ebf12889b309180dab0a9d800cb89e118b6789b8a12",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/e_jones/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6a7b878b634958ab7b794ab280996ad624515d8fd47af194d6d1c1619e24ae22",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/k_mangiapanello/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "79d7d238ba98a9eb81e55e83c316a16c3b4e629a305bf5f4b36ef20dd048d1d6",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/v_nikulina/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ef1d5934128b07344a45ffa73200097469e4af928386787aca52dd5546e495f3",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/y_nomura/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ff8ba950fbf379593c91bc29b2e673039be8c9a95a964f1de673ddeb247d5439",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/c_pagano/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "46a4e2c0a82c62b5005b2824501e9a875bf56eb58b8c754e57c0dc0d67e140b7",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/c_pytte/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "700f067b325fc4c2e078561db07decc2aca09f8527efa3599254d3ad087d7822",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/j_sneed/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "423efc91ee403b15528afc9440c15fac1b49e330ba333df781017150d005691a",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/j_storbeck/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5573436dbf650dee990feac8a8465ffeb1d3535355bf8a811c80ff8a7e492b85",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/holly_weisberg/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "ac46565f92aa9d054d803bd7d2b172910763318badea1a781873ae9aae60b959",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.qc.cuny.edu/academics/psychology/k_unger/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "da166e52ca64e8839ee18a85fcbb1004f016734f61074a5bac4becf27aa8125f",
+      "excerpt": "Department of Psychology | Psychology | Future Students | Admissions | Academic Advising | Student Life | --More-- | Current Students | Email | Brightspace | QC Navigate | --More-- | Faculty"
+    },
+    {
+      "url": "https://www.blenislab.org/",
+      "status": "not-cached",
+      "method": null,
+      "error": "not-cached",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://gerilab.weill.cornell.edu/team",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "9fa07ae66924686f371447096a53ba1da0d63999e9bd3be0d4f1b37a04b3a28a",
+      "excerpt": "Lab Team | Geri Lab | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://www.cornellpharmacology.org/faculty/labs/gudas/lab-team",
+      "status": "certificate error",
+      "method": null,
+      "error": "certificate error",
+      "sha256": null,
+      "excerpt": null
+    },
+    {
+      "url": "https://app.ubinum.com/lab/pytte-lab",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "8987fb866338adfda528f555c700f5d212631a3d433ae1af0c21a75452d20d8c",
+      "excerpt": "Error 404 | We are sorry, this page could not be found | The URL may be misspelled or the page you’re looking for is no longer available. | Go to Homepage"
+    },
+    {
+      "url": "https://brumbaughlab.commons.gc.cuny.edu/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "9c31c39b22deaf6ac570da378caa66681cb43acc08d69b3c69cc622955d92985",
+      "excerpt": "Brumbaugh Lab – Attachment, Emotions & Relationships | A | CUNY Academic Commons | Site | CUNY Academic Commons | Search | Help | Register | Log In | Search | Responsive Menu | Brumbaugh Lab"
+    },
+    {
+      "url": "https://www.justinstorbeck.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "701c70e78729e294f394ad0f825a43bf3f054ca1eca9e29a35b2919c96fb008e",
+      "excerpt": "justin storbeck | 0 | Skip to Content | justin storbeck | About | Lab | Publications | Contact | Open Menu | Close Menu | justin storbeck | About"
+    },
+    {
+      "url": "https://www.nikulinalab.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "56eae589fcaac4ff68af2fda98dc4a4fad0355da113920857f1bdabc57cf5604",
+      "excerpt": "Start Lab | 0 | Skip to Content | Home | Who we are | Research | Ongoing Research | Past Research | Get Involved | Join our Lab | Contact us | Publications"
+    },
+    {
+      "url": "https://radiology.weill.cornell.edu/research/mri-research-institute-mriri/mriri-directory",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "4a79bf0275e5bc1298dafff1abb8900c1bc4b87653c36c55aa36a7d0d4d2c7cc",
+      "excerpt": "MRIRI Directory | Department of Radiology | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://www.hunter.cuny.edu/belfer-research-building/faculty/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "de59beba09abaa1e1d91a54ed96bf5d903bbc1c150f2b8c017618850a6c65260",
+      "excerpt": "Faculty | Hunter College | Skip to main content | Information for | Students | Alumni & Friends | Faculty | Staff | Community | QUICK LINKS | DIRECTORY | APPLY | GIVE"
+    },
+    {
+      "url": "https://www.nikulinalab.com/whoweare",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "1d197688633beac80fbf6ea54ed839cd54d83cc74c682b6499ab3d15dea53399",
+      "excerpt": "Our Instructors — Start Lab | 0 | Skip to Content | Home | Who we are | Research | Ongoing Research | Past Research | Get Involved | Join our Lab | Contact us | Publications"
+    },
+    {
+      "url": "https://brumbaughlab.commons.gc.cuny.edu/?page_id=115",
+      "status": "timeout",
+      "method": null,
+      "error": "timeout",
+      "sha256": null,
+      "excerpt": null
+    }
+  ]
+}

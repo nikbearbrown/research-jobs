@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-12-30",
+  "applied": false,
+  "baseline_generated_records_unchanged": true,
+  "note": "Evidence-only re-read of 10 existing NYC roster routes. No existing record was overwritten. Member counts were not changed. A Current Openings heading is a dated observation, not a verified vacancy.",
+  "audited": 10,
+  "records": [
+    {
+      "id": "mount-sinai-pharmacology-david-bechhofer",
+      "url": "https://labs.icahn.mssm.edu/bechhoferlab/team/",
+      "recorded_member_count": 3,
+      "observation": "The team page still shows Meet Our Team and a postdoctoral fellow. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged until a current-only roster is recounted."
+    },
+    {
+      "id": "mount-sinai-pharmacology-jinye-dai",
+      "url": "https://labs.icahn.mssm.edu/jinyedailab/",
+      "recorded_member_count": 5,
+      "observation": "The lab home page still has a PEOPLE section and names Dr. Jinye Dai. A visiting graduate student is also described. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged. A visiting student should be checked before any later recount."
+    },
+    {
+      "id": "mount-sinai-pharmacology-lakshmi-devi",
+      "url": "https://labs.icahn.mssm.edu/devilab/team/",
+      "recorded_member_count": 6,
+      "observation": "The team page still shows Meet Our Team and also Alumni and Former Members. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged. Any later recount must exclude alumni and former members."
+    },
+    {
+      "id": "mount-sinai-pharmacology-robert-devita",
+      "url": "https://labs.icahn.mssm.edu/devita-lab/members/",
+      "recorded_member_count": 5,
+      "observation": "The members page still lists postdoctoral fellows and a visiting summer student. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged until current and visiting members are separated."
+    },
+    {
+      "id": "mount-sinai-pharmacology-lahouaria-hadri",
+      "url": "https://labs.icahn.mssm.edu/hadrilab/meet-the-team/",
+      "recorded_member_count": 9,
+      "observation": "The page still shows Current Lab Members and postdoctoral fellows. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged until the current-member list is recounted."
+    },
+    {
+      "id": "mount-sinai-pharmacology-michael-lazarus",
+      "url": "https://lazaruslab.org/people/",
+      "recorded_member_count": 6,
+      "observation": "The people page still lists postdoctoral researchers and a PhD student, then Alumni. It also says the lab is always looking for more people. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged. The recruiting sentence is not a verified current vacancy."
+    },
+    {
+      "id": "mount-sinai-pharmacology-premkumar-reddy",
+      "url": "https://labs.icahn.mssm.edu/reddylab/team/",
+      "recorded_member_count": 15,
+      "observation": "The team page still names lab members, including a student. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged until the team list is recounted."
+    },
+    {
+      "id": "mount-sinai-pharmacology-avner-schlessinger",
+      "url": "https://schlessingerlab.org/team/",
+      "recorded_member_count": 6,
+      "observation": "The team page still shows Lab Members, including PhD students and a postdoctoral fellow. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged until the lab-member list is recounted."
+    },
+    {
+      "id": "mount-sinai-pharmacology-daniel-wacker",
+      "url": "https://wackerlab.com/team/",
+      "recorded_member_count": 7,
+      "observation": "The team page still lists PhD students, a postdoctoral researcher, and master's students. It also shows a Current Openings heading. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged. The Current Openings heading was not treated as a verified vacancy and was not written onto the existing record."
+    },
+    {
+      "id": "mount-sinai-pharmacology-martin-walsh",
+      "url": "https://labs.icahn.mssm.edu/walshlab/team/",
+      "recorded_member_count": 7,
+      "observation": "The team page still names lab members, including a postdoc. A new count was not locked in this audit.",
+      "suggestion": "Leave the recorded count unchanged until the team list is recounted."
+    }
+  ]
+}

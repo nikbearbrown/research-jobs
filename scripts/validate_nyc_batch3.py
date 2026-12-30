@@ -68,6 +68,11 @@ NYC_SOURCES = [
     "baruch-psychology",
     "lehman-psychology",
     "weill-cornell-biochemistry",
+    "hunter-biological-sciences",
+    "queens-college-psychology-labs",
+    "city-tech-research-labs",
+    "weill-cornell-pharmacology",
+    "weill-cornell-mriri",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -145,6 +150,11 @@ NYC_PREFIXES = (
             "baruch-psychology-",
             "lehman-psychology-",
             "weill-cornell-biochemistry-",
+            "hunter-biological-sciences-",
+            "queens-college-psychology-labs-",
+            "city-tech-research-labs-",
+            "weill-cornell-pharmacology-",
+            "weill-cornell-mriri-",
 )
 
 
