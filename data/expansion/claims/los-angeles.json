@@ -1,0 +1,10 @@
+{
+  "region_id": "los-angeles",
+  "worker": "gronk",
+  "status": "claimed-in-progress",
+  "claimed_at": "2026-12-30T05:08:52.014Z",
+  "base_commit": "bc562db0bef2b3b3c8815a31a4f69fd44f121032",
+  "scope": "Los Angeles–Long Beach–Anaheim MSA (LA + Orange counties): universities (Caltech, UCLA, USC, UCI, CSUs, Chapman, Claremont Colleges), teaching hospitals/biomedical centers (Cedars-Sinai, City of Hope, CHLA, Lundquist), federal facilities (NASA JPL), and independent institutes/think tanks (RAND, Aerospace Corp.)",
+  "receipt": "Local box worker (Grok Bot / Gronk) active on gronk/ branches; reusing committed data/regions.csv ranking (rank 3, highest unclaimed after New York PR #1 and Muse Washington-Baltimore)",
+  "coordination": "Do not claim los-angeles in another worker while active; next highest unclaimed region for Muse is rank 4 sf-bay-area"
+}
