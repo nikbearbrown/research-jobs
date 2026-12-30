@@ -1,0 +1,56 @@
+{
+  "source_id": "uh-biology",
+  "institution": "University of Houston",
+  "unit": "Department of Biology and Biochemistry",
+  "city": "Houston",
+  "checked_on": "2026-12-30",
+  "source_urls": [
+    "https://www.uh.edu/nsm/biology-biochemistry/people/faculty/"
+  ],
+  "labs": [
+    {
+      "id": "uh-biology-kim-lab-2",
+      "kind": "research-lab",
+      "lab_name": "Kim Lab",
+      "pi_name": "Jiyoen Kim",
+      "pi_title": null,
+      "pi_email": "jkim172@central.uh.edu",
+      "accepting_grad_students": null,
+      "admin_name": null,
+      "admin_email": null,
+      "phone": null,
+      "location": null,
+      "lab_website": "https://kimslab.netlify.app/#top",
+      "members_page_url": null,
+      "member_count": null,
+      "member_breakdown": null,
+      "join_page_url": null,
+      "join_notes": null,
+      "research_summary": "Assistant Professor Department of Biology and Biochemistry Research Division: Biology and Biochemistry",
+      "profile_url": "https://www.uh.edu/nsm/biology-biochemistry/people/profiles/jiyoen-kim/index.php",
+      "notes": "Collected from https://www.uh.edu/nsm/biology-biochemistry/people/profiles/jiyoen-kim/index.php."
+    },
+    {
+      "id": "uh-biology-sari-lab-2",
+      "kind": "research-lab",
+      "lab_name": "Sari Lab",
+      "pi_name": "Levent Sari",
+      "pi_title": null,
+      "pi_email": "lsari@uh.edu",
+      "accepting_grad_students": null,
+      "admin_name": null,
+      "admin_email": null,
+      "phone": null,
+      "location": null,
+      "lab_website": "https://www.sarilab.org/",
+      "members_page_url": null,
+      "member_count": null,
+      "member_breakdown": null,
+      "join_page_url": null,
+      "join_notes": null,
+      "research_summary": "Assistant Professor Department of Biology and Biochemistry Research Division: Biochemistry (Primary)",
+      "profile_url": "https://www.uh.edu/nsm/biology-biochemistry/people/profiles/levent-sari",
+      "notes": "Collected from https://www.uh.edu/nsm/biology-biochemistry/people/profiles/levent-sari."
+    }
+  ]
+}
