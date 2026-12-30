@@ -1,0 +1,35 @@
+{
+ "id": "nyu-linguistics",
+ "institution": "New York University",
+ "unit": "Department of Linguistics",
+ "city": "New York, NY",
+ "checked_on": "2026-12-30",
+ "listing_urls": [
+  "https://as.nyu.edu/content/nyu-as/as/departments/linguistics/labs.html"
+ ],
+ "labs": [
+  {
+   "id": "nyu-linguistics-lisa-davidson",
+   "kind": "research-lab",
+   "lab_name": "Phonetics and Experimental Phonology Lab",
+   "pi_name": "Lisa Davidson",
+   "pi_title": null,
+   "pi_email": null,
+   "accepting_grad_students": null,
+   "lab_website": "https://wp.nyu.edu/peplab/",
+   "location": "10 Washington Place, New York, NY 10003",
+   "phone": "212-992-8761",
+   "admin_name": null,
+   "admin_email": null,
+   "research_summary": "Directs the Phonetics and Experimental Phonology Lab in NYU Linguistics.",
+   "member_count": null,
+   "member_breakdown": null,
+   "members_page_url": null,
+   "join_page_url": null,
+   "join_notes": null,
+   "profile_url": "https://wp.nyu.edu/lisa_davidson/",
+   "notes": "Official listing https://as.nyu.edu/content/nyu-as/as/departments/linguistics/labs.html checked 2026-12-30. Recorded PI Lisa Davidson from the official listing or the linked official page. Evidence read: Director. Lab site recorded: https://wp.nyu.edu/peplab/. Roster was not counted, so member_count stays null. No PI email was recorded. No lab-specific join page was recorded. accepting_grad_students is null. The official linguistics labs page names the Phonetics and Experimental Phonology Lab. The linked faculty page names Lisa Davidson as Director. The lab page shows a gmail address, which was not recorded. The public labs URL returned an AWS WAF challenge; the department content URL rendered."
+  }
+ ],
+ "non_lab_people": []
+}

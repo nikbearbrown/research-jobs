@@ -1,0 +1,31 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:28:38.165127+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://einsteinmed.edu/faculty/13486/yinghao-wu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5bd98ad6ca7469aac23edc1edb0af5ba58af96921a06c8d0a53811723523b588",
+      "excerpt": "Yinghao Wu, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/faculty/13827/libusha-kelly",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "cb1b8218b54364c2fb643112dd5397c0e20277155c647aedc5f59a457f0141e8",
+      "excerpt": "Libusha Kelly, Ph.D. | Albert Einstein College of Medicine - New York | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    },
+    {
+      "url": "https://einsteinmed.edu/labs/yinghao-wu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "8c0833499d65434f61cba85ee1e1150d19fa1c969939f6ee1afad95ad808d02b",
+      "excerpt": "Overview | Yinghao Wu Lab | Albert Einstein College of Medicine | Yinghao Wu Lab | Albert Einstein College of Medicine | Montefiore Einstein | Skip to main content | Navigation | Close menu | Search terms | * | Clear Search terms | Search | Close search | Patient Care | Albert Einstein College of Medicine | Children's Hospital"
+    }
+  ]
+}

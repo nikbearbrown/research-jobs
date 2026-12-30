@@ -1,0 +1,31 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:27:52.858467+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://physiology.med.cornell.edu/portfolio-category/research-areas/computational-biomedicine/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "dc6d5af28784d325c2948ac83e54c389984532000d647c9e625d0d0525f975fd",
+      "excerpt": "Computational Biomedicine – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/thomas-maack-m-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "e8a5551b821597142dff56f042438f2989e29dae7a94f5af9a2e3f10981fb4f1",
+      "excerpt": "Thomas Maack, M.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/lucy-skrabanek-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "19dbfb97e18ebcd7f95a3514fbedbae71b92502a0314ce6ee1261c865cad70ae",
+      "excerpt": "Lucy Skrabanek, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    }
+  ]
+}

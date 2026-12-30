@@ -55,6 +55,15 @@ NYC_SOURCES = [
     "icahn-regenerative-biology",
     "icahn-neuroscience",
     "einstein-molecular-pharmacology",
+    "columbia-psychology",
+    "columbia-biostatistics",
+    "hunter-named-research-labs",
+    "weill-cornell-physiology",
+    "weill-cornell-surgery",
+    "nyu-linguistics",
+    "icahn-brain-body",
+    "weill-cornell-dermatology",
+    "einstein-systems-computational-biology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -248,6 +257,15 @@ def main() -> int:
         or l["id"].startswith("icahn-regenerative-biology-")
         or l["id"].startswith("icahn-neuroscience-")
         or l["id"].startswith("einstein-molecular-pharmacology-")
+        or l["id"].startswith("columbia-psychology-")
+        or l["id"].startswith("columbia-biostatistics-")
+        or l["id"].startswith("hunter-named-research-labs-")
+        or l["id"].startswith("weill-cornell-physiology-")
+        or l["id"].startswith("weill-cornell-surgery-")
+        or l["id"].startswith("nyu-linguistics-")
+        or l["id"].startswith("icahn-brain-body-")
+        or l["id"].startswith("weill-cornell-dermatology-")
+        or l["id"].startswith("einstein-systems-computational-biology-")
     )]
     if len(prior) != BASELINE_LABS:
         fail(errors, f"prior generated labs {len(prior)}, expected {BASELINE_LABS}")

@@ -55,6 +55,15 @@ NYC_SOURCES = [
     "icahn-regenerative-biology",
     "icahn-neuroscience",
     "einstein-molecular-pharmacology",
+    "columbia-psychology",
+    "columbia-biostatistics",
+    "hunter-named-research-labs",
+    "weill-cornell-physiology",
+    "weill-cornell-surgery",
+    "nyu-linguistics",
+    "icahn-brain-body",
+    "weill-cornell-dermatology",
+    "einstein-systems-computational-biology",
 ]
 WB_SOURCES = [
     "hhmi-janelia",
@@ -118,6 +127,15 @@ NYC_PREFIXES = (
     "icahn-regenerative-biology-",
     "icahn-neuroscience-",
     "einstein-molecular-pharmacology-",
+            "columbia-psychology-",
+            "columbia-biostatistics-",
+            "hunter-named-research-labs-",
+            "weill-cornell-physiology-",
+            "weill-cornell-surgery-",
+            "nyu-linguistics-",
+            "icahn-brain-body-",
+            "weill-cornell-dermatology-",
+            "einstein-systems-computational-biology-",
 )
 
 

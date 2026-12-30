@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:24:48.660921+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://anandasabapathylab.weill.cornell.edu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "eb5e8c378c8ab7c44327b36a77f67973b5ddf9c1dcbfae55f3f3a2577bbc24da",
+      "excerpt": "Anandasabapathy Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    },
+    {
+      "url": "https://zippinlab.weill.cornell.edu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "5edc155f6283374b4c132ae640aa177d2e60c4784edbde39274397e549872c88",
+      "excerpt": "Zippin Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    }
+  ]
+}

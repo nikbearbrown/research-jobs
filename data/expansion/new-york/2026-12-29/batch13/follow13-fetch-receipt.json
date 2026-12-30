@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:27:39.147114+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://physiology.med.cornell.edu/people/sean-holroyd-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "86b0c70d56a7d30efa9bef740b66ea9408a823a1db0c405255797d698702c0b8",
+      "excerpt": "Sean Holroyd, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://laughneylab.com/the-team",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "d16d564ebb77d7745d0f178f46c0ca2f3d3779f7a4ffa34d7cba04f9dd405329",
+      "excerpt": "Page not found - Laughney Lab | Skip to content | HOME | THE TEAM | RESEARCH | RESEARCH OVERVIEW | RESOURCES | PUBLICATIONS | NEWS | CONTACT | CONTACT US | JOIN THE TEAM"
+    }
+  ]
+}

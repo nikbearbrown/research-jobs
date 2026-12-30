@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:28:05.403808+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://www.publichealth.columbia.edu/research-labs/liu-lab",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "3467fb820163227947093f0eb748a5c72ee3281aa0daa75c964537aa43bee6ae",
+      "excerpt": "Liu Lab | Columbia University Mailman School of Public Health | Skip to content | Columbia University Irving Medical Center | Columbia University Mailman School of Public Health | About Us | Academics | Research | People | Become a Student | Info For | Search | Biostatistics"
+    },
+    {
+      "url": "https://www.publichealth.columbia.edu/profile/zhonghua-liu-scd",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "efa24a802bf62ff9f18cb302eb438a54016404e112bcf3c1548d42cb60d1f577",
+      "excerpt": "Zhonghua Liu, ScD | Columbia University Mailman School of Public Health | Skip to content | Columbia University Irving Medical Center | Columbia University Mailman School of Public Health | Apply | Contact | Giving | Search | About Us | About Us | Our Vision & Mission | Columbia Mailman Difference"
+    }
+  ]
+}

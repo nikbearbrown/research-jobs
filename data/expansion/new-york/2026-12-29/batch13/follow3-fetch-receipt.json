@@ -1,0 +1,159 @@
+{
+  "checked_on": "2026-12-30",
+  "retrieved_at": "2026-12-30T02:18:17.225790+00:00",
+  "note": "Linked official lab pages followed from listings already read. Known blocked hosts were not fetched.",
+  "urls": [
+    {
+      "url": "https://as.nyu.edu/content/nyu-as/as/departments/linguistics/labs.html",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "c8fe77bc14467ab3b2d67728b8466f712dd38b21aa45e5d8c6665efff1f56b52",
+      "excerpt": "Labs | Skip to Main | Search Box | Search | Search | All NYU | Close | Login to NYU Home | Global Locations | New York | Abu Dhabi | Shanghai"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/emre-aksay-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "64c9ddf54a643032fe0b97f13f3a652c81b03df1a752033c336bc3d034fe4b25",
+      "excerpt": "Emre Aksay, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/olivier-elemento-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4a93da23fe7924305ef5c4c190321f7205e25b507b8ad10d428c0f45efc6ad29",
+      "excerpt": "Olivier Elemento, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/iman-hajirasouliha-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "55d1ae8bf1729b234ecad420c9d34f2a299c0d8bafafb9821aadaf8079e6a355",
+      "excerpt": "Iman Hajirasouliha, Ph.D – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/george-khelashvili-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c899dfd0bf160c9c4d4da3f5a6a0c714860dbc378a53151a9fb6d9f51154a534",
+      "excerpt": "George Khelashvili, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/ekta-khurana-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "6941f2ce9ed2deb9d5d430c908224062b80455e033472a49ee83feb7cb0e2352",
+      "excerpt": "Ekta Khurana, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/jan-krumsiek/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "993442639c35493184bc4f0b15f9ea7fe0613e28b3912c94c0a13c8e15d5d3e2",
+      "excerpt": "Jan Krumsiek, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/christopher-mason-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "c9fbba98ef20e8a5e255860005ed7e6e4892cc698a7e1aba7cbb376b75e45e66",
+      "excerpt": "Christopher Mason, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/sheila-nirenberg-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "961acb05fb80db1e7ad5e6a88b886830d6355aac02f53049e23108af49b67fff",
+      "excerpt": "Sheila Nirenberg, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/randi-b-silver-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4f84d78b717f698a6a8d59b520d21480917c0748dc1ef3452fc9789505375df1",
+      "excerpt": "Randi B. Silver, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/karsten-suhre-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "b0fa9d119bf001ded1cb283226f5ed4951fbe0f88f074db47f30df0ffbdf3d76",
+      "excerpt": "Karsten Suhre, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/alan-weinstein-m-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "d361818a591e18bc1e2aebbde7cd718e5e218949fd9bd9919ac7c8360dd6b56b",
+      "excerpt": "Alan Weinstein, M.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://physiology.med.cornell.edu/people/chenxu-zhu-ph-d/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "944e67232823294564be98753452ee638bff7db65233f5eaf7ccc28ffea3954a",
+      "excerpt": "Chenxu Zhu, Ph.D. – Weill Cornell Medicine – Department of Physiology and Biophysics | Enter the terms you wish to search for. | Select Search Option | This Site | All Sites | Directory | PO Physicians | Menu | Care | Discover | Teach | Departments"
+    },
+    {
+      "url": "https://chandwanilab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "0e6386621f2e5bbae2122d34d4fbe56c19ff3b40003ae220038a6835b80533ba",
+      "excerpt": "The Chandwani Laboratory | About | Research | Publications | People | Alumni | Funding | Contact | Menu | About | Research | Publications"
+    },
+    {
+      "url": "https://www.bioregenerativetechnologies.com/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "007633ebbc7142de840b83e24f51afa73c02d1dbb55bc14a55858bfe216aad4e",
+      "excerpt": "LBMS | Laboratory of Bioregenerative Medicine & Surgery | top of page | LBMS | Home | Our Team | Principal Investigator | Current Members | Past Members | Lab Fun | Projects | Vascularized Tissue Engineering | Engineered Patient-Specific Implants"
+    },
+    {
+      "url": "http://www.marcoseandel.com/",
+      "status": 200,
+      "method": "playwright",
+      "error": null,
+      "sha256": "ef20d10f66bbdb1e638c16aafe5bc3ddecb67a7f7153d40cebf129edc8d0f213",
+      "excerpt": "404 Not Found | File not found (404 error) | If you think what you're looking for should be here, please contact the site owner."
+    },
+    {
+      "url": "http://toddevanslab.net/index.html",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "7d4e884689539fa1c8e8cf60ea446c83e9edab6f2db210085870db24e1569621",
+      "excerpt": "Todd Evans Laboratory - Home | Home | Projects | Photos | People | Publications | Todd Talks - Blog | Todd Evans Laboratory | Weill Cornell Department of Surgery | From Stem Cells to Organs toward Regenerative Medicine | During embryogenesis, molecular networks direct with temporal and spatial precision the specification of stem and progenitor cell populations, the differentiation of specific cell"
+    },
+    {
+      "url": "https://www.yeoresearchlab.org/",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "4c6a7deb06f606992a80f6c036e9702e6154474a53a7f700e1c2018d010de606",
+      "excerpt": "Yeo Lab | 0 | Skip to Content | Yeo Lab | Home | Research | Health Equity & Outcomes | Health Tech & App Development | Surgeon Retention & Education | Team | Lab Members | Lab Alumni"
+    },
+    {
+      "url": "https://fahey-zarnegar-lab.weill.cornell.edu",
+      "status": 200,
+      "method": "http",
+      "error": null,
+      "sha256": "288bb485b0f178cef05723e3a9731dda39c35316429e4094e922c9bfbf481b68",
+      "excerpt": "Fahey Zarnegar Lab | Weill Cornell Medicine | Skip to main content | Enter the terms you wish to search for. | Select Search Option | This Site | All WCM Sites | Directory | Menu | Weill Cornell Medicine | Care | Discover | Teach"
+    }
+  ]
+}
